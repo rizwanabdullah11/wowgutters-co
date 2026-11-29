@@ -156,6 +156,7 @@ const GUTTER_REPAIRS_RELATED_LINKS = [
   { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
   { label: 'Repairs guide', href: '/blog/gutter-repairs-guide/' },
   { label: 'DIY repair risks', href: '/blog/diy-gutter-repair-dangers/' },
+  { label: 'Gutter repairs Birmingham', href: '/gutter-repair-birmingham/' },
   { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
   { label: 'Free quote', href: '/quote/' },
   { label: 'All services', href: '/services/' },
@@ -723,6 +724,10 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
                 , or find{' '}
                 <Link href="/gutter-repair-service-areas/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                   gutter repairs in your area
+                </Link>
+                . In Birmingham? See{' '}
+                <Link href="/gutter-repair-birmingham/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
+                  gutter repairs in Birmingham
                 </Link>
                 .
               </p>
