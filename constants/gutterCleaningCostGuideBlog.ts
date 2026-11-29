@@ -41,10 +41,12 @@ const ctaBox = `
 
 export const gutterCleaningCostGuideBlogPost: BlogPost = {
   id: 'gutter-cleaning-cost-guide',
-  seoTitle: 'How Much Does Gutter Cleaning Cost in the UK? (2026 Guide)',
+  // Nov 29 2026: old title "How Much Does Gutter Cleaning Cost in the UK? (2026 Guide)" got
+  // impressions but almost no clicks. New title leads with the price range searchers want.
+  seoTitle: 'Gutter Cleaning Cost UK 2026: £75–£200 by House Type',
   title: 'How Much Does Gutter Cleaning Cost in the UK? 2026 Price Guide',
   excerpt:
-    'What UK homeowners pay for gutter cleaning in 2026, what changes the price, and what should be included. Plus our fixed Birmingham prices from £100.',
+    'UK gutter cleaning costs £75–£200 in 2026: about £75 terraced, £100 semi, £150 detached. What changes the price and what a proper clean includes.',
   image: IMG_HERO,
   date: '2026-10-21',
   views: '0',
