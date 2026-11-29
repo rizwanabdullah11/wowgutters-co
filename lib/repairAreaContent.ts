@@ -306,7 +306,7 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
     titleTag: 'Gutter Repairs Birmingham | Leaks, Sagging & Broken Gutters Fixed | WOW Gutters Ltd',
     metaDescription:
       'Expert gutter repairs in Birmingham. Leaking joints, sagging runs, cracked sections, broken brackets — diagnosed and fixed with full flow testing. Call WOW Gutters Ltd: 07421 433910.',
-    h1: 'Gutter Repairs Birmingham — Leaks, Sagging & Broken Gutters Fixed Across the West Midlands',
+    h1: 'Gutter Repairs Birmingham — Leaks, Sagging & Broken Gutters Fixed',
     heroIntro:
       'WOW Gutters Ltd provides professional gutter repairs across Birmingham and all surrounding West Midlands postcodes. From leaking joints on Victorian terraces in Moseley to sagging uPVC runs on semis in Sutton Coldfield and bracket replacements on detached homes across B15–B76, we fix every type of gutter problem. Every repair is flow-tested before we leave, and repairs undergo full water flow testing.',
     whyTitle: 'Why Birmingham Homes Need Professional Gutter Repairs',

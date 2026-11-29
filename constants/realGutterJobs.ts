@@ -92,6 +92,28 @@ export const REAL_GUTTER_JOBS: RealGutterJob[] = [
  * Real jobs tied to a town page (owner confirmed the location). Shown high on that town page
  * only, so the photos stay unique to one page.
  */
+/*
+ * Solihull (brief, Nov 29 2026): /gutter-cleaning-solihull/ shows a "Recent Gutter Cleaning in
+ * Solihull" section as soon as a `solihull` key is added below. Use ONLY real jobs supplied by
+ * the owner — put photos in /public/area-pages/solihull-page/ (WebP, under 150 KB, max 1200px
+ * wide, descriptive names). Example shape (fill in real details, then uncomment inside the map):
+ *
+ *   solihull: [
+ *     {
+ *       id: 'solihull-knowle-b93-leaf-moss-gutter-<month>-<year>',
+ *       title: '<what was cleared> on a Knowle B93 <house type>',
+ *       summary: '<one or two sentences on what was found and cleared>',
+ *       area: 'Knowle B93',
+ *       date: '<day month year>',
+ *       landscape: true,
+ *       photos: [
+ *         { src: '/area-pages/solihull-page/knowle-b93-gutter-cleaning-before-<what>.webp', alt: 'Before gutter cleaning – <what the photo shows>', label: 'Before' },
+ *         { src: '/area-pages/solihull-page/knowle-b93-gutter-cleaning-after-clear-gutter.webp', alt: 'After gutter cleaning – <what the photo shows>', label: 'After' },
+ *       ],
+ *     },
+ *     // + one each for Shirley and Dorridge (or other Solihull areas actually worked in)
+ *   ],
+ */
 export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
   'kings-heath': [
     {

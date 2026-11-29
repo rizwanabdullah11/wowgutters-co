@@ -280,7 +280,7 @@ fbq('track', 'PageView');`,
         />
         <script src="/wow-cta-dialog-init.js?v=20260706" defer />
         <script src="/wow-quote-form-init.js?v=20260706" defer />
-        <script src="/wow-elfsight-init.js?v=20261016" defer />
+        <script src="/wow-elfsight-init.js?v=20261129" defer />
         {/* Tawk.to Live Chat Widget */}
         <script
           id="tawk-to"

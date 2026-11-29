@@ -4,9 +4,12 @@ import type { ServiceDetail } from '@/constants/servicesData';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  absoluteTitle: 'Gutter Repairs Birmingham | From £30 | WOW Gutters Ltd',
+  // Nov 29 2026 (cannibalisation fix): this page and /gutter-repair-birmingham/ had the same title
+  // and showed for the same searches. /gutter-repair-birmingham/ now owns "Birmingham"; this page
+  // is the West Midlands-wide repair service page.
+  absoluteTitle: 'Gutter Repairs West Midlands | From £30 | WOW Gutters Ltd',
   description:
-    'Gutter repairs in Birmingham & the West Midlands from £30. Leaking joints, sagging gutters and broken brackets fixed, flow-tested, with photos. Call 07421 433910.',
+    'Gutter repairs across the West Midlands from £30: Solihull, Wolverhampton, Walsall, Dudley & more. Leaks, sagging runs and brackets fixed and flow-tested.',
   canonicalPath: '/gutter-repairs/',
 });
 
@@ -15,7 +18,7 @@ const service: ServiceDetail = {
   name: 'Gutter Repairs',
   icon: '🔧',
   heroImage: '/gutter-repair-before.webp',
-  heroTitle: 'Gutter Repairs Birmingham',
+  heroTitle: 'Gutter Repairs Across the West Midlands',
   heroDescription:
     'WOW Gutters Ltd repairs all types of gutter problems — leaking joints, sagging sections, loose brackets, cracked downpipes, and poor fall. Every repair is flow-tested before we leave, and all repairs undergo thorough water flow testing.',
   sections: [

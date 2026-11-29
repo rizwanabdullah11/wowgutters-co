@@ -14,7 +14,9 @@ export type AreaFamily = 'gutter-cleaning' | 'roof-cleaning' | 'gutter-repair';
 /** True when the area page for this service family stays indexable. */
 export function isIndexableArea(family: AreaFamily, areaSlug: string): boolean {
   if (!AREA.has(areaSlug)) return true; // not an area page — not governed by this policy
-  if (family === 'gutter-repair') return false; // Oct 31 2026: spun copies of gutter pages
+  // Oct 31 2026: spun copies of gutter pages. Nov 29 2026: Birmingham's repair page is its own
+  // hand-written page (separate from /gutter-repairs/) and stays indexable.
+  if (family === 'gutter-repair') return areaSlug === 'birmingham';
   if (EXTRA_NOINDEX.has(`${family}-${areaSlug}`)) return false; // Nov 2 2026 owner cut
   if (CORE.has(areaSlug)) return true;
   return family === 'gutter-cleaning' && KEEP_GUTTER.has(areaSlug);
