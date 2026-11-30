@@ -39,6 +39,15 @@ export default function LocalBoostSection({ slug }: { slug?: string | null }) {
                 {d.name}
               </p>
               <p className="text-sm text-slate-600 leading-relaxed">{d.text}</p>
+              {d.links && d.links.length > 0 && (
+                <p className="text-sm font-semibold flex flex-wrap gap-x-4 gap-y-1 mt-2">
+                  {d.links.map((l) => (
+                    <Link key={l.href} href={l.href} className="text-emerald-700 underline underline-offset-2">
+                      Gutter cleaning {l.label}
+                    </Link>
+                  ))}
+                </p>
+              )}
             </li>
           ))}
         </ul>

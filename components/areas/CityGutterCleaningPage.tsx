@@ -74,7 +74,11 @@ export default function CityGutterCleaningPage({
     <main className="bg-white area-page-wrapper">
       <section className="area-hero-section">
         <div className="hero-video-wrapper">
-          <HeroVideo poster={meta.heroPoster} className="hero-video" />
+          <HeroVideo
+            poster={meta.heroPoster}
+            className="hero-video"
+            alt="WOW Gutters engineer clearing house gutters from the ground with a high-reach gutter vacuum"
+          />
           <div className="area-hero-overlay" />
         </div>
 

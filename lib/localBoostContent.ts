@@ -11,7 +11,7 @@
  * prices from constants/gutterPricing.ts). No invented reviews or job counts.
  */
 
-export type LocalBoostDistrict = { name: string; text: string };
+export type LocalBoostDistrict = { name: string; text: string; links?: LocalBoostLink[] };
 export type LocalBoostFaq = { question: string; answer: string };
 export type LocalBoostLink = { label: string; href: string };
 
@@ -295,11 +295,11 @@ export const LOCAL_BOOST: Record<string, LocalBoost> = {
     ],
     districtsHeading: 'Solihull areas we cover',
     districts: [
-      { name: 'Shirley, Monkspath & Dickens Heath (B90)', text: 'Interwar semis near the Stratford Road and modern three-storey townhouses. Height, not leaves, is the main challenge here.' },
-      { name: 'Town centre & Tudor Grange (B91)', text: 'Larger semis and detached homes near the parks. Heavy leaf fall from Tudor Grange, Malvern and Brueton Parks.' },
+      { name: 'Shirley, Monkspath & Dickens Heath (B90)', text: 'Interwar semis near the Stratford Road and modern three-storey townhouses. Height, not leaves, is the main challenge here.', links: [{ label: 'Shirley', href: '/gutter-cleaning-shirley/' }, { label: 'Monkspath', href: '/gutter-cleaning-monkspath/' }, { label: 'Dickens Heath', href: '/gutter-cleaning-dickens-heath/' }, { label: 'Cranmore', href: '/gutter-cleaning-cranmore/' }, { label: 'Solihull Lodge', href: '/gutter-cleaning-solihull-lodge/' }, { label: 'Tidbury Green', href: '/gutter-cleaning-tidbury-green/' }] },
+      { name: 'Town centre & Tudor Grange (B91)', text: 'Larger semis and detached homes near the parks. Heavy leaf fall from Tudor Grange, Malvern and Brueton Parks.', links: [{ label: 'Hillfield', href: '/gutter-cleaning-hillfield/' }] },
       { name: 'Olton, Elmdon & Lyndon (B92)', text: 'Bay-fronted semis and bungalows, many under mature street trees near Olton Reservoir.' },
-      { name: 'Knowle, Dorridge & Bentley Heath (B93)', text: 'Large detached homes with long rooflines, garages and conservatories. Usually Premium Service.' },
-      { name: 'Chelmsley Wood, Kingshurst & Balsall Common (B37, CV7)', text: '1960s–70s homes and low-rise flats in the north, village homes in the south. Shared downpipes and older gutters are common.' },
+      { name: 'Knowle, Dorridge & Bentley Heath (B93)', text: 'Large detached homes with long rooflines, garages and conservatories. Usually Premium Service.', links: [{ label: 'Knowle', href: '/gutter-cleaning-knowle/' }, { label: 'Dorridge', href: '/gutter-cleaning-dorridge/' }] },
+      { name: 'Chelmsley Wood, Kingshurst & Balsall Common (B37, CV7)', text: '1960s–70s homes and low-rise flats in the north, village homes in the south. Shared downpipes and older gutters are common.', links: [{ label: 'Kingshurst', href: '/gutter-cleaning-kingshurst/' }] },
     ],
     extra: {
       heading: 'Gutter repairs in Solihull',
