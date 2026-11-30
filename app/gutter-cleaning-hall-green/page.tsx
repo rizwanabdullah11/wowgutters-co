@@ -54,7 +54,7 @@ export default function HallGreenPage() {
         faqs={pageData.faqs}
       />
       <JsonLd data={howToSchema} />
-      <SuburbGutterCleaningPage data={pageData} />
+      <SuburbGutterCleaningPage data={pageData} areaSlug="hall-green" />
     </>
   )
 }

@@ -4,9 +4,9 @@ import type { ServiceDetail } from '@/constants/servicesData';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  absoluteTitle: 'Roof Cleaning West Midlands & Birmingham | From £500 | WOW Gutters Ltd',
+  absoluteTitle: 'Roof Cleaning West Midlands | Moss Removal From £500 | WOW Gutters Ltd',
   description:
-    'Roof cleaning and moss removal across the West Midlands and Birmingham from £500. Soft-wash method, biocide treatment, gutters cleared after, real before & after photos. Call 07421 433910.',
+    'Roof cleaning and moss removal across the West Midlands from £500. Soft-wash method, biocide treatment, gutters cleared after, real before & after photos. Call 07421 433910.',
   canonicalPath: '/roof-cleaning/',
 });
 
@@ -15,7 +15,7 @@ const service: ServiceDetail = {
   name: 'Roof Cleaning',
   icon: '🏠',
   heroImage: '/roof-cleaning.JPG',
-  heroTitle: 'Roof Cleaning West Midlands & Birmingham',
+  heroTitle: 'Roof Cleaning Across the West Midlands',
   heroDescription:
     'WOW Gutters Ltd uses a soft-wash roof cleaning system that removes moss, algae, lichen, and dirt without high-pressure damage. Biocide treatment prevents regrowth, extending the life of your tiles and keeping gutters clearer for longer.',
   sections: [

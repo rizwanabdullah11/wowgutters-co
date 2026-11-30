@@ -25,10 +25,10 @@ const ctaBox = `
 
 export const kingsHeathBlogPost: BlogPost = {
   id: 'gutter-cleaning-kings-heath',
-  seoTitle: 'Gutter Cleaning Kings Heath B14 Birmingham | WOW Gutters Ltd',
-  title: "Gutter Cleaning in Kings Heath B14 — Protecting Birmingham's Most Invested-In Neighbourhood",
+  seoTitle: 'Kings Heath B14 Gutter Guide: Trees, Terraces & Damp | WOW Gutters',
+  title: "Kings Heath B14 Gutters: What Local Homes Face and When to Clean Them",
   excerpt:
-    'Professional gutter cleaning in Kings Heath B14 Birmingham. WOW Gutters Ltd — industrial vacuum system, no ladders, before & after photos on every job. Fully insured. Free quote: 07421 433910.',
+    'A local guide to gutters in Kings Heath B14: how terraces, interwar semis and the parks affect blockages, the warning signs to look for, and when to book a clean.',
   image: IMG_HERO,
   heroVideo: '/gutter-cleaning-video.mp4',
   date: '2026-06-15',
@@ -40,8 +40,10 @@ export const kingsHeathBlogPost: BlogPost = {
   featured: true,
   quickAnswer:
     'WOW Gutters Ltd provides professional gutter cleaning across Kings Heath and all B14 postcodes. Ground-based SkyVac vacuum system — no ladders — with downpipe clearance, flow testing, and before and after photos on every job. Rated 4.9★ on Google. Free quote: call 07421 433910.',
-  breadcrumbName: 'Gutter Cleaning Kings Heath B14',
+  breadcrumbName: 'Kings Heath B14 gutter guide',
   content: `
+<p><strong>Need a clean booked?</strong> Prices and availability are on our <a href="/gutter-cleaning-kings-heath/" style="${link}">Kings Heath gutter cleaning</a> page. This guide explains what Kings Heath homes face and when to act.</p>
+
 <p>Kings Heath is having a moment.</p>
 
 <p>The independent cafés filling up on a Saturday morning. The Victorian and Edwardian terraces on York Road and Addison Road selling within days of listing. The interwar semis on Livingstone Road being extended, improved, and brought back to the standard their original builders intended. Estate agents describing B14 as one of Birmingham's most desirable postcodes — which, for anyone who has lived here for more than a decade, feels like the rest of Birmingham finally catching up with what residents already knew.</p>

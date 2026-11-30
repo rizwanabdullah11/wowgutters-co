@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Gutter Cleaning Prices Birmingham',
-  description: 'Gutter cleaning from £100 (2-bed) and £110 (3-bed). Conservatory gutters £50, fascia & soffit £90, roof cleaning from £500. Birmingham & West Midlands.',
+  title: 'Gutter, Roof & Fascia Cleaning Prices | WOW Gutters Ltd',
+  description: 'Gutter cleaning from £100 (2-bed) and £110 (3-bed). Conservatory gutters £50, fascia & soffit £90, roof cleaning from £500. All our services in one place, West Midlands.',
   alternates: {
     canonical: 'https://wowgutters.co.uk/gutter-cleaning-prices/',
   },

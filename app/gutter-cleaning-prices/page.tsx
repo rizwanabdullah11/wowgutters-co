@@ -29,7 +29,7 @@ export default function GutterCleaningPrices() {
         {
           '@type': 'Service',
           '@id': 'https://wowgutters.co.uk/pricing/#service',
-          name: 'Gutter Cleaning Prices Birmingham',
+          name: 'Gutter, Roof & Fascia Cleaning Prices',
           serviceType: 'Gutter cleaning',
           description: 'Gutter cleaning prices across Birmingham and West Midlands.',
           provider: {
@@ -94,7 +94,7 @@ export default function GutterCleaningPrices() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-black text-white mb-6">
-            Gutter Cleaning <span style={{ color: colors.primary }}>Prices</span>
+            All Our <span style={{ color: colors.primary }}>Prices</span>: Gutters, Roofs &amp; Fascias
           </h1>
           
           <p className="text-xl text-gray-200 max-w-3xl mx-auto mb-8">

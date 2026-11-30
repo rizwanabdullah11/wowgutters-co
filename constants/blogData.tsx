@@ -1,3 +1,4 @@
+import { handsworthTreeRootsDownpipeBlogPost } from './handsworthTreeRootsDownpipeBlog';
 import { castIronVsUpvcGutterCleaningBlogPost } from './castIronVsUpvcGutterCleaningBlog';
 import { cleaningGuttersAboveConservatoryBlogPost } from './cleaningGuttersAboveConservatoryBlog';
 import { gutterGuardsBirminghamBlogPost } from './gutterGuardsBirminghamBlog';
@@ -8,7 +9,6 @@ import { gutterCleaning2027PlanningGuideBlogPost } from './gutterCleaning2027Pla
 import { fasciaSoffitCleaningGuideBlogPost } from './fasciaSoffitCleaningGuideBlog';
 import { highReachGutterVacuumBlogPost } from './highReachGutterVacuumBlog';
 import { gutterMaintenanceScheduleBlogPost } from './gutterMaintenanceScheduleBlog';
-import { cloggedGutterSymptomsBlogPost } from './cloggedGutterSymptomsBlog';
 import { landlordGutterChecklistBlogPost } from './landlordGutterChecklistBlog';
 import { gutterRepairOrReplaceBlogPost } from './gutterRepairOrReplaceBlog';
 import { isGutterCleaningWorthItBlogPost } from './isGutterCleaningWorthItBlog';
@@ -33,21 +33,18 @@ import { elderlyGutterCleaningBlogPost } from './elderlyGutterCleaningBlog';
 import { downpipeUnblockingBirminghamBlogPost } from './downpipeUnblockingBirminghamBlog';
 import { rooflineCleaningBirminghamBlogPost } from './rooflineCleaningBirminghamBlog';
 import { highLevelGutterCleaningBlogPost } from './highLevelGutterCleaningBlog';
-import { cloggedGuttersSignsBlogPost } from './cloggedGuttersSignsBlog';
 import { guttersFullOfWeedsBlogPost } from './guttersFullOfWeedsBlog';
 import { landlordGutterCleaningBlogPost } from './landlordGutterCleaningBlog';
 import { emergencyGutterCleaningBlogPost } from './emergencyGutterCleaningBlog';
 import { overflowingGuttersBlogPost } from './overflowingGuttersBlog';
 import { leakingGutterRepairBlogPost } from './leakingGutterRepairBlog';
 import { gutterVacuumCleaningBirminghamBlogPost } from './gutterVacuumCleaningBirminghamBlog';
-import { guttersBlockedChecklistBlogPost } from './guttersBlockedChecklistBlog';
 import { professionalGutterCleaningProtectsBlogPost } from './professionalGutterCleaningProtectsBlog';
 import { gutterInspectionSaveBirminghamBlogPost } from './gutterInspectionSaveBirminghamBlog';
 import { birminghamHeavyRainfallDamageBlogPost } from './birminghamHeavyRainfallDamageBlog';
 import { beforeAfterBirminghamGutterBlogPost } from './beforeAfterBirminghamGutterBlog';
 import { blockedGuttersBirminghamBlogPost } from './blockedGuttersBirminghamBlog';
 import { cleanGuttersProtectBirminghamBlogPost } from './cleanGuttersProtectBirminghamBlog';
-import { earlySignsBlockedGuttersBirminghamBlogPost } from './earlySignsBlockedGuttersBirminghamBlog';
 import { silentGutterDamageBirminghamBlogPost } from './silentGutterDamageBirminghamBlog';
 import { heavyRainBirminghamGuttersBlogPost } from './heavyRainBirminghamGuttersBlog';
 import { acocksGreenBlogPost } from './acocksGreenBlog';
@@ -101,6 +98,7 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  handsworthTreeRootsDownpipeBlogPost,
   castIronVsUpvcGutterCleaningBlogPost,
   cleaningGuttersAboveConservatoryBlogPost,
   gutterGuardsBirminghamBlogPost,
@@ -111,7 +109,6 @@ export const blogPosts: BlogPost[] = [
   fasciaSoffitCleaningGuideBlogPost,
   highReachGutterVacuumBlogPost,
   gutterMaintenanceScheduleBlogPost,
-  cloggedGutterSymptomsBlogPost,
   landlordGutterChecklistBlogPost,
   gutterRepairOrReplaceBlogPost,
   isGutterCleaningWorthItBlogPost,
@@ -138,14 +135,12 @@ export const blogPosts: BlogPost[] = [
   gutterWaterDamageGuideBlogPost,
   rooflineCleaningBirminghamBlogPost,
   highLevelGutterCleaningBlogPost,
-  cloggedGuttersSignsBlogPost,
   guttersFullOfWeedsBlogPost,
   landlordGutterCleaningBlogPost,
   emergencyGutterCleaningBlogPost,
   overflowingGuttersBlogPost,
   leakingGutterRepairBlogPost,
   gutterVacuumCleaningBirminghamBlogPost,
-  guttersBlockedChecklistBlogPost,
   stopGuttersBlockingBlogPost,
   gutterCleanDurationBlogPost,
   askBeforeHiringGutterCleanerBlogPost,
@@ -181,7 +176,6 @@ export const blogPosts: BlogPost[] = [
   birminghamAutumnLeavesBlogPost,
   cleanGuttersProtectBirminghamBlogPost,
   professionalGutterCleaningProtectsBlogPost,
-  earlySignsBlockedGuttersBirminghamBlogPost,
   silentGutterDamageBirminghamBlogPost,
   gutterInspectionSaveBirminghamBlogPost,
   birminghamHeavyRainfallDamageBlogPost,
