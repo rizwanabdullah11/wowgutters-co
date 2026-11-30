@@ -163,7 +163,7 @@ export default function ContactInfoSection() {
             
             <div className="search-input-wrap">
               {/* No <form> — native GET submit caused wowgutters.co.uk/? on static export before hydration */}
-              <div role="search" className="search-field">
+              <div role="search" className="search-field" suppressHydrationWarning>
                 <input
                   type="text"
                   placeholder="E.g. your town..."
