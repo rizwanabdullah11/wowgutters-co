@@ -26,6 +26,14 @@ function transformRepairPrices(text: string): string {
   });
 }
 
+/** Returns `replacement` with a capital first letter when `original` started with one. */
+function keepCase(original: string, replacement: string): string {
+  const first = original.charAt(0);
+  return first !== first.toLowerCase()
+    ? replacement.charAt(0).toUpperCase() + replacement.slice(1)
+    : replacement;
+}
+
 /** Convert gutter-focused copy to repair copy for area landing pages. */
 export function transformTextToRepair(text: string): string {
   return transformRepairPrices(
@@ -36,12 +44,14 @@ export function transformTextToRepair(text: string): string {
       .replace(/vacuum system\b/gi, 'repair service')
       .replace(/ground-level vacuum\b/gi, 'full repair service from ground level')
       .replace(/ground-level vacuum system\b/gi, 'full repair service from ground level')
-      .replace(/vacuum\b/gi, 'repair')
-      .replace(/cleaning\b/gi, 'repairs')
-      .replace(/clean\b/gi, 'repair')
-      .replace(/cleared\b/gi, 'repaired')
-      .replace(/clears\b/gi, 'repairs')
-      .replace(/clear\b/gi, 'repair')
+      // Dec 1 2026: keep the capital letter of the word being swapped ("Cleared from the
+      // ground" was becoming "repaired from the ground" at the start of sentences).
+      .replace(/vacuum\b/gi, (m) => keepCase(m, 'repair'))
+      .replace(/cleaning\b/gi, (m) => keepCase(m, 'repairs'))
+      .replace(/clean\b/gi, (m) => keepCase(m, 'repair'))
+      .replace(/cleared\b/gi, (m) => keepCase(m, 'repaired'))
+      .replace(/clears\b/gi, (m) => keepCase(m, 'repairs'))
+      .replace(/clear\b/gi, (m) => keepCase(m, 'repair'))
       .replace(/downpipe flushing\b/gi, 'downpipe repair')
       .replace(/downpipe clearance\b/gi, 'downpipe repair')
       .replace(/1-year service guarantee\b/gi, 'full water flow testing')
