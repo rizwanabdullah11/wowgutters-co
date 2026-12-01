@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import { ArrowRight, HelpCircle } from 'lucide-react';
+import { HOMEPAGE_FAQS } from '@/lib/homepageFaq';
 
 const categories = [
   'Conservatory Gutters', 'Damp', 'General', 'Gutter Cleaning',
@@ -11,15 +12,16 @@ const categories = [
 ];
 
 const questions: Record<string, string[]> = {
+  'Gutter Cleaning': [
+    'How much does gutter cleaning cost in Birmingham?',
+    'How often should gutters be cleaned?',
+    'What is the best time of year to clean gutters?',
+    'Can I clean gutters myself?',
+  ],
   'Conservatory Gutters': [
     'How do you clean gutters between a house and conservatory?',
     'How do you clean gutters over a conservatory?',
     'How to fix leaking conservatory gutters',
-  ],
-  'Gutter Cleaning': [
-    'How often should gutters be cleaned?',
-    'What is the best time of year to clean gutters?',
-    'Can I clean gutters myself?',
   ],
   'General': [
     'What areas do you cover?',
@@ -31,10 +33,10 @@ const questions: Record<string, string[]> = {
 const CAT_ACCENTS = ['#3B82F6', '#19C58B', '#F97316', '#8B5CF6', '#EC4899', '#14B8A6', '#F59E0B', '#6366F1', '#10B981', '#EF4444', '#06B6D4', '#84CC16', '#F97316'];
 
 export default function QuestionsAnswers() {
-  const [activeCategory, setActiveCategory] = useState('Conservatory Gutters');
+  const [activeCategory, setActiveCategory] = useState('Gutter Cleaning');
   const [searchQuery, setSearchQuery] = useState('');
 
-  const currentQuestions = questions[activeCategory] || questions['Conservatory Gutters'];
+  const currentQuestions = questions[activeCategory] || questions['Gutter Cleaning'];
   const activeCatIdx = categories.indexOf(activeCategory);
 
   return (
@@ -55,6 +57,16 @@ export default function QuestionsAnswers() {
           <p className="qa-desc">
             Clear answers about gutter cleaning, repairs, roof cleaning, downpipe blockages and regular maintenance.
           </p>
+        </div>
+
+        {/* AEO (Dec 2026): visible answers that match the homepage FAQPage schema word for word. */}
+        <div className="max-w-4xl mx-auto mb-12 space-y-4">
+          {HOMEPAGE_FAQS.map(({ question, answer }) => (
+            <div key={question} className="rounded-xl border border-slate-200 bg-white p-5 md:p-6 shadow-sm text-left">
+              <h3 className="text-lg md:text-xl font-bold text-slate-900 mb-2">{question}</h3>
+              <p className="text-slate-700 leading-relaxed">{answer}</p>
+            </div>
+          ))}
         </div>
 
         <div className="qa-grid">

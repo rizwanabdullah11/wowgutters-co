@@ -28,6 +28,7 @@ import {
   renderInstallationSuburbLanding,
 } from '@/components/areas/CityInstallationRoutes';
 import { getSuburbPageForSlug } from '@/lib/suburbPageData';
+import { getAreaData } from '@/lib/getAreaData';
 import { CITY_GUTTER_LANDINGS } from '@/constants/cityGutterLandingData';
 import { buildAreaLandingFromSlug } from '@/lib/buildAreaLandingFromCity';
 import { getRoofCityLanding, getRoofGeneratedLanding, getRoofSuburbLanding } from '@/lib/roofAreaContent';
@@ -134,10 +135,9 @@ function buildGutterMetadata(areaSlug: string): Metadata {
 
   const suburb = getSuburbPageForSlug(areaSlug);
   if (suburb) {
-    const intro = suburb.whyParagraphs[0] ?? '';
-    const description =
-      intro.length > 155 ? `${intro.slice(0, 152).trim()}…` : intro ||
-      `Professional gutter cleaning in ${suburb.city}. Fixed quotes, before & after photos. Call 07421 433910.`;
+    const areaInfo = getAreaData(areaSlug);
+    const pc = areaInfo?.postcodes?.[0] ? ` (${areaInfo.postcodes[0]})` : '';
+    const description = `Gutter cleaning in ${suburb.city}${pc} from £100. Ground-level vacuum – no ladders, up to 4 storeys, before & after photos. Fully insured. Call 07421 433910.`;
     return buildMetadata({
       absoluteTitle: `${suburb.heroTitleLine1} | WOW Gutters Ltd`,
       description,

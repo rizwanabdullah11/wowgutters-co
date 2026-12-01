@@ -294,8 +294,8 @@ export default function ReviewsPage() {
               <p className="text-slate-600 leading-relaxed">Before packing away, we photograph your cleared gutters and send the before and after photos to your phone. If we find damage such as a cracked joint or a loose bracket, we explain it and quote before doing any repair.</p>
             </div>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <h3 className="text-lg font-bold text-slate-900 mb-2">Our guarantee</h3>
-              <p className="text-slate-600 leading-relaxed">Our gutter cleaning comes with a one-year service guarantee for peace of mind all year round. Ask us for the full guarantee terms when you book.</p>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">Fully insured service</h3>
+              <p className="text-slate-600 leading-relaxed">Every WOW Gutters Ltd visit is carried out by a fully insured, trained team using ground-level vacuum equipment, with clear before and after photos on every job.</p>
             </div>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
               <h3 className="text-lg font-bold text-slate-900 mb-2">Something not right?</h3>

@@ -92,18 +92,13 @@ export default function ElfsightReviews(props: ElfsightReviewsProps) {
   void props;
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetRef = useRef<HTMLDivElement>(null);
-  const [widgetEmpty, setWidgetEmpty] = useState(false);
+  const [widgetReady, setWidgetReady] = useState(false);
   const widgetId = getWidgetId();
 
-  // Performance (Nov 25 2026): Elfsight ships ~500 KB of script and ~950 ms of main-thread
-  // work. Pages that show reviews straight under the hero (e.g. /gutter-cleaning-birmingham/,
-  // mobile speed 53, LCP 11.3 s) were fetching it during the first paint. It now waits for
-  // the visitor's first interaction (scroll, tap, key, mouse move), then for the block to come
-  // within 400px of view. Visitors still see the reviews; the hero paints first.
-  //
-  // Elfsight's free plan stops rendering when its monthly view limit is reached
-  // (console: APP_VIEWS_LIMIT_REACHED). If the widget is still empty 8s after the
-  // script was requested, show the static review cards instead.
+  // Performance + SEO/AEO: render StaticGoogleReviews in SSR HTML so Googlebot & AI
+  // crawlers always see real review text immediately without waiting for JS. Elfsight
+  // lazy-loads on first user interaction + IntersectionObserver and replaces the static
+  // cards only if it mounts with real height (>= 40px).
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
@@ -113,14 +108,14 @@ export default function ElfsightReviews(props: ElfsightReviewsProps) {
 
     const check = () => {
       const h = widgetRef.current?.getBoundingClientRect().height ?? 0;
-      if (h < 40) setWidgetEmpty(true);
+      if (h >= 40) setWidgetReady(true);
     };
     const load = () => {
       if (done) return;
       done = true;
       io?.disconnect();
       loadElfsightPlatform();
-      timer = window.setTimeout(check, 8000);
+      timer = window.setTimeout(check, 2500);
     };
     const watch = () => {
       if (!('IntersectionObserver' in window)) return load();
@@ -143,9 +138,9 @@ export default function ElfsightReviews(props: ElfsightReviewsProps) {
   }, []);
 
   return (
-    <div ref={containerRef} className={`w-full ${widgetEmpty ? '' : 'min-h-[360px]'}`}>
+    <div ref={containerRef} className="w-full">
       <div ref={widgetRef} key={widgetId} className={`elfsight-app-${widgetId}`} />
-      {widgetEmpty && FEATURED_GOOGLE_REVIEWS.length > 0 ? <StaticGoogleReviews className="mb-8" /> : null}
+      {!widgetReady && FEATURED_GOOGLE_REVIEWS.length > 0 ? <StaticGoogleReviews className="mb-8" /> : null}
     </div>
   );
 }

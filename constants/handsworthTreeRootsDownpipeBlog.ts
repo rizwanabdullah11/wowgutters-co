@@ -22,7 +22,7 @@ const ctaBox = `
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 32px; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 32px 36px; margin: 40px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); flex-wrap: wrap;">
   <div style="flex: 1; min-width: 220px;">
     <h3 style="font-size: 1.6rem; font-weight: 900; color: #0f172a; margin: 0 0 12px 0; line-height: 1.2;">BOOK YOUR HANDSWORTH GUTTER CLEAN</h3>
-    <p style="color: #475569; font-size: 0.95rem; line-height: 1.7; margin: 0;">Free quote, no hidden charges. Before and after photos on every B21 job, plus a 1-year guarantee.</p>
+    <p style="color: #475569; font-size: 0.95rem; line-height: 1.7; margin: 0;">Free quote, no hidden charges. Before and after photos on every B21 job — fully insured service.</p>
   </div>
   <div style="background: #f8fafc; border-radius: 12px; padding: 24px 28px; min-width: 220px; text-align: center; box-shadow: 0 1px 6px rgba(0,0,0,0.06);">
     <a href="/quote/" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #047857; color: #ffffff; font-size: 1.05rem; font-weight: 700; padding: 14px 28px; border-radius: 8px; text-decoration: none; margin-bottom: 16px;">
@@ -181,7 +181,7 @@ ${ctaBox}
   <li><strong>Up to 4-storey reach</strong> — houses, flats and commercial buildings</li>
   <li><strong>Before and after photos</strong> with every job</li>
   <li><strong>Fully insured, trained engineers</strong></li>
-  <li><strong>A 1-year service guarantee</strong></li>
+  <li><strong>Complete downpipe flow testing on every job</strong></li>
   <li><strong>Clear pricing with no hidden costs</strong></li>
 </ul>
 
