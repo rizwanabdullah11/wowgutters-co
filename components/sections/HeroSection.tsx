@@ -110,24 +110,27 @@ export default function HeroSection() {
                   <span className="title-bottom">{h.bottom}</span>
                 </div>
               ))}
-              <h1 className="hero-title animate-fade-in-up delay-100">
+              {/* SEO (Dec 2026): only the headline words are the <h1>; the tagline line sits outside it. Same look. */}
+              <div className="hero-title animate-fade-in-up delay-100">
                 <div className={`headline-slider ${isAnimating ? 'headline-hidden' : 'headline-visible'}`}>
-                  <span className="title-prefix">{HERO_HEADLINES[headlineIndex].prefix}</span>{' '}
-                  <span className="title-service">{HERO_HEADLINES[headlineIndex].service}</span>
-                  {HERO_HEADLINES[headlineIndex].highlight && (
-                    <>
-                      {' '}
-                      <span className="title-highlight">
-                        {HERO_HEADLINES[headlineIndex].highlight}
-                      </span>
-                    </>
-                  )}
+                  <h1 style={{ display: 'inline', font: 'inherit', letterSpacing: 'inherit', textTransform: 'inherit', margin: 0, padding: 0 }}>
+                    <span className="title-prefix">{HERO_HEADLINES[headlineIndex].prefix}</span>{' '}
+                    <span className="title-service">{HERO_HEADLINES[headlineIndex].service}</span>
+                    {HERO_HEADLINES[headlineIndex].highlight && (
+                      <>
+                        {' '}
+                        <span className="title-highlight">
+                          {HERO_HEADLINES[headlineIndex].highlight}
+                        </span>
+                      </>
+                    )}
+                  </h1>
                   {' '}<br />
                   <span className="title-bottom">
                     {HERO_HEADLINES[headlineIndex].bottom}
                   </span>
                 </div>
-              </h1>
+              </div>
             </div>
 
             {/* Subtext */}

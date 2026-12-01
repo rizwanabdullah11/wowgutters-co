@@ -19,6 +19,8 @@ import AreaServicesHub from '@/components/navigation/AreaServicesHub';
 import GoogleReviewsBlock from '@/components/sections/GoogleReviewsBlock';
 import BirminghamHubLink from '@/components/seo/BirminghamHubLink';
 import { normalizeAreaHeroTitle } from '@/lib/areaHeroTitle';
+import { isIndexableArea } from '@/lib/areaIndexPolicy';
+import { areaPath } from '@/lib/areaSlugs';
 import { gutterPriceSentence, localiseGuarantees, roofPriceSentence, whatsappLine } from '@/lib/localVariants';
 
 
@@ -138,6 +140,23 @@ export default function CityGutterCleaningPage({
       {/* Reviews straight after the hero, like the homepage (Nov 2026) */}
       <GoogleReviewsBlock city={data.city} className="bg-white" />
       {serviceKind === 'gutter' && data.slug !== 'birmingham' && !bottomSlot ? <BirminghamHubLink place={data.city} /> : null}
+      {/* Dec 1 2026: town repair pages (noindex,follow) had no link to the indexable cleaning page
+          for the same town, e.g. /gutter-repair-solihull/ → /gutter-cleaning-solihull/. */}
+      {serviceKind === 'repair' && !bottomSlot && isIndexableArea('gutter-cleaning', data.slug) ? (
+        <section className="py-6 px-4 bg-white">
+          <p className="max-w-4xl mx-auto text-center text-slate-700 text-lg">
+            Need your gutters cleared as well? See our{' '}
+            <Link
+              href={areaPath(data.slug)}
+              className="font-bold underline underline-offset-2"
+              style={{ color: colors.primary }}
+            >
+              gutter cleaning in {data.city}
+            </Link>{' '}
+            page for fixed prices and before &amp; after photos.
+          </p>
+        </section>
+      ) : null}
 
       <section className="py-16 px-4 bg-white border-b border-slate-100">
         <div className="max-w-6xl mx-auto">

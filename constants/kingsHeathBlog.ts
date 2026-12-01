@@ -25,7 +25,7 @@ const ctaBox = `
 
 export const kingsHeathBlogPost: BlogPost = {
   id: 'gutter-cleaning-kings-heath',
-  seoTitle: 'Kings Heath B14 Gutter Guide: Trees, Terraces & Damp | WOW Gutters',
+  seoTitle: 'Kings Heath B14 Gutter Guide: Trees & Damp | WOW Gutters',
   title: "Kings Heath B14 Gutters: What Local Homes Face and When to Clean Them",
   excerpt:
     'A local guide to gutters in Kings Heath B14: how terraces, interwar semis and the parks affect blockages, the warning signs to look for, and when to book a clean.',

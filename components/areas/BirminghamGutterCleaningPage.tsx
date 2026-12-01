@@ -16,6 +16,37 @@ import AreaServicesHub from '@/components/navigation/AreaServicesHub';
 import GoogleReviewsBlock from '@/components/sections/GoogleReviewsBlock';
 import { GUTTER_PRICING_PACKAGES, GUTTER_ADDON_SERVICES, formatGbp } from '@/constants/gutterPricing';
 
+const BIRMINGHAM_AREA_LINKS: { slug: string; label: string }[] = [
+  { slug: 'edgbaston', label: 'Edgbaston' },
+  { slug: 'harborne', label: 'Harborne' },
+  { slug: 'moseley', label: 'Moseley' },
+  { slug: 'kings-heath', label: 'Kings Heath' },
+  { slug: 'erdington', label: 'Erdington' },
+  { slug: 'selly-oak', label: 'Selly Oak' },
+  { slug: 'northfield', label: 'Northfield' },
+  { slug: 'acocks-green', label: 'Acocks Green' },
+  { slug: 'hall-green', label: 'Hall Green' },
+  { slug: 'great-barr', label: 'Great Barr' },
+  { slug: 'kings-norton', label: 'Kings Norton' },
+  { slug: 'bournville', label: 'Bournville' },
+  { slug: 'yardley', label: 'Yardley' },
+  { slug: 'quinton', label: 'Quinton' },
+  { slug: 'sutton-coldfield', label: 'Sutton Coldfield' },
+  { slug: 'lea-hall', label: 'Lea Hall' },
+];
+
+const NEARBY_TOWN_LINKS: { slug: string; label: string }[] = [
+  { slug: 'solihull', label: 'Solihull' },
+  { slug: 'west-bromwich', label: 'West Bromwich' },
+  { slug: 'smethwick', label: 'Smethwick' },
+  { slug: 'oldbury', label: 'Oldbury' },
+  { slug: 'halesowen', label: 'Halesowen' },
+  { slug: 'dudley', label: 'Dudley' },
+  { slug: 'walsall', label: 'Walsall' },
+  { slug: 'wolverhampton', label: 'Wolverhampton' },
+  { slug: 'stourbridge', label: 'Stourbridge' },
+];
+
 /** Hero USP tags with icons. */
 const HERO_USP_PILLS: { label: string; Icon: LucideIcon }[] = [
   { label: 'No ladders', Icon: Cable },
@@ -175,7 +206,7 @@ export default function BirminghamGutterCleaningPage() {
             <span className="title-line">Gutter Cleaning Birmingham</span>
             {' '}<br />
             <span className="title-accent" style={{ color: colors.primary }}>
-              WOW Gutters Ltd
+              From £100 · No Ladders
             </span>
           </h1>
 
@@ -605,6 +636,43 @@ export default function BirminghamGutterCleaningPage() {
               </p>
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* SEO (Dec 2026): hub → spoke links so every Birmingham area page gets link equity from the money page. */}
+      <section aria-labelledby="bham-areas-heading" className="py-16 px-4 bg-slate-50 border-t border-slate-100">
+        <div className="max-w-6xl mx-auto">
+          <h2 id="bham-areas-heading" className="text-3xl md:text-4xl font-black text-slate-900 text-center mb-3">
+            Areas we cover in Birmingham
+          </h2>
+          <p className="text-slate-600 text-center max-w-2xl mx-auto mb-8">
+            Same fixed prices and ground-level vacuum service in every Birmingham postcode. Pick your area for local details.
+          </p>
+          <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 list-none p-0 m-0">
+            {BIRMINGHAM_AREA_LINKS.map(({ slug, label }) => (
+              <li key={slug}>
+                <Link
+                  href={areaPath(slug)}
+                  className="block rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:border-[#19C58B] hover:text-[#0f9e6e] transition-colors"
+                >
+                  Gutter cleaning {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h3 className="text-xl font-bold text-slate-900 text-center mt-10 mb-4">Nearby towns</h3>
+          <ul className="flex flex-wrap justify-center gap-3 list-none p-0 m-0">
+            {NEARBY_TOWN_LINKS.map(({ slug, label }) => (
+              <li key={slug}>
+                <Link
+                  href={areaPath(slug)}
+                  className="inline-block rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:border-[#19C58B] transition-colors"
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

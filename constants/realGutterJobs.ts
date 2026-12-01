@@ -115,6 +115,29 @@ export const REAL_GUTTER_JOBS: RealGutterJob[] = [
  *   ],
  */
 export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
+  bournville: [
+    {
+      id: 'bournville-b30-leaf-moss-gutter-dec-2026',
+      title: 'Leaves and moss cleared from a Bournville B30 gutter',
+      summary:
+        'Autumn leaves and moss off the concrete roof tiles had packed this black uPVC gutter run along an extension roof. We cleared the full length from ground level using our high-reach vacuum (nozzle visible at the bottom of the before shot) and checked the result with our pole camera: the after photo shows the channel completely clear up to the lead flashing. Before at 13:30, after at 13:35.',
+      area: 'Bournville B30',
+      date: '1 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/bournville-page/gutter-cleaning-bournville-b30-before.jpeg',
+          alt: 'Before gutter cleaning in Bournville B30 – black uPVC gutter packed with autumn leaves and moss below concrete roof tiles',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/bournville-page/gutter-cleaning-bournville-b30-after.jpeg',
+          alt: 'After gutter cleaning in Bournville B30 – the same black gutter run completely cleared up to the lead flashing',
+          label: 'After',
+        },
+      ],
+    },
+  ],
   'kings-heath': [
     {
       id: 'kings-heath-b14-moss-packed-gutter-nov-2026',

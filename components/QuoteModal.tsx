@@ -142,7 +142,7 @@ export default function QuoteModal({
             <div className="bg-gray-50 rounded-lg p-6 text-left">
               <h3 className="font-bold text-gray-900 mb-4 text-center">What Happens Next?</h3>
               <div className="space-y-3">
-                {["We'll review your quote request within 24 hours","Our team will contact you to discuss details","We'll provide a detailed quote and schedule your service"].map((t, i) => (
+                {["We'll call or WhatsApp you back shortly – usually the same day","We'll confirm your fixed price before any work starts","We'll book your clean at a time that suits you"].map((t, i) => (
                   <div key={i} className="flex gap-3">
                     <div className="flex-shrink-0 w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-sm font-bold">{i + 1}</div>
                     <p className="text-sm text-gray-700">{t}</p>
