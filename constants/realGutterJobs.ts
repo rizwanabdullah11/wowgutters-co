@@ -115,6 +115,9 @@ export const REAL_GUTTER_JOBS: RealGutterJob[] = [
  *   ],
  */
 export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
+  // Dec 2 2026: a `solihull` entry using the general /jobs/ photos labelled "Solihull & West Midlands"
+  // was removed — those photos are not confirmed Solihull jobs (see the rule at the top of this file).
+  // Add Solihull back only with real Solihull photos, area and date from the owner.
   bournville: [
     {
       id: 'bournville-b30-leaf-moss-gutter-dec-2026',

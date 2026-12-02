@@ -16,7 +16,7 @@ const SOURCE_PATHS = new Set([
 const LINKS = [
   { href: '/gutter-repair-birmingham/', label: 'Gutter repairs in Birmingham', note: 'Leaks, sagging runs and broken brackets — from £30' },
   { href: '/gutter-cleaning-near-me/', label: 'Gutter cleaning near me', note: 'Local technicians across the West Midlands — from £100' },
-  { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning in Birmingham', note: 'Ground-level vacuum, before & after photos' },
+  { href: '/', label: 'Gutter cleaning in Birmingham', note: 'Ground-level vacuum, before & after photos' },
   { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning in Northfield', note: 'B31 homes and businesses' },
   { href: '/gutter-cleaning-kidderminster/', label: 'Gutter cleaning in Kidderminster', note: 'DY10 and DY11 properties' },
 ];

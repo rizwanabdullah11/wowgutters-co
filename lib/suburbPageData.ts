@@ -23,7 +23,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Moseley',
     areasCoveredText: 'Kings Heath, Balsall Heath, Sparkhill | Stirchley, Bournville, Selly Park | Hall Green, Billesley | Nearby: Birmingham city centre, Harborne, Edgbaston',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
@@ -72,7 +72,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Weoley Castle',
     areasCoveredText: 'Selly Oak, Harborne, Bartley Green | Northfield, Kings Norton, Shenley Fields | Nearby: Birmingham city centre, Edgbaston, Quinton',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/blog/gutter-cleaning-selly-oak/', label: 'Selly Oak B29 gutter guide' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
@@ -122,7 +122,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around West Heath',
     areasCoveredText: 'Northfield, Longbridge, Kings Norton | Cofton Hackett, Turves Green, Rubery | Nearby: Birmingham city centre, Selly Oak, Bournville',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-norton/', label: 'Gutter cleaning Kings Norton' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -170,7 +170,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Witton',
     areasCoveredText: 'Aston, Perry Barr, Erdington | Nechells, Aston University area, Birchfield | Nearby: Birmingham city centre, Handsworth, Lozells',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -219,7 +219,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Sutton Coldfield, Boldmere, Four Oaks | Erdington, New Oscott, Mere Green | Nearby: Birmingham city centre, Streetly, Walmley',
     areaLinks: [
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -267,7 +267,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Yardley',
     areasCoveredText: 'Acocks Green, Stechford, Sheldon | Kitts Green, Bordesley Green, Small Heath | Nearby: Birmingham city centre, Solihull, Hall Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
@@ -316,7 +316,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Yardley Wood',
     areasCoveredText: 'Billesley, Kings Heath, Hall Green | Shirley, Warstock, Highter\'s Heath | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
@@ -365,7 +365,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Turves Green',
     areasCoveredText: 'West Heath, Northfield, Longbridge | Kings Norton, Rednal, Rubery | Nearby: Birmingham city centre, Selly Oak, Bournville',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-west-heath/', label: 'Gutter cleaning West Heath' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
@@ -414,7 +414,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Tyseley',
     areasCoveredText: 'Sparkhill, Acocks Green, Yardley | Small Heath, Hall Green, Greet | Nearby: Birmingham city centre, Balsall Heath, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sparkhill/', label: 'Gutter cleaning Sparkhill' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
@@ -463,7 +463,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Ward End',
     areasCoveredText: 'Stechford, Bordesley Green, Hodge Hill | Shard End, Bromford, Washwood Heath | Nearby: Birmingham city centre, Yardley, Small Heath',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
       { href: '/gutter-cleaning-shard-end/', label: 'Gutter cleaning Shard End' },
@@ -512,7 +512,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Washwood Heath',
     areasCoveredText: 'Ward End, Saltley, Hodge Hill | Aston, Alum Rock, Nechells | Nearby: Birmingham city centre, Erdington, Bordesley Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-ward-end/', label: 'Gutter cleaning Ward End' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
@@ -561,7 +561,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Shirley',
     areasCoveredText: 'Solihull, Olton, Hall Green, Yardley Wood | Cheswick Green, Dickens Heath, Monkspath | Nearby: Birmingham city centre, Dorridge, Knowle',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-yardley-wood/', label: 'Gutter cleaning Yardley Wood' },
@@ -610,7 +610,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Sheldon',
     areasCoveredText: 'Yardley, Stechford, Solihull, Marston Green | Elmdon, Kitts Green, Lea Hall | Nearby: Birmingham city centre, Chelmsley Wood, Coleshill',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
@@ -659,7 +659,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Shenley Fields',
     areasCoveredText: 'Weoley Castle, Selly Oak, Northfield | Bartley Green, Kings Norton, California | Nearby: Birmingham city centre, University of Birmingham, Harborne',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-weoley-castle/', label: 'Gutter cleaning Weoley Castle' },
@@ -708,7 +708,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Shenley Green',
     areasCoveredText: 'Weoley Castle, Northfield, Kings Norton | Selly Oak, Rubery, California, Frankley | Nearby: Birmingham city centre, University of Birmingham, Longbridge',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-weoley-castle/', label: 'Gutter cleaning Weoley Castle' },
@@ -757,7 +757,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Stechford',
     areasCoveredText: 'Yardley, Shard End, Acocks Green, Hodge Hill | Birmingham, Sheldon | Nearby: Solihull, Castle Bromwich, Chelmsley Wood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-shard-end/', label: 'Gutter cleaning Shard End' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
@@ -806,7 +806,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Stirchley',
     areasCoveredText: 'Bournville, Kings Heath, Selly Park, Cotteridge | Kings Norton, Birmingham city centre | Nearby: Edgbaston, Harborne, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-bournville/', label: 'Gutter cleaning Bournville' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-selly-park/', label: 'Gutter cleaning Selly Park' },
@@ -855,7 +855,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Streetly',
     areasCoveredText: 'Sutton Coldfield, Four Oaks, Little Aston | Walsall, Aldridge, Great Barr | Nearby: Birmingham city centre, Lichfield, Mere Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
       { href: '/gutter-cleaning-little-aston/', label: 'Gutter cleaning Little Aston' },
@@ -904,7 +904,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Sutton Coldfield',
     areasCoveredText: 'Boldmere, Four Oaks, Walmley, Mere Green, Maney | Erdington, Lichfield, Little Aston | Nearby: Birmingham city centre, Streetly, Wylde Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
       { href: '/gutter-cleaning-boldmere/', label: 'Gutter cleaning Boldmere' },
       { href: '/gutter-cleaning-walmley/', label: 'Gutter cleaning Walmley' },
@@ -953,7 +953,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Perry Barr',
     areasCoveredText: 'Great Barr, Handsworth, Kingstanding, Hamstead | Birmingham city centre, Aston, Witton | Nearby: Walsall, Sutton Coldfield, Erdington',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-handsworth/', label: 'Gutter cleaning Handsworth' },
@@ -1002,7 +1002,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Perry Common',
     areasCoveredText: 'Erdington, Kingstanding, Sutton Coldfield | Perry Barr, Stockland Green | Nearby: Birmingham city centre, Great Barr, Witton',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
@@ -1051,7 +1051,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Queslett',
     areasCoveredText: 'Great Barr, Kingstanding, Perry Barr | Walsall, Pheasey, Streetly | Nearby: Birmingham city centre, Sutton Coldfield, West Bromwich',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
@@ -1100,7 +1100,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Quinton',
     areasCoveredText: 'Harborne, Bartley Green, Halesowen | Edgbaston, Woodgate, California | Nearby: Birmingham city centre, Bearwood, Oldbury',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-bartley-green/', label: 'Gutter cleaning Bartley Green' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
@@ -1149,7 +1149,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Rednal',
     areasCoveredText: 'Rubery, Longbridge, Northfield | Kings Norton, Cofton Hackett, Barnt Green | Nearby: Birmingham city centre, Bromsgrove, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-rubery/', label: 'Gutter cleaning Rubery' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
@@ -1198,7 +1198,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Rubery',
     areasCoveredText: 'Rednal, Longbridge, Northfield | Kings Norton, Cofton Hackett, Bromsgrove | Nearby: Birmingham city centre, Selly Oak, Barnt Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-rednal/', label: 'Gutter cleaning Rednal' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
@@ -1247,7 +1247,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Nechells',
     areasCoveredText: 'Aston, Saltley, Washwood Heath | Birmingham city centre, Vauxhall, Duddeston | Nearby: Ward End, Hodge Hill, Erdington',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-saltley/', label: 'Gutter cleaning Saltley' },
       { href: '/gutter-cleaning-washwood-heath/', label: 'Gutter cleaning Washwood Heath' },
@@ -1296,7 +1296,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around New Oscott',
     areasCoveredText: 'Sutton Coldfield, Wylde Green, Erdington | Perry Common, Kingstanding | Nearby: Birmingham city centre, Boldmere, Four Oaks',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-wylde-green/', label: 'Gutter cleaning Wylde Green' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
@@ -1345,7 +1345,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Northfield',
     areasCoveredText: 'Longbridge, Bournville, Kings Norton | Frankley, Turves Green, Rubery | Nearby: Birmingham city centre, Selly Oak, Bromsgrove',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
       { href: '/gutter-cleaning-bournville/', label: 'Gutter cleaning Bournville' },
       { href: '/gutter-cleaning-kings-norton/', label: 'Gutter cleaning Kings Norton' },
@@ -1394,7 +1394,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Kings Norton',
     areasCoveredText: 'Northfield, Bournville, Cotteridge | Kings Heath, Stirchley, Moseley | Nearby: Birmingham city centre, Redditch, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-bournville/', label: 'Gutter cleaning Bournville' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
@@ -1443,7 +1443,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Kingstanding',
     areasCoveredText: 'Great Barr, Perry Barr, Erdington, Sutton Coldfield | Walsall, Queslett | Nearby: Birmingham city centre, Handsworth, Hamstead',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
@@ -1492,7 +1492,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Kitts Green',
     areasCoveredText: 'Yardley, Stechford, Sheldon | Bordesley Green, Shard End | Nearby: Birmingham city centre, Solihull, Acocks Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-sheldon/', label: 'Gutter cleaning Sheldon' },
@@ -1541,7 +1541,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Ladywood',
     areasCoveredText: 'Birmingham city centre, Edgbaston, Harborne | Jewellery Quarter, Broad Street | Nearby: Hockley, Smethwick, Bearwood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-jewellery-quarter/', label: 'Gutter cleaning Jewellery Quarter' },
@@ -1590,7 +1590,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Lee Bank',
     areasCoveredText: 'Birmingham city centre, Edgbaston, Highgate | Ladywood, Five Ways, Broad Street | Nearby: Harborne, Moseley, Kings Heath',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
       { href: '/gutter-cleaning-highgate/', label: 'Gutter cleaning Highgate' },
@@ -1639,7 +1639,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Longbridge',
     areasCoveredText: 'Northfield, Rubery, Rednal | Kings Norton, Cofton Hackett | Nearby: Birmingham city centre, Bromsgrove, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-rubery/', label: 'Gutter cleaning Rubery' },
       { href: '/gutter-cleaning-rednal/', label: 'Gutter cleaning Rednal' },
@@ -1688,7 +1688,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Lozells',
     areasCoveredText: 'Handsworth, Aston, Birmingham city centre | Perry Barr, Witton, Hockley | Nearby: Jewellery Quarter, Nechells, Ladywood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-handsworth/', label: 'Gutter cleaning Handsworth' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
@@ -1737,7 +1737,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Mere Green',
     areasCoveredText: 'Sutton Coldfield, Four Oaks, Little Aston | Streetly, Wylde Green | Nearby: Birmingham city centre, Lichfield, Tamworth',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
       { href: '/gutter-cleaning-streetly/', label: 'Gutter cleaning Streetly' },
@@ -1786,7 +1786,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Minworth',
     areasCoveredText: 'Sutton Coldfield, Walmley, Castle Vale | Erdington, Castle Bromwich | Nearby: Birmingham city centre, Tamworth, Lichfield',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-walmley/', label: 'Gutter cleaning Walmley' },
       { href: '/gutter-cleaning-castle-vale/', label: 'Gutter cleaning Castle Vale' },
@@ -1835,7 +1835,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hawkesley',
     areasCoveredText: 'Kings Norton, Longbridge, Northfield | Turves Green, West Heath | Nearby: Birmingham city centre, Rubery, Rednal',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-norton/', label: 'Gutter cleaning Kings Norton' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
@@ -1884,7 +1884,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hay Mills',
     areasCoveredText: 'Yardley, Small Heath, Bordesley Green | Birmingham city centre, Sparkbrook | Nearby: Acocks Green, Stechford, Hall Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-small-heath/', label: 'Gutter cleaning Small Heath' },
       { href: '/gutter-cleaning-bordesley-green/', label: 'Gutter cleaning Bordesley Green' },
@@ -1933,7 +1933,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Highgate',
     areasCoveredText: 'Birmingham city centre, Balsall Heath, Moseley | Sparkbrook, Edgbaston, Lee Bank | Nearby: Kings Heath, Stirchley, Hall Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-balsall-heath/', label: 'Gutter cleaning Balsall Heath' },
       { href: '/gutter-cleaning-moseley/', label: 'Gutter cleaning Moseley' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
@@ -1982,7 +1982,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Highter\u2019s Heath',
     areasCoveredText: 'Kings Heath, Hall Green, Yardley Wood | Warstock, Billesley, Shirley | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-yardley-wood/', label: 'Gutter cleaning Yardley Wood' },
@@ -2031,7 +2031,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hockley',
     areasCoveredText: 'Jewellery Quarter, Birmingham city centre, Handsworth | Ladywood, Aston, Lozells | Nearby: Edgbaston, Perry Barr, Smethwick',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-jewellery-quarter/', label: 'Gutter cleaning Jewellery Quarter' },
       { href: '/gutter-cleaning-handsworth/', label: 'Gutter cleaning Handsworth' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
@@ -2080,7 +2080,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hodge Hill',
     areasCoveredText: 'Stechford, Shard End, Castle Bromwich | Birmingham, Buckland End | Nearby: Solihull, Chelmsley Wood, Erdington',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-shard-end/', label: 'Gutter cleaning Shard End' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
@@ -2129,7 +2129,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hollywood',
     areasCoveredText: 'Wythall, Kings Heath, Yardley Wood | Solihull, Redditch, Shirley | Nearby: Birmingham city centre, Bromsgrove, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-wythall/', label: 'Gutter cleaning Wythall' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
@@ -2178,7 +2178,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around the Jewellery Quarter',
     areasCoveredText: 'Birmingham city centre, Hockley, Ladywood | Edgbaston, Aston, Lee Bank | Nearby: Handsworth, Smethwick, Harborne',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hockley/', label: 'Gutter cleaning Hockley' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
@@ -2227,7 +2227,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Five Ways',
     areasCoveredText: 'Edgbaston, Harborne, Ladywood | Lee Bank, Birmingham city centre | Nearby: Moseley, Kings Heath, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
@@ -2325,7 +2325,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Frankley',
     areasCoveredText: 'Rubery, Rednal, Longbridge | Halesowen, Bromsgrove | Nearby: Northfield, Kings Norton, Birmingham',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-rubery/', label: 'Gutter cleaning Rubery' },
       { href: '/gutter-cleaning-rednal/', label: 'Gutter cleaning Rednal' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
@@ -2374,7 +2374,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Garretts Green',
     areasCoveredText: 'Sheldon, Yardley, Stechford | Bordesley Green, Kitts Green | Nearby: Birmingham city centre, Solihull, Chelmsley Wood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sheldon/', label: 'Gutter cleaning Sheldon' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
@@ -2423,7 +2423,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Gravelly Hill',
     areasCoveredText: 'Erdington, Witton, Aston | Stockland Green, Perry Common | Nearby: Birmingham city centre, Sutton Coldfield, Handsworth',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-witton/', label: 'Gutter cleaning Witton' },
@@ -2472,7 +2472,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Great Barr',
     areasCoveredText: 'Perry Barr, Hamstead, Kingstanding | Walsall, Handsworth Wood | Nearby: Birmingham city centre, Sutton Coldfield, West Bromwich',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-handsworth-wood/', label: 'Gutter cleaning Handsworth Wood' },
@@ -2521,7 +2521,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hall Green',
     areasCoveredText: 'Moseley, Acocks Green, Yardley Wood | Kings Heath, Sparkbrook | Nearby: Birmingham city centre, Solihull, Shirley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-moseley/', label: 'Gutter cleaning Moseley' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
@@ -2570,7 +2570,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bartley Green',
     areasCoveredText: 'Selly Oak, Northfield, Halesowen | Rubery, Woodgate, Harborne | Nearby: Birmingham city centre, Quinton, Frankley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/blog/gutter-cleaning-selly-oak/', label: 'Selly Oak B29 gutter guide' },
       { href: '/blog/gutter-cleaning-bartley-green/', label: 'Bartley Green gutter guide' },
@@ -2621,7 +2621,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Billesley',
     areasCoveredText: 'Moseley, Kings Heath, Hall Green | Acocks Green, Sparkbrook, Yardley Wood | Nearby: Birmingham city centre, Solihull, Shirley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-moseley/', label: 'Gutter cleaning Moseley' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
@@ -2670,7 +2670,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Birchfield',
     areasCoveredText: 'Handsworth, Aston, Perry Barr | Witton, Lozells, Kingstanding | Nearby: Birmingham city centre, Great Barr, Hamstead',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
@@ -2719,7 +2719,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Boldmere',
     areasCoveredText: 'Sutton Coldfield, Erdington, Wylde Green | Walmley, Four Oaks, Mere Green | Nearby: Birmingham city centre, Streetly, Minworth',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
@@ -2768,7 +2768,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bordesley Green',
     areasCoveredText: 'Small Heath, Hay Mills, Stechford | Yardley, Saltley, Alum Rock | Nearby: Birmingham city centre, Acocks Green, Sparkbrook',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-hay-mills/', label: 'Gutter cleaning Hay Mills' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
@@ -2816,7 +2816,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bournbrook',
     areasCoveredText: 'Selly Oak, Edgbaston, Harborne | Moseley, Stirchley, Kings Heath | Nearby: Birmingham city centre, Bournville, Cotteridge',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
@@ -2865,7 +2865,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bournville',
     areasCoveredText: 'Cotteridge, Stirchley, Selly Oak | Kings Norton, Northfield, Edgbaston | Nearby: Birmingham city centre, Harborne, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/blog/gutter-cleaning-selly-oak/', label: 'Selly Oak B29 gutter guide' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
@@ -2915,7 +2915,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Browns Green',
     areasCoveredText: 'Kings Heath, Solihull, Hall Green | Shirley, Yardley Wood, Billesley | Nearby: Birmingham city centre, Moseley, Acocks Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
@@ -2963,7 +2963,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around California',
     areasCoveredText: 'Frankley, Rubery, Longbridge | Halesowen, Rednal, Bartley Green | Nearby: Birmingham city centre, Northfield, Bromsgrove',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-frankley/', label: 'Gutter cleaning Frankley' },
       { href: '/gutter-cleaning-rubery/', label: 'Gutter cleaning Rubery' },
       { href: '/gutter-cleaning-halesowen/', label: 'Gutter cleaning Halesowen' },
@@ -3012,7 +3012,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Castle Vale',
     areasCoveredText: 'Erdington, Minworth, Castle Bromwich | Walmley, Bromford, Hodge Hill | Nearby: Birmingham city centre, Sutton Coldfield, Tamworth',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
@@ -3061,7 +3061,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Cotteridge',
     areasCoveredText: 'Bournville, Kings Norton, Stirchley | Selly Oak, Northfield, Edgbaston | Nearby: Birmingham city centre, Harborne, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
@@ -3110,7 +3110,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Digbeth',
     areasCoveredText: 'Birmingham city centre, Bordesley Green, Small Heath | Sparkbrook, Deritend, Highgate | Nearby: Nechells, Saltley, Edgbaston',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
       { href: '/gutter-cleaning-nechells/', label: 'Gutter cleaning Nechells' },
       { href: '/gutter-cleaning-highgate/', label: 'Gutter cleaning Highgate' },
@@ -3159,7 +3159,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Druids Heath',
     areasCoveredText: 'Solihull, Shirley, Hall Green | Yardley Wood, Kings Heath, Billesley | Nearby: Birmingham city centre, Moseley, Acocks Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
@@ -3208,7 +3208,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Balsall Heath',
     areasCoveredText: 'Moseley, Sparkbrook, Edgbaston | Highgate, Kings Heath, Birmingham city centre | Nearby: Harborne, Stirchley, Hall Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-moseley/', label: 'Gutter cleaning Moseley' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-sparkbrook/', label: 'Gutter cleaning Sparkbrook' },
@@ -3257,7 +3257,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Acocks Green',
     areasCoveredText: 'Yardley, Hall Green, Olton | Tyseley, Sparkhill, Sheldon | Nearby: Solihull, Birmingham city centre, Moseley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
@@ -3306,7 +3306,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Allens Cross',
     areasCoveredText: 'Quinton, Harborne, California | Woodgate, Bartley Green, Edgbaston | Nearby: Birmingham city centre, Bearwood, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-quinton/', label: 'Gutter cleaning Quinton' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
@@ -3355,7 +3355,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Alum Rock',
     areasCoveredText: 'Small Heath, Saltley, Ward End | Bordesley Green, Washwood Heath, Nechells | Nearby: Birmingham city centre, Hodge Hill, Stechford',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-small-heath/', label: 'Gutter cleaning Small Heath' },
       { href: '/gutter-cleaning-bordesley-green/', label: 'Gutter cleaning Bordesley Green' },
       { href: '/gutter-cleaning-nechells/', label: 'Gutter cleaning Nechells' },
@@ -3404,7 +3404,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Castle Bromwich',
     areasCoveredText: 'Hodge Hill, Chelmsley Wood, Water Orton | Minworth, Bromford, Stechford | Nearby: Birmingham city centre, Sutton Coldfield, Coleshill',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-steadchford/', label: 'Gutter cleaning Stechford' },
@@ -3453,7 +3453,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Chad Valley',
     areasCoveredText: 'Kings Norton, Northfield, Longbridge | Rubery, Cofton Hackett, Rednal | Nearby: Birmingham city centre, Bournville, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-norton/', label: 'Gutter cleaning Kings Norton' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
@@ -3502,7 +3502,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Chemical Heath',
     areasCoveredText: 'Bartley Green, California, Weoley Castle | Woodgate, Harborne, Quinton | Nearby: Birmingham city centre, Selly Oak, Edgbaston',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-bartley-green/', label: 'Gutter cleaning Bartley Green' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
@@ -3551,7 +3551,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Cofton Hackett',
     areasCoveredText: 'Rubery, Longbridge, Lickey | Rednal, Barnt Green, Blackwell | Nearby: Birmingham city centre, Kings Norton, Bromsgrove',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-longbridge/', label: 'Gutter cleaning Longbridge' },
       { href: '/gutter-cleaning-kings-norton/', label: 'Gutter cleaning Kings Norton' },
       { href: '/gutter-cleaning-northfield/', label: 'Gutter cleaning Northfield' },
@@ -3600,7 +3600,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Fox Hollies',
     areasCoveredText: 'Hall Green, Acocks Green, Yardley Wood | Sparkhill, Tyseley, Shirley | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-yardley-wood/', label: 'Gutter cleaning Yardley Wood' },
@@ -3649,7 +3649,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Gilbertstone',
     areasCoveredText: 'Hall Green, Yardley, Acocks Green | Sparkhill, Tyseley, Shirley | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
@@ -3698,7 +3698,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Glebe Farm',
     areasCoveredText: 'Stechford, Kitts Green, Lea Hall | Sheldon, Yardley, Hodge Hill | Nearby: Birmingham city centre, Solihull, Chelmsley Wood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-steadchford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-kitts-green/', label: 'Gutter cleaning Kitts Green' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
@@ -3747,7 +3747,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hamstead',
     areasCoveredText: 'Great Barr, Perry Barr, West Bromwich | Handsworth Wood, Kingstanding, Oldbury | Nearby: Birmingham city centre, Walsall, Sutton Coldfield',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
       { href: '/gutter-cleaning-west-bromwich/', label: 'Gutter cleaning West Bromwich' },
@@ -3796,7 +3796,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Hill Cross',
     areasCoveredText: 'Hall Green, Sparkhill, Acocks Green | Tyseley, Shirley, Yardley Wood | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-hall-green/', label: 'Gutter cleaning Hall Green' },
       { href: '/gutter-cleaning-sparkhill/', label: 'Gutter cleaning Sparkhill' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
@@ -3845,7 +3845,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around King Edward',
     areasCoveredText: 'Edgbaston, Harborne, Selly Oak | Birmingham city centre, Five Ways, Moseley | Nearby: Kings Heath, Bournbrook, Bearwood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
@@ -3895,7 +3895,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Sutton Coldfield, Wylde Green, Erdington | Walmley, Boldmere, Four Oaks | Nearby: Birmingham city centre, Kingstanding, New Oscott',
     areaLinks: [
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-wylde-green/', label: 'Gutter cleaning Wylde Green' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -3943,7 +3943,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Marston Green',
     areasCoveredText: 'Chelmsley Wood, Solihull, Castle Bromwich | Coleshill, Bickenhill, Elmdon | Nearby: Birmingham city centre, Yardley, Sheldon',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-chelmsley-wood/', label: 'Gutter cleaning Chelmsley Wood' },
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
@@ -3992,7 +3992,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Moor Green',
     areasCoveredText: 'Kingstanding, Erdington, Perry Barr | Great Barr, Witton, Birchfield | Nearby: Birmingham city centre, Handsworth, Lozells',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
@@ -4041,7 +4041,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Newtown',
     areasCoveredText: 'Aston, Hockley, Ladywood | Winson Green, Lozells, Birmingham city centre | Nearby: Handsworth, Jewellery Quarter, Nechells',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-hockley/', label: 'Gutter cleaning Hockley' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
@@ -4090,7 +4090,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Old Oscott',
     areasCoveredText: 'Sutton Coldfield, Erdington, Walmley | Kingstanding, New Oscott, Mere Green | Nearby: Birmingham city centre, Four Oaks, Wylde Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-walmley/', label: 'Gutter cleaning Walmley' },
@@ -4139,7 +4139,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Pype Hayes',
     areasCoveredText: 'Erdington, Sutton Coldfield, Walmley | Minworth, Castle Vale, Tyburn | Nearby: Birmingham city centre, Kingstanding, Wylde Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
       { href: '/gutter-cleaning-walmley/', label: 'Gutter cleaning Walmley' },
@@ -4189,7 +4189,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Sutton Coldfield, Four Oaks, Mere Green | Streetly, Little Aston, Boldmere | Nearby: Birmingham city centre, Lichfield, Walsall',
     areaLinks: [
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-four-oaks/', label: 'Gutter cleaning Four Oaks' },
       { href: '/gutter-cleaning-streetly/', label: 'Gutter cleaning Streetly' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4237,7 +4237,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Short Heath',
     areasCoveredText: 'Erdington, Kingstanding, Pype Hayes | Perry Common, Stockland Green, Witton | Nearby: Birmingham city centre, Sutton Coldfield, Great Barr',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-pype-hayes/', label: 'Gutter cleaning Pype Hayes' },
@@ -4286,7 +4286,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Stockland Green',
     areasCoveredText: 'Stechford, Castle Bromwich, Ward End | Hodge Hill, Bromford, Shard End | Nearby: Birmingham city centre, Yardley, Erdington',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
@@ -4335,7 +4335,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Tyburn',
     areasCoveredText: 'Castle Vale, Erdington, Minworth | Walmley, Pype Hayes, Bromford | Nearby: Birmingham city centre, Sutton Coldfield, Castle Bromwich',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-castle-vale/', label: 'Gutter cleaning Castle Vale' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-walmley/', label: 'Gutter cleaning Walmley' },
@@ -4385,7 +4385,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Sutton Coldfield, Minworth, Erdington | Castle Bromwich, Pype Hayes, Tyburn | Nearby: Birmingham city centre, Wylde Green, Four Oaks',
     areaLinks: [
       { href: '/gutter-cleaning-sutton-coldfield/', label: 'Gutter cleaning Sutton Coldfield' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-erdington/', label: 'Gutter cleaning Erdington' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4433,7 +4433,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Weoley Hill',
     areasCoveredText: 'Selly Oak, Weoley Castle, Birmingham, Northfield | Harborne, Bournville, Kings Norton | Nearby: Edgbaston, University of Birmingham, Bartley Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-weoley-castle/', label: 'Gutter cleaning Weoley Castle' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
@@ -4482,7 +4482,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Worlds End',
     areasCoveredText: 'Alum Rock, Small Heath, Washwood Heath | Saltley, Bordesley Green, Nechells | Nearby: Birmingham city centre, Aston, Ward End',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-alum-rock/', label: 'Gutter cleaning Alum Rock' },
       { href: '/gutter-cleaning-small-heath/', label: 'Gutter cleaning Small Heath' },
       { href: '/gutter-cleaning-washwood-heath/', label: 'Gutter cleaning Washwood Heath' },
@@ -4531,7 +4531,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Summerfield',
     areasCoveredText: 'Winson Green, Ladywood, Jewellery Quarter | Hockley, Newtown, Edgbaston | Nearby: Birmingham city centre, Handsworth, Smethwick',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
       { href: '/gutter-cleaning-hockley/', label: 'Gutter cleaning Hockley' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4579,7 +4579,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Oscott',
     areasCoveredText: 'Kingstanding, Perry Barr, Great Barr | Perry Common, Hamstead, Witton | Nearby: Erdington, Sutton Coldfield, Birmingham city centre',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kingstanding/', label: 'Gutter cleaning Kingstanding' },
       { href: '/gutter-cleaning-great-barr/', label: 'Gutter cleaning Great Barr' },
       { href: '/gutter-cleaning-perry-barr/', label: 'Gutter cleaning Perry Barr' },
@@ -4628,7 +4628,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Warstock',
     areasCoveredText: 'Kings Heath, Maypole, Yardley Wood | Shirley, Tidbury Green, Wythall | Nearby: Birmingham city centre, Moseley, Selly Oak',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-yardley-wood/', label: 'Gutter cleaning Yardley Wood' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4676,7 +4676,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Maypole',
     areasCoveredText: 'Kings Heath, Warstock, Yardley Wood | Shirley, Dickens Heath, Earlswood | Nearby: Birmingham city centre, Moseley, Solihull',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kings-heath/', label: 'Gutter cleaning Kings Heath' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4724,7 +4724,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Vauxhall',
     areasCoveredText: 'Aston, Nechells, Duddeston | Saltley, Birmingham city centre, Eastside | Nearby: Digbeth, Bordesley, Small Heath',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
       { href: '/gutter-cleaning-nechells/', label: 'Gutter cleaning Nechells' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -4772,7 +4772,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Selly Park',
     areasCoveredText: 'Selly Oak, Bournbrook, Moseley | Kings Heath, Harborne, Edgbaston | Nearby: University of Birmingham, Stirchley, Cotteridge',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-selly-oak/', label: 'Gutter cleaning Selly Oak' },
       { href: '/gutter-cleaning-moseley/', label: 'Gutter cleaning Moseley' },
       { href: '/gutter-cleaning-harborne/', label: 'Gutter cleaning Harborne' },
@@ -4821,7 +4821,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bromford',
     areasCoveredText: 'Castle Bromwich, Hodge Hill, Buckland End | Stechford, Kitts Green, Washwood Heath | Nearby: Chelmsley Wood, Yardley, Birmingham city centre',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
       { href: '/gutter-cleaning-hodge-hill/', label: 'Gutter cleaning Hodge Hill' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
@@ -4870,7 +4870,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Duddeston',
     areasCoveredText: 'Nechells, Saltley, Aston | Vauxhall, Highgate, Birmingham city centre | Nearby: Balsall Heath, Digbeth, Bordesley Green',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-nechells/', label: 'Gutter cleaning Nechells' },
       { href: '/gutter-cleaning-saltley/', label: 'Gutter cleaning Saltley' },
       { href: '/gutter-cleaning-aston/', label: 'Gutter cleaning Aston' },
@@ -4919,7 +4919,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Lea Hall',
     areasCoveredText: 'Stechford, Kitts Green, Sheldon | Yardley, Bordesley Green, Hodge Hill | Nearby: Birmingham Business Park, Chelmsley Wood, Castle Bromwich',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-kitts-green/', label: 'Gutter cleaning Kitts Green' },
       { href: '/gutter-cleaning-sheldon/', label: 'Gutter cleaning Sheldon' },
@@ -4968,7 +4968,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around South Yardley',
     areasCoveredText: 'Yardley, Acocks Green, Sheldon | Stechford, Hall Green, Tyseley | Nearby: Birmingham city centre, Solihull, Olton',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-yardley/', label: 'Gutter cleaning Yardley' },
       { href: '/gutter-cleaning-acocks-green/', label: 'Gutter cleaning Acocks Green' },
       { href: '/gutter-cleaning-sheldon/', label: 'Gutter cleaning Sheldon' },
@@ -5017,7 +5017,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Tile Cross',
     areasCoveredText: 'Stechford, Marston Green, Chelmsley Wood | Kitts Green, Hodge Hill, Yardley | Nearby: Birmingham city centre, Solihull, Coleshill',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-stechford/', label: 'Gutter cleaning Stechford' },
       { href: '/gutter-cleaning-marston-green/', label: 'Gutter cleaning Marston Green' },
       { href: '/gutter-cleaning-chelmsley-wood/', label: 'Gutter cleaning Chelmsley Wood' },
@@ -5066,7 +5066,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Kingshurst',
     areasCoveredText: 'Chelmsley Wood, Fordbridge, Marston Green | Smith\'s Wood, Castle Bromwich, Birmingham Business Park | Nearby: Birmingham city centre, Solihull, Coleshill',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-chelmsley-wood/', label: 'Gutter cleaning Chelmsley Wood' },
       { href: '/gutter-cleaning-fordbridge/', label: 'Gutter cleaning Fordbridge' },
       { href: '/gutter-cleaning-castle-bromwich/', label: 'Gutter cleaning Castle Bromwich' },
@@ -5115,7 +5115,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Fordbridge',
     areasCoveredText: 'Kingshurst, Chelmsley Wood, Marston Green | Smith\'s Wood, Coleshill Heath, Bickenhill | Nearby: Birmingham city centre, Solihull, Castle Bromwich',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-kingshurst/', label: 'Gutter cleaning Kingshurst' },
       { href: '/gutter-cleaning-chelmsley-wood/', label: 'Gutter cleaning Chelmsley Wood' },
       { href: '/gutter-cleaning-marston-green/', label: 'Gutter cleaning Marston Green' },
@@ -5164,7 +5164,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Bordesley',
     areasCoveredText: 'Small Heath, Bordesley Green, Digbeth | Saltley, Nechells, Adderley Park | Nearby: Birmingham city centre, Sparkbrook, Yardley',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-small-heath/', label: 'Gutter cleaning Small Heath' },
       { href: '/gutter-cleaning-bordesley-green/', label: 'Gutter cleaning Bordesley Green' },
       { href: '/gutter-cleaning-digbeth/', label: 'Gutter cleaning Digbeth' },
@@ -5213,7 +5213,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredTitle: 'Areas We Cover Around Rotten Park',
     areasCoveredText: 'Ladywood, Edgbaston, Jewellery Quarter | Lee Bank, Winson Green, Hockley | Nearby: Birmingham city centre, Harborne, Bearwood',
     areaLinks: [
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-ladywood/', label: 'Gutter cleaning Ladywood' },
       { href: '/gutter-cleaning-edgbaston/', label: 'Gutter cleaning Edgbaston' },
       { href: '/gutter-cleaning-jewellery-quarter/', label: 'Gutter cleaning Jewellery Quarter' },
@@ -5263,7 +5263,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'NEC, Birmingham Airport, Solihull, Marston Green | Hampton-in-Arden, Catherine-de-Barnes | Nearby: Elmdon, Chelmsley Wood, Coleshill',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-marston-green/', label: 'Gutter cleaning Marston Green' },
       { href: '/gutter-cleaning-hampton-in-arden/', label: 'Gutter cleaning Hampton-in-Arden' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5410,7 +5410,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Birmingham Airport, NEC, Solihull, Sheldon | Marston Green, Bickenhill | Nearby: Olton, Yardley, Hall Green',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-sheldon/', label: 'Gutter cleaning Sheldon' },
       { href: '/gutter-cleaning-marston-green/', label: 'Gutter cleaning Marston Green' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5508,7 +5508,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Solihull, Shirley, Olton, Widney Manor | Cheswick Green, Dickens Heath, Tidbury Green | Nearby: Birmingham city centre, Dorridge, Knowle, Hockley Heath',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
       { href: '/gutter-cleaning-dickens-heath/', label: 'Gutter cleaning Dickens Heath' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5557,7 +5557,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Solihull town centre, Olton, Shirley | Hillfield, Monkspath, Blossomfield | Nearby: Birmingham city centre, Knowle, Dorridge, Hampton-in-Arden',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-olton/', label: 'Gutter cleaning Olton' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5606,7 +5606,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Chelmsley Wood, Kingshurst, Fordbridge | Marston Green, Castle Vale, Hodge Hill | Nearby: Solihull town centre, Birmingham city centre, Coleshill',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-chelmsley-wood/', label: 'Gutter cleaning Chelmsley Wood' },
       { href: '/gutter-cleaning-kingshurst/', label: 'Gutter cleaning Kingshurst' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5655,7 +5655,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Shirley, Monkspath, Cheswick Green | Solihull town centre, Yardley Wood, Hall Green | Nearby: Birmingham city centre, Dorridge, Knowle, Hockley Heath',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
       { href: '/gutter-cleaming-monkspath/', label: 'Gutter cleaning Monkspath' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5704,7 +5704,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Shirley, Dickens Heath, Cheswick Green | Monkspath, Hockley, Wythall, Earlswood | Nearby: Solihull town centre, Birmingham, Dorride, Knowle, Redditch',
     areaLinks: [
       { href: '/gutter-cleaning-solihull/', label: 'Gutter cleaning Solihull' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-shirley/', label: 'Gutter cleaning Shirley' },
       { href: '/gutter-cleaning-dicken-heath/', label: 'Gutter cleaning Dickens Heath' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -5753,7 +5753,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Bushbury, Dunstall Park, Fordhouses | Pendeford, Ashmore Park | Nearby: Wolverhampton city centre, Tettenhall, Bilston',
     areaLinks: [
       { href: '/gutter-cleaning-wolverhampton/', label: 'Gutter cleaning Wolverhampton' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-tettenhall/', label: 'Gutter cleaning Tettenhall' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
@@ -5801,7 +5801,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Compton, Tettenhall, Castlecroft | Wolverhampton city centre, Newbridge | Nearby: Penn, Merry Hill, Bilston',
     areaLinks: [
       { href: '/gutter-cleaning-wolverhampton/', label: 'Gutter cleaning Wolverhampton' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-tettenhall/', label: 'Gutter cleaning Tettenhall' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
@@ -5851,7 +5851,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
       { href: '/gutter-cleaning-wolverhampton/', label: 'Gutter cleaning Wolverhampton' },
       { href: '/gutter-cleaning-wednesfield/', label: 'Gutter cleaning Wednesfield' },
       { href: '/help/repair/', label: 'Gutter repairs' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
     whatsappPrefix: 'Heath Town',
@@ -5898,7 +5898,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areaLinks: [
       { href: '/gutter-cleaning-wolverhampton/', label: 'Gutter cleaning Wolverhampton' },
       { href: '/gutter-cleaning-fallings-park/', label: 'Gutter cleaning Fallings Park' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -5994,7 +5994,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areaLinks: [
       { href: '/gutter-cleaning-wolverhampton/', label: 'Gutter cleaning Wolverhampton' },
       { href: '/gutter-cleaning-bilston/', label: 'Gutter cleaning Bilston' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -6089,7 +6089,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Coventry city centre, Coundon, Radford | Whitmore Park, Allesley, Holbrooks | Nearby: Bedworth, Nuneaton, Meriden, Coleshill',
     areaLinks: [
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -6138,7 +6138,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
       { href: '/gutter-cleaning-keresley/', label: 'Gutter cleaning Keresley' },
       { href: '/gutter-cleaning-walsgrave/', label: 'Gutter cleaning Walsgrave' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -6187,7 +6187,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
       { href: '/gutter-cleaning-keresley/', label: 'Gutter cleaning Keresley' },
       { href: '/gutter-cleaning-longford/', label: 'Gutter cleaning Longford' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -6234,7 +6234,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Wood End, Foleshill, Longford | Courthouse Green, Walsgrave, Stoke Aldermoor | Nearby: Coventry city centre, Bedworth, Nuneaton',
     areaLinks: [
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-nuneaton/', label: 'Gutter cleaning Nuneaton' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
@@ -6331,7 +6331,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areaLinks: [
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
       { href: '/gutter-cleaning-allesley/', label: 'Gutter cleaning Allesley' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
     ],
@@ -6379,7 +6379,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areaLinks: [
       { href: '/gutter-cleaning-coventry/', label: 'Gutter cleaning Coventry' },
       { href: '/gutter-cleaning-walsgrave/', label: 'Gutter cleaning Walsgrave' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-nuneaton/', label: 'Gutter cleaning Nuneaton' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },
@@ -6476,7 +6476,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areasCoveredText: 'Smethwick, Warley, Oldbury | Harborne, Cape Hill, Edgbaston | Lightwoods Park, Quinton | Nearby: Birmingham city centre, Halesowen, Dudley',
     areaLinks: [
       { href: '/gutter-cleaning-smethwick/', label: 'Gutter cleaning Smethwick' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-warley/', label: 'Gutter cleaning Warley' },
       { href: '/gutter-cleaning-oldbury/', label: 'Gutter cleaning Oldbury' },
       { href: '/help/repair/', label: 'Gutter repairs' },
@@ -6526,7 +6526,7 @@ export const suburbPages: Record<string, SuburbPageData> = {
     areaLinks: [
       { href: '/gutter-cleaning-oldbury/', label: 'Gutter cleaning Oldbury' },
       { href: '/gutter-cleaning-bearwood/', label: 'Gutter cleaning Bearwood' },
-      { href: '/gutter-cleaning-birmingham/', label: 'Gutter cleaning Birmingham' },
+      { href: '/', label: 'Gutter cleaning Birmingham' },
       { href: '/gutter-cleaning-quinton/', label: 'Gutter cleaning Quinton' },
       { href: '/help/repair/', label: 'Gutter repairs' },
       { href: '/services/upvc-cleaning/', label: 'Fascia & soffit cleaning' },

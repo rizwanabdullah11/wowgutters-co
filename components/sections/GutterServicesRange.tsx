@@ -122,10 +122,11 @@ export default function GutterServicesRange() {
           <Link href="/services/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
             full services
           </Link>
-          , or see our dedicated{' '}
+          , or find your district on our{' '}
           <Link href="/gutter-cleaning-birmingham/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
-            Birmingham gutter cleaning page
-          </Link>
+            Birmingham areas and postcodes
+          </Link>{' '}
+          page
           .
         </p>
 

@@ -46,7 +46,7 @@ export const RECENT_JOBS: RecentJob[] = [
     area: 'Nechells, B7',
     before: '/nechells-gutter-cleaning-before.webp',
     after: '/nechells-gutter-cleaning-after.webp',
-    href: '/gutter-cleaning-birmingham/',
+    href: '/',
     linkLabel: 'Gutter cleaning in Birmingham',
   },
   {

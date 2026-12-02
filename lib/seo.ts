@@ -59,7 +59,7 @@ export function seoTitle(raw: string, opts: { keepSegments?: boolean } = {}): st
     segs.push(part);
   }
   if (segs.length === 0) return BRAND;
-  // Nov 2026: only /gutter-cleaning-birmingham/ targets "gutter cleaning birmingham" (lib/birminghamFocus.ts).
+  // Only ONE page targets "gutter cleaning birmingham" — the homepage since Dec 1 2026 (Option A, lib/birminghamFocus.ts).
   segs[0] = dropBirminghamSuffix(segs[0]);
   if (!opts.keepSegments) segs.splice(0, segs.length, ...withPriceHook(segs));
   const compose = (s: string[]) => (brandInCore ? s.join(' | ') : [...s, BRAND].join(' | '));

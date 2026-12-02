@@ -203,10 +203,11 @@ export default function BirminghamGutterCleaningPage() {
           </div>
 
           <h1 className="hero-title animate-fade-in-up delay-100">
-            <span className="title-line">Gutter Cleaning Birmingham</span>
+            {/* Dec 1 2026 (Option A): districts & postcodes page; the homepage targets "gutter cleaning birmingham". */}
+            <span className="title-line">Gutter Cleaning Across Birmingham</span>
             {' '}<br />
             <span className="title-accent" style={{ color: colors.primary }}>
-              From £100 · No Ladders
+              Every District &amp; Postcode
             </span>
           </h1>
 
@@ -253,6 +254,18 @@ export default function BirminghamGutterCleaningPage() {
 
       {/* Reviews straight after the hero, like the homepage (Nov 2026) */}
       <GoogleReviewsBlock city="Birmingham" className="bg-white" />
+
+      {/* Dec 1 2026 (Option A): one link up to the homepage, the main page for this search. */}
+      <section className="px-4 py-6 bg-white" aria-label="Main Birmingham gutter cleaning page">
+        <p className="max-w-3xl mx-auto text-center text-slate-700 text-base leading-relaxed">
+          This page lists the Birmingham districts and postcodes we cover. For how the service works, what is
+          included and booking, see our main{' '}
+          <Link href="/" className="font-bold text-emerald-700 underline underline-offset-2">
+            gutter cleaning Birmingham
+          </Link>{' '}
+          page.
+        </p>
+      </section>
 
       <section className="py-16 md:py-20 px-4 bg-white border-b border-slate-100">
         <div className="max-w-4xl mx-auto text-center">

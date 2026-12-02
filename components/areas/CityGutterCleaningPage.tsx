@@ -184,11 +184,19 @@ export default function CityGutterCleaningPage({
           </div>
         </section>
       ) : null}
-      {serviceKind === 'gutter' && !recentJobs?.length && realGutterJobsFor(data.slug) ? (
+      {(serviceKind === 'gutter' || serviceKind === 'repair') && !recentJobs?.length && realGutterJobsFor(data.slug) ? (
         <AreaRecentWork
           jobs={realGutterJobsFor(data.slug)}
-          heading={`Recent Gutter Cleaning in ${data.city} – Real Before & After`}
-          intro={`Unedited photos from a WOW Gutters job in ${data.city}, taken with our pole camera. Every clean comes with photos like these.`}
+          heading={
+            serviceKind === 'repair'
+              ? `Recent Gutter Clearance & Repair Checks in ${data.city} – Before & After`
+              : `Recent Gutter Cleaning in ${data.city} – Real Before & After`
+          }
+          intro={
+            serviceKind === 'repair'
+              ? `Unedited before & after photos from WOW Gutters jobs — showing how we clear blocked runs, inspect joints and brackets, and restore free-flowing gutters across ${data.city}.`
+              : `Unedited before & after photos from WOW Gutters jobs, taken with our pole camera. Every ${data.city} clean comes with before & after photo proof.`
+          }
         />
       ) : null}
 
