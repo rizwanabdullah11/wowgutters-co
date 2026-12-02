@@ -67,7 +67,8 @@ export default function Footer() {
   // Site-wide links to the main money pages, with exact-match anchors (Oct 2026 SEO:
   // Google was ranking the wrong page — or none — for these searches).
   const popularLinks = [
-    { name: 'Gutter Cleaning Birmingham', path: '/gutter-cleaning-birmingham/' },
+    { name: 'Gutter Cleaning Birmingham', path: '/' },
+    { name: 'Birmingham Areas & Postcodes', path: '/gutter-cleaning-birmingham/' },
     { name: 'Roof Cleaning Birmingham', path: '/roof-cleaning-birmingham/' },
     { name: 'Gutter Repairs Birmingham', path: '/gutter-repair-birmingham/' },
     { name: 'Gutter Installation Birmingham', path: '/gutter-installation-birmingham/' },
@@ -107,7 +108,7 @@ export default function Footer() {
                     (previously "gutter cleaning in Birmingham" linked to the homepage, which
                     made the homepage compete with /gutter-cleaning-birmingham/). */}
                 Professional{' '}
-                <Link href="/gutter-cleaning-birmingham/" className="footer-tagline-link">gutter cleaning in Birmingham</Link>,{' '}
+                <Link href="/" className="footer-tagline-link">gutter cleaning in Birmingham</Link>,{' '}
                 <Link href="/roof-cleaning-birmingham/" className="footer-tagline-link">roof cleaning in Birmingham</Link>{' '}
                 &amp; roofline services across the West Midlands
               </p>

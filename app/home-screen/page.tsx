@@ -16,6 +16,7 @@ import HelpIsHere from '@/components/sections/HelpIsHere';
 import HomepageSchema from '@/components/seo/HomepageSchema';
 import HomepageFAQSchema from '@/components/seo/HomepageFAQSchema';
 import HomepageWebSiteSchema from '@/components/seo/HomepageWebSiteSchema';
+import BeforeAfterShowcase from '@/components/sections/BeforeAfterShowcase';
 
 /** All sections statically imported so SSG HTML includes full body copy (audit 12.04). */
 export default function HomeScreen() {
@@ -27,6 +28,7 @@ export default function HomeScreen() {
       <HeroSection />
       <TrustPriceStrip />
       <HomeTrustReviews />
+      <BeforeAfterShowcase limit={4} />
       {/* <HomeServiceAreasHub /> — West Midlands area grid hidden from homepage UI */}
       <ProfessionalServices />
       <HowCanWeHelp />

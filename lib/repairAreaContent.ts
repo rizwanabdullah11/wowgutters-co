@@ -117,7 +117,9 @@ const REPAIR_ROW_FALLBACK =
 function repairSentences(text: string | undefined, fallback = ''): string {
   if (!text) return fallback;
   const sentences = text.match(/[^.!?]+[.!?]*/g) ?? [];
-  const kept = sentences.map((x) => x.trim()).filter((x) => x && !CLEANING_ONLY_RE.test(x));
+  const kept = sentences
+    .map((x) => x.trim())
+    .filter((x) => x && !CLEANING_ONLY_RE.test(x) && x.split(/\s+/).length >= 12);
   return kept.length ? transformTextToRepair(kept.join(' ')) : fallback;
 }
 

@@ -1098,7 +1098,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4129, longitude: -1.7782 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
+      { label: 'Gutter cleaning Birmingham', href: '/' },
       { label: 'Gutter repairs Solihull', href: '/gutter-repair-solihull/' },
       { label: 'Gutter cleaning Knowle', href: '/gutter-cleaning-knowle/' },
       { label: 'Gutter cleaning Dorridge', href: '/gutter-cleaning-dorridge/' },

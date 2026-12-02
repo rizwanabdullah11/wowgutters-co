@@ -87,10 +87,10 @@ export default function AreaServicesHub({
     .map((slug) => ({
       slug,
       label: areaLinkLabel(slug),
-      href: pathForKind(serviceKind, slug),
+      href: serviceKind === 'gutter' && slug === 'birmingham' ? '/' : pathForKind(serviceKind, slug),
     }))
     // Only link to nearby area pages that are still indexable (lib/area-index-policy.json).
-    .filter((l) => isIndexableAreaPath(l.href))
+    .filter((l) => l.href === '/' || isIndexableAreaPath(l.href))
     .slice(0, 6);
 
   // Add a fallback "nearby hub" link if the area is not in the primary list
@@ -99,8 +99,9 @@ export default function AreaServicesHub({
     for (const slug of fallback) {
       if (slug === currentSlug) continue;
       if (!AREA_SLUGS.includes(slug)) continue;
-      if (!isIndexableAreaPath(pathForKind(serviceKind, slug))) continue;
-      nearbyLinks.push({ slug, label: areaLinkLabel(slug), href: pathForKind(serviceKind, slug) });
+      const href = serviceKind === 'gutter' && slug === 'birmingham' ? '/' : pathForKind(serviceKind, slug);
+      if (href !== '/' && !isIndexableAreaPath(href)) continue;
+      nearbyLinks.push({ slug, label: areaLinkLabel(slug), href });
       if (nearbyLinks.length >= 4) break;
     }
   }
@@ -113,10 +114,10 @@ export default function AreaServicesHub({
   const mainTownLinks = (areaIndexPolicy.coreTowns as string[])
     .filter((slug) => !(slug === currentSlug && linkKind === serviceKind))
     .map((slug) => ({
-      href: pathForKind(linkKind, slug),
+      href: linkKind === 'gutter' && slug === 'birmingham' ? '/' : pathForKind(linkKind, slug),
       label: `${linkLabel} ${areaLinkLabel(slug) || formatSlug(slug)}`,
     }))
-    .filter((l) => isIndexableAreaPath(l.href));
+    .filter((l) => l.href === '/' || isIndexableAreaPath(l.href));
   const mainTownsHeading = `Our main ${linkLabel.toLowerCase()} areas`;
 
   // Gutter-cleaning pages for Birmingham and its kept suburbs cross-link the kept suburb pages.
