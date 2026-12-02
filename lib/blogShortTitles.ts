@@ -5,6 +5,7 @@
  * Keep every value at 60 characters or fewer (the brand is appended when it fits).
  */
 export const BLOG_SHORT_TITLES: Record<string, string> = {
+  'gutter-cleaning-after-building-work': 'Gutter Cleaning After Building Work & Roof Repairs',
   'gutter-sagging-standing-water': 'Sagging Gutters & Standing Water: Causes & Fixes',
   'tree-roots-downpipe-handsworth-b21': 'Tree Roots Blocking a Downpipe in Handsworth B21',
   'terraced-house-gutters': 'Terraced House Gutters in Birmingham: Shared-Run Guide',
