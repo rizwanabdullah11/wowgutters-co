@@ -395,6 +395,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5191, longitude: -1.9840 },
     internalLinks: [
+      { label: 'gutter cleaning in West Bromwich', href: '/gutter-cleaning-west-bromwich/' },
       { label: 'Gutter cleaning Birmingham', href: '/' },
       { label: 'Gutter cleaning Dudley', href: '/gutter-cleaning-dudley/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
@@ -2770,7 +2771,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   'west-bromwich': {
     slug: 'west-bromwich',
     city: 'West Bromwich',
-    titleTag: 'Gutter Cleaning West Bromwich B70 & B71 | WOW Gutters Ltd \u2014 From £100',
+    titleTag: 'Gutter Cleaning West Bromwich | From £100 | WOW Gutters',
     metaDescription: 'Gutter cleaning in West Bromwich from £100. Ground-level vacuum system, no ladders, before & after photos. Serving B70, B71, Smethwick & Oldbury. Call 07421 433910.',
     h1: 'Gutter Cleaning West Bromwich — Professional Service for B70 & B71 Properties',
     heroIntro: "WOW Gutters Ltd provides professional gutter cleaning across West Bromwich and the surrounding Black Country areas, including Smethwick, Oldbury, Tipton, Wednesbury, Great Bridge and the Birmingham border. West Bromwich is at the heart of the Black Country \u2014 a dense mix of Victorian terraces, post-war semis and newer residential developments where gutters are under constant pressure from the area's consistent rainfall and urban tree coverage. Our ground-level vacuum system clears every gutter safely and efficiently, without ladders, without mess, and with before and after photos on every job.",

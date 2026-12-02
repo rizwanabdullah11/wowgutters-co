@@ -86,12 +86,17 @@ function* exportedPages(dir) {
     else if (name === 'index.html') yield full;
   }
 }
+const noindexedPaths = new Set();
 for (const file of exportedPages(OUT)) {
   const rel = path.relative(OUT, path.dirname(file)).split(path.sep).join('/');
+  if (rel.startsWith('hostinger-alternate-domains')) continue;
   const pagePath = normalizePath(rel ? `/${rel}/` : '/');
-  if (isExcludedSitemapPath(pagePath)) continue;
   const html = fs.readFileSync(file, 'utf8');
-  if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i.test(html)) continue;
+  if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i.test(html)) {
+    noindexedPaths.add(pagePath);
+    continue;
+  }
+  if (isExcludedSitemapPath(pagePath)) continue;
   if (/<title>\s*(Not found|Redirecting)/i.test(html)) continue;
   const canonical = /<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i.exec(html)?.[1];
   if (!canonical || urlToPath(canonical) !== pagePath) continue;
@@ -136,3 +141,13 @@ function writeWithRetry(targetPath, content, retries = 5, delayMs = 150) {
 writeWithRetry(path.join(PUBLIC, 'sitemap.xml'), finalXml);
 console.log(`post-sitemap-sync: synced public/sitemap.xml from out (${finalCount} URLs)`);
 console.log(`post-sitemap-sync: out/sitemap.xml has ${finalCount} URLs`);
+
+// Temporary sitemap-removed.xml listing every noindexed URL so Google recrawls & drops them faster
+const removedEntries = [...noindexedPaths]
+  .sort()
+  .map((p) => `<url>\n<loc>${SITE}${p}</loc>\n</url>`)
+  .join('\n');
+const removedXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${removedEntries}\n</urlset>\n`;
+writeWithRetry(path.join(OUT, 'sitemap-removed.xml'), removedXml);
+writeWithRetry(path.join(PUBLIC, 'sitemap-removed.xml'), removedXml);
+console.log(`post-sitemap-sync: wrote sitemap-removed.xml (${noindexedPaths.size} noindexed URLs)`);

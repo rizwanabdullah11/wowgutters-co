@@ -284,6 +284,7 @@ ${noindexAreas}
   RewriteRule ^help/water-butt/?$ - [G,L]
   RewriteRule ^help/commercial/?$ /services/commercial-gutter-cleaning/ [R=301,L]
   RewriteRule ^services/commercial/?$ /services/commercial-gutter-cleaning/ [R=301,L]
+  RewriteRule ^services/commercial-property-gutter-maintenance/?$ /services/commercial-gutter-cleaning/ [R=301,L]
   RewriteRule ^help/gutter-installation/?$ /services/gutter-installation/ [R=301,L]
   RewriteRule ^services/free-gutter-inspection/?$ /services/gutter-inspection/ [R=301,L]
   RewriteRule ^services/inspection/?$ /services/gutter-inspection/ [R=301,L]

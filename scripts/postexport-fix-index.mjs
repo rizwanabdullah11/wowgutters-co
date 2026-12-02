@@ -62,6 +62,8 @@ function fixHtmlForFileProtocol(htmlPath) {
     // RSC payload, so React never hydrated (menus, FAQs, search, quote dialog
     // were dead on the live site). Fixed Oct 2026.
     if (url.startsWith("/_next/")) return match;
+    // Keep all internal href="/..." links site-root absolute (never rewrite to ../ or ./).
+    if (attr === "href") return match;
     return `${attr}="${prefix}${url}"`;
   };
 

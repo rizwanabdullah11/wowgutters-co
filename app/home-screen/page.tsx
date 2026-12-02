@@ -1,7 +1,7 @@
 import HeroSection from '@/components/sections/HeroSection';
 import TrustPriceStrip from '@/components/sections/TrustPriceStrip';
 import HomeTrustReviews from '@/components/sections/HomeTrustReviews';
-// import HomeServiceAreasHub from '@/components/sections/HomeServiceAreasHub';
+import HomeServiceAreasHub from '@/components/sections/HomeServiceAreasHub';
 import ProfessionalServices from '@/components/sections/ProfessionalServices';
 import HowCanWeHelp from '@/components/sections/HowCanWeHelp';
 import GutterServicesRange from '@/components/sections/GutterServicesRange';
@@ -29,7 +29,7 @@ export default function HomeScreen() {
       <TrustPriceStrip />
       <HomeTrustReviews />
       <BeforeAfterShowcase limit={4} />
-      {/* <HomeServiceAreasHub /> — West Midlands area grid hidden from homepage UI */}
+      <HomeServiceAreasHub />
       <ProfessionalServices />
       <HowCanWeHelp />
       <GutterServicesRange />

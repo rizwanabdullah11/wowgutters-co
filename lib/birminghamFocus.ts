@@ -15,7 +15,7 @@
 export const BIRMINGHAM_HUB_PATH = '/';
 /** The districts & postcodes page (secondary). Link to it with district/postcode wording, not the hub anchor. */
 export const BIRMINGHAM_AREAS_PATH = '/gutter-cleaning-birmingham/';
-export const BIRMINGHAM_HUB_ANCHOR = 'gutter cleaning Birmingham';
+export const BIRMINGHAM_HUB_ANCHOR = 'gutter cleaning in Birmingham';
 
 /** Places whose name needs "Birmingham" to be understood (not the US places). */
 const KEEP_SUFFIX_RE = /\b(hollywood|california)\s*,?\s+birmingham\b/i;

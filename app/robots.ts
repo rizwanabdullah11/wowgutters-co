@@ -1,5 +1,4 @@
 import { MetadataRoute } from 'next'
-import { CRAWL_DISALLOW_PATHS } from '@/lib/lowValuePageSeo'
 
 /**
  * robots.txt — wowgutters.co.uk
@@ -30,7 +29,6 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: '*',
         allow: ['/', '/_next/static/', '/_next/image'],
         disallow: [
-          ...CRAWL_DISALLOW_PATHS,
           '/api/',
           '/_next/data/',
           '/admin/',

@@ -76,8 +76,9 @@ export default function GutterCleaningCalculator() {
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-200">
             Pick your property type and size to get a ballpark gutter cleaning price in seconds.
-            Final quotes are confirmed after a quick property check. Booking in the city? See our{' '}
-            <Link href="/gutter-cleaning-birmingham/" className="underline underline-offset-2 font-bold text-white">gutter cleaning Birmingham</Link> page.
+            Final quotes are confirmed after a quick property check. See our{' '}
+            <Link href="/gutter-cleaning-prices/" className="underline underline-offset-2 font-bold text-white">full price guide</Link> or{' '}
+            <Link href="/quote/" className="underline underline-offset-2 font-bold text-white">request a free quote</Link>.
           </p>
         </div>
 
