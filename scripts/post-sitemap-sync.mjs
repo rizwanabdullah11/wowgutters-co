@@ -86,6 +86,7 @@ function* exportedPages(dir) {
     else if (name === 'index.html') yield full;
   }
 }
+const NOT_REAL_PAGES = new Set(['/404/', '/_not-found/']);
 const noindexedPaths = new Set();
 for (const file of exportedPages(OUT)) {
   const rel = path.relative(OUT, path.dirname(file)).split(path.sep).join('/');
@@ -93,7 +94,8 @@ for (const file of exportedPages(OUT)) {
   const pagePath = normalizePath(rel ? `/${rel}/` : '/');
   const html = fs.readFileSync(file, 'utf8');
   if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i.test(html)) {
-    noindexedPaths.add(pagePath);
+    // Error-page templates are not real pages — keep them out of sitemap-removed.xml
+    if (!NOT_REAL_PAGES.has(pagePath)) noindexedPaths.add(pagePath);
     continue;
   }
   if (isExcludedSitemapPath(pagePath)) continue;
