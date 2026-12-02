@@ -9,11 +9,11 @@ const HERO_VIDEO_PRIMARY = '/gutter-final-video.mp4';
 /** 432px, no audio, ~1.3 MB (full file is 5.3 MB) — phones and tablets. */
 const HERO_VIDEO_MOBILE = '/gutter-final-video-mobile.mp4';
 
-// Rotating headlines — location-first for local SEO. Homepage = West Midlands;
-// "Birmingham" headings live on /gutter-cleaning-birmingham/ so the two pages don't compete.
+// Rotating headlines — location-first for local SEO. Dec 1 2026 (Option A): the homepage is the
+// page for "gutter cleaning birmingham", so the first (server-rendered) <h1> leads with Birmingham.
 const HERO_HEADLINES = [
   {
-    prefix: 'West Midlands',
+    prefix: 'Birmingham',
     service: 'Gutter Cleaning',
     highlight: 'Specialists',
     bottom: 'Fast • Fully Insured • Same Day Booking',
@@ -135,8 +135,8 @@ export default function HeroSection() {
 
             {/* Subtext */}
             <p className="hero-subtitle animate-fade-in-up delay-200">
-              Gutter cleaning, downpipe clearing, fascia and soffit cleaning and roof cleaning across the West Midlands — from Wolverhampton and Walsall to Solihull and Coventry. In the city? See our{' '}
-              <Link href="/gutter-cleaning-birmingham/" className="underline underline-offset-2 font-bold text-white">gutter cleaning Birmingham</Link> page.
+              Gutter cleaning in Birmingham and across the West Midlands, plus downpipe clearing, fascia and soffit cleaning and roof cleaning — from Wolverhampton and Walsall to Solihull and Coventry. Find your district on our{' '}
+              <Link href="/gutter-cleaning-birmingham/" className="underline underline-offset-2 font-bold text-white">Birmingham areas and postcodes</Link> page.
             </p>
 
             {/* CTA Row */}

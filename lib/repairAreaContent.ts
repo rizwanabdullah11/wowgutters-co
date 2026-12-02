@@ -69,42 +69,58 @@ function transformFaqToRepair(faq: { question: string; answer: string }): { ques
   };
 }
 
-function repairFaqsForArea(
-  city: string,
-  sourceFaqs: { question: string; answer: string }[],
-): { question: string; answer: string }[] {
-  if (sourceFaqs.length > 0) {
-    const transformed = sourceFaqs.map(transformFaqToRepair);
-    const repairSpecific: { question: string; answer: string }[] = [
-      {
-        question: `What gutter repair services do you offer in ${city}?`,
-        answer: `We repair leaking joints, sagging gutter runs, cracked sections, loose brackets, damaged downpipes, and poor fall. Every repair is flow-tested before we leave, and repairs undergo full water flow testing.`,
-      },
-      {
-        question: `How much does gutter repair cost in ${city}?`,
-        answer: `Gutter repair costs vary depending on the issue. A leaking joint reseal starts from £30, while a full section replacement may cost more. We provide a free, no-obligation quote before any work starts.`,
-      },
-    ];
-    return [...repairSpecific, ...transformed.slice(0, 4)];
-  }
+/**
+ * Dec 1 2026: repair FAQs are written for repairs. The old version word-swapped the cleaning FAQs,
+ * which produced wrong prices ("conservatory gutters ... from £30" — conservatory work is £50) and
+ * cleaning-only answers (tree/leaf questions) on repair pages.
+ */
+function repairFaqsForArea(city: string): { question: string; answer: string }[] {
   return [
     {
       question: `What gutter repair services do you offer in ${city}?`,
-      answer: `We repair leaking joints, sagging gutter runs, cracked sections, loose brackets, damaged downpipes, and poor fall. Every repair is flow-tested before we leave, and repairs undergo full water flow testing.`,
+      answer: `We repair leaking joints, sagging gutter runs, cracked sections, loose brackets, damaged downpipes and poor fall. Every repair is water flow tested before we leave.`,
     },
     {
       question: `How much does gutter repair cost in ${city}?`,
-      answer: `Gutter repair costs vary depending on the issue. A leaking joint reseal starts from £30, while a full section replacement may cost more. We provide a free, no-obligation quote before any work starts.`,
+      answer: `Gutter repairs start from £30, for example resealing a leaking joint. Larger jobs such as replacing a section cost more. We give you a fixed price before any work starts.`,
     },
     {
       question: `Do you test your gutter repair work in ${city}?`,
-      answer: `Yes. Every repair is thoroughly flow-tested before we leave to ensure watertight joints and smooth rainwater flow.`,
+      answer: `Yes. Every repair is flow tested before we leave to make sure the joints are watertight and rainwater runs freely to the downpipe.`,
     },
     {
-      question: `Can you repair gutters on tall properties in ${city}?`,
-      answer: `Yes. Our team works on properties up to 4 storeys using ground-based equipment where possible. We can access and repair gutters on most residential and commercial buildings across ${city}.`,
+      question: `Will I see what was repaired?`,
+      answer: `Yes. You get before & after photos of every repair, so you can see the problem and the finished work.`,
+    },
+    {
+      question: `When is it better to replace a gutter than repair it in ${city}?`,
+      answer: `If a run has several failing joints, cracked sections or has pulled away from the fascia, new uPVC guttering can cost less over time than repeated repairs. We tell you honestly which makes sense, and gutter installation starts from £300.`,
+    },
+    {
+      question: `Are you insured for gutter repairs in ${city}?`,
+      answer: `Yes. WOW Gutters Ltd is fully insured on every job. Call 07421 433910 or request a free quote online.`,
     },
   ];
+}
+
+/**
+ * Sentences written for gutter CLEANING (vacuum, leaves, moss, prices…) read wrongly once the
+ * words are swapped ("our four-storey repair earns its keep", "autumn leaf repairs"). Repair pages
+ * drop those sentences instead of swapping words. Prices are left to the page's price section.
+ */
+const CLEANING_ONLY_RE =
+  /£|\b(vacuum\w*|conkers?|acorns?|leaf|leaves|moss|silt|sludge|debris|autumn|clear\w*|clean\w*|flush\w*|unblock\w*)\b/i;
+
+const REPAIR_ROW_FALLBACK =
+  'Joints, brackets and sections checked and repaired, with before & after photos of the work.';
+
+function repairSentences(text: string | undefined, fallback = ''): string {
+  if (!text) return fallback;
+  const sentences = text.match(/[^.!?]+[.!?]*/g) ?? [];
+  const kept = sentences
+    .map((x) => x.trim())
+    .filter((x) => x && !CLEANING_ONLY_RE.test(x) && x.split(/\s+/).length >= 12);
+  return kept.length ? transformTextToRepair(kept.join(' ')) : fallback;
 }
 
 export function transformCityGutterToRepair(data: CityGutterLandingData): CityGutterLandingData {
@@ -116,18 +132,20 @@ export function transformCityGutterToRepair(data: CityGutterLandingData): CityGu
     titleTag: transformTextToRepair(data.titleTag),
     metaDescription: transformTextToRepair(data.metaDescription),
     h1: transformTextToRepair(data.h1),
-    heroIntro: transformTextToRepair(data.heroIntro),
+    heroIntro: repairSentences(
+      data.heroIntro,
+      `We fix leaking joints, sagging runs and broken brackets on ${data.city} homes, and water test every repair before we leave.`,
+    ),
     whyTitle: transformTextToRepair(data.whyTitle),
-    whyBody: [
-      ...data.whyBody.map((p) =>
-        transformTextToRepair(p)
-          .replace(/blocked gutters overflow/gi, 'leaking gutters cause overflow')
-          .replace(/moss, silt and leaves compact in neglected runs/gi, 'joints fail, brackets loosen and sections sag in neglected runs'),
-      ),
-    ],
-    localSpotlight: data.localSpotlight
-      ? transformTextToRepair(data.localSpotlight)
-      : undefined,
+    whyBody: (() => {
+      const body = data.whyBody.map((p) => repairSentences(p)).filter((p) => p.split(/\s+/).length >= 12); // drop short leftovers
+      return body.length ? body : repairGeneratedWhyBody(data.city);
+    })(),
+    localSpotlight: repairSentences(data.localSpotlight) || undefined,
+    spotlightTitle: `Gutter repairs around ${data.city}`,
+    standardsTitle: `How we repair gutters in ${data.city}`,
+    whatsappIntro: `In ${data.city}? Send us a WhatsApp photo of the leaking or sagging gutter and we will reply with a price and the next free date.`,
+    faqIntro: `What ${data.city} customers usually ask before booking a gutter repair.`,
     guarantees: [
       'Full water flow testing and full public liability insurance',
       'Leaking joints, sagging runs and cracked sections all fixed',
@@ -139,19 +157,21 @@ export function transformCityGutterToRepair(data: CityGutterLandingData): CityGu
     propertyTypesTitle: transformTextToRepair(data.propertyTypesTitle),
     propertyTypes: data.propertyTypes.map((row) => ({
       label: transformTextToRepair(row.label),
-      detail: transformTextToRepair(row.detail)
-        .replace(/vacuum(ed|es)?/gi, 'repaired')
-        .replace(/cleared/gi, 'repaired'),
+      detail: repairSentences(row.detail, REPAIR_ROW_FALLBACK),
     })),
     areasTitle: data.areasTitle,
     areasInline: data.areasInline,
     faqsTitle: `FAQs — Gutter Repairs ${data.city}`,
-    faqs: repairFaqsForArea(data.city, data.faqs),
-    internalLinks: (data.internalLinks ?? []).map((l) => ({
-      label: l.label.replace(/Gutter Cleaning/g, 'Gutter Repairs').replace(/gutter cleaning/g, 'gutter repairs'),
-      href: l.href,
-    })),
+    faqs: repairFaqsForArea(data.city),
+    internalLinks: [
+      { label: `Gutter cleaning ${data.city}`, href: areaPath(data.slug) },
+      { label: 'Gutter repairs Birmingham', href: repairAreaPath('birmingham') },
+      { label: 'Gutter repairs service', href: '/services/gutter-repairs/' },
+      { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
+      { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
+    ],
     ctaHeading: `Book Your Gutter Repair in ${data.city} — Free Quote in 60 Seconds`,
+    priceIntro: undefined,
     priceTo,
   };
 }
@@ -165,12 +185,15 @@ export function transformSuburbGutterToRepair(data: SuburbPageData, slug: string
     heroTitleLine1: transformTextToRepair(data.heroTitleLine1),
     heroTitleLine2: transformTextToRepair(data.heroTitleLine2),
     whyTitle: transformTextToRepair(data.whyTitle),
-    whyParagraphs: data.whyParagraphs.map(transformTextToRepair),
+    whyParagraphs: (() => {
+      const body = data.whyParagraphs.map((p) => repairSentences(p)).filter((p) => p.split(/\s+/).length >= 12); // drop short leftovers
+      return body.length ? body : repairGeneratedWhyBody(data.city);
+    })(),
     guarantees: (data.guarantees ?? []).map(transformTextToRepair),
     propertyTypesTitle: transformTextToRepair(data.propertyTypesTitle),
     propertyTypes: data.propertyTypes.map((row) => ({
       label: transformTextToRepair(row.label),
-      detail: transformTextToRepair(row.detail),
+      detail: repairSentences(row.detail, REPAIR_ROW_FALLBACK),
     })),
     areasCoveredTitle: data.areasCoveredTitle,
     areasCoveredText: data.areasCoveredText,
@@ -184,7 +207,7 @@ export function transformSuburbGutterToRepair(data: SuburbPageData, slug: string
       { href: '/services/gutter-inspection/', label: 'Gutter inspection' },
       { href: '/help/repair/', label: 'Gutter repairs' },
     ],
-    faqs: repairFaqsForArea(data.city, data.faqs),
+    faqs: repairFaqsForArea(data.city),
     postcodesTitle: transformTextToRepair(data.postcodesTitle),
     bookingTitle: transformTextToRepair(data.bookingTitle),
     blogLocality: data.blogLocality,
@@ -293,7 +316,7 @@ export function buildRepairLandingFromCity(input: CityData & { streets?: string[
     areasTitle: `Areas We Cover Around ${name}`,
     areasInline,
     faqsTitle: `FAQs — Gutter Repairs ${name}`,
-    faqs: repairFaqsForArea(name, []),
+    faqs: repairFaqsForArea(name),
     geo,
     internalLinks: repairGeneratedInternalLinks(slug, name, nearbyAreas),
     nearbyAreas,
@@ -344,7 +367,7 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
       'Moseley, Harborne, Edgbaston, Kings Heath, Sutton Coldfield, Erdington, Selly Oak, Northfield, Acocks Green, Hall Green, Solihull, West Bromwich, Walsall, Wolverhampton, Dudley',
     faqsTitle: 'FAQs — Gutter Repairs Birmingham',
     localSpotlight: undefined,
-    faqs: repairFaqsForArea('Birmingham', []),
+    faqs: repairFaqsForArea('Birmingham'),
     geo: city?.geo ?? { latitude: 52.4862, longitude: -1.8904 },
     internalLinks: [
       { label: 'Gutter Repairs Solihull', href: repairAreaPath('solihull') },

@@ -107,7 +107,7 @@ export default function Footer() {
                     (previously "gutter cleaning in Birmingham" linked to the homepage, which
                     made the homepage compete with /gutter-cleaning-birmingham/). */}
                 Professional{' '}
-                <Link href="/gutter-cleaning-birmingham/" className="footer-tagline-link">gutter cleaning in Birmingham</Link>,{' '}
+                <Link href="/" className="footer-tagline-link">gutter cleaning in Birmingham</Link>,{' '}
                 <Link href="/roof-cleaning-birmingham/" className="footer-tagline-link">roof cleaning in Birmingham</Link>{' '}
                 &amp; roofline services across the West Midlands
               </p>

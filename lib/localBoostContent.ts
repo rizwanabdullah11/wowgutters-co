@@ -281,7 +281,7 @@ export const LOCAL_BOOST: Record<string, LocalBoost> = {
     links: [
       { label: 'Gutter cleaning in Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
       { label: 'Gutter cleaning in Sutton Coldfield', href: '/gutter-cleaning-sutton-coldfield/' },
-      { label: 'Gutter cleaning in Birmingham', href: '/gutter-cleaning-birmingham/' },
+      { label: 'Gutter cleaning in Birmingham', href: '/' },
       { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
     ],
   },
@@ -321,7 +321,7 @@ export const LOCAL_BOOST: Record<string, LocalBoost> = {
     links: [
       { label: 'Gutter cleaning in Coventry', href: '/gutter-cleaning-coventry/' },
       { label: 'Gutter cleaning in Redditch', href: '/gutter-cleaning-redditch/' },
-      { label: 'Gutter cleaning in Birmingham', href: '/gutter-cleaning-birmingham/' },
+      { label: 'Gutter cleaning in Birmingham', href: '/' },
       { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
     ],
   },

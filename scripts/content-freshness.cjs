@@ -78,6 +78,10 @@ function pageLastMod(norm) {
   const candidates = route
     ? [`app/${route}/page.tsx`, `app/${route}/page.ts`, `app/${route}/layout.tsx`]
     : ['app/page.tsx'];
+  // Single-segment pages with no folder of their own (e.g. /gutter-cleaning-dudley/,
+  // /roof-cleaning-dudley/, /downpipe-unblocking/) are rendered by app/[slug]/page.tsx —
+  // use that template's last commit date.
+  if (route && !route.includes('/')) candidates.push('app/[slug]/page.tsx');
   for (const file of candidates) {
     if (dates.has(file)) return dates.get(file);
   }

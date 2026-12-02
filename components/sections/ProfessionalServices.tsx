@@ -69,11 +69,11 @@ export default function ProfessionalServices() {
               className="text-base sm:text-lg leading-relaxed mb-8"
               style={{ color: colors.textLight }}
             >
-              Need detail on{' '}
+              Looking for your part of the city? See the{' '}
               <Link href="/gutter-cleaning-birmingham/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
-                gutter cleaning in Birmingham
-              </Link>
-              ? See our dedicated local page. For everything else we do — from downpipe clearing to moss removal — explore our{' '}
+                Birmingham areas and postcodes
+              </Link>{' '}
+              we cover. For everything else we do — from downpipe clearing to moss removal — explore our{' '}
               <Link href="/services/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                 full service range
               </Link>{' '}

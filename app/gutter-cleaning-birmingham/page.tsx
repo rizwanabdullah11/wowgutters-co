@@ -7,8 +7,10 @@ import { buildCitySchemaFaqs } from '@/lib/cityFaqs'
 const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-birmingham/'
 
 export const metadata: Metadata = normalizeMetadata({
-  title: 'Gutter Cleaning Birmingham | WOW Gutters Ltd',
-  description: 'Professional gutter cleaning in Birmingham from £100. Ground-level vacuum system, before & after photos, fully insured. Call WOW Gutters Ltd: 07421 433910.',
+  // Dec 2 2026 (Option A): the homepage targets "gutter cleaning birmingham"; this page covers
+  // Birmingham districts & postcodes so the two pages stop competing (lib/birminghamFocus.ts).
+  title: { absolute: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd' },
+  description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
   alternates: {
     canonical: URL_PATH,
     languages: {
@@ -22,8 +24,8 @@ export const metadata: Metadata = normalizeMetadata({
     googleBot: { index: true, follow: true },
   },
   openGraph: {
-    title: 'Gutter Cleaning Birmingham | WOW Gutters Ltd',
-    description: 'Professional gutter cleaning in Birmingham from £100. Ground-level vacuum system, before & after photos, fully insured.',
+    title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
+    description: 'Every Birmingham district and B postcode we cover, with local prices from £100 and real before & after jobs.',
     url: URL_PATH,
     type: 'website',
     locale: 'en_GB',
@@ -33,14 +35,14 @@ export const metadata: Metadata = normalizeMetadata({
         url: 'https://wowgutters.co.uk/og/default.jpg',
         width: 1200,
         height: 630,
-        alt: 'WOW Gutters Ltd - Gutter Cleaning Birmingham',
+        alt: 'WOW Gutters Ltd - Birmingham gutter cleaning areas and postcodes',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gutter Cleaning Birmingham | WOW Gutters Ltd',
-    description: 'Professional gutter cleaning in Birmingham from £100. Ground-level vacuum system, before & after photos, fully insured.',
+    title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
+    description: 'Every Birmingham district and B postcode we cover, with local prices from £100 and real before & after jobs.',
     images: ['https://wowgutters.co.uk/og/default.jpg'],
   },
 })

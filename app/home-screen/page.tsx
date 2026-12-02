@@ -1,7 +1,7 @@
 import HeroSection from '@/components/sections/HeroSection';
 import TrustPriceStrip from '@/components/sections/TrustPriceStrip';
 import HomeTrustReviews from '@/components/sections/HomeTrustReviews';
-// import HomeServiceAreasHub from '@/components/sections/HomeServiceAreasHub';
+import HomeServiceAreasHub from '@/components/sections/HomeServiceAreasHub';
 import ProfessionalServices from '@/components/sections/ProfessionalServices';
 import HowCanWeHelp from '@/components/sections/HowCanWeHelp';
 import GutterServicesRange from '@/components/sections/GutterServicesRange';
@@ -16,6 +16,7 @@ import HelpIsHere from '@/components/sections/HelpIsHere';
 import HomepageSchema from '@/components/seo/HomepageSchema';
 import HomepageFAQSchema from '@/components/seo/HomepageFAQSchema';
 import HomepageWebSiteSchema from '@/components/seo/HomepageWebSiteSchema';
+import BeforeAfterShowcase from '@/components/sections/BeforeAfterShowcase';
 
 /** All sections statically imported so SSG HTML includes full body copy (audit 12.04). */
 export default function HomeScreen() {
@@ -27,7 +28,8 @@ export default function HomeScreen() {
       <HeroSection />
       <TrustPriceStrip />
       <HomeTrustReviews />
-      {/* <HomeServiceAreasHub /> — West Midlands area grid hidden from homepage UI */}
+      <BeforeAfterShowcase limit={4} />
+      <HomeServiceAreasHub />
       <ProfessionalServices />
       <HowCanWeHelp />
       <GutterServicesRange />

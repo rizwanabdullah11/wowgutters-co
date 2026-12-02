@@ -1,15 +1,21 @@
 /**
- * Birmingham focus (Nov 2026, cannibalisation fix).
+ * Birmingham focus (cannibalisation fix).
  *
  * Search Console showed 60+ of our pages appearing for "gutter cleaning birmingham", so
- * Google split the ranking between them. /gutter-cleaning-birmingham/ is now the ONLY page
- * aimed at that search: the homepage targets the West Midlands, and suburb/district pages
- * target their own place name (e.g. "Gutter Cleaning Hall Green", not
- * "Gutter Cleaning Hall Green Birmingham") and link to the Birmingham page instead.
+ * Google split the ranking between them. Suburb/district pages target their own place name
+ * (e.g. "Gutter Cleaning Hall Green", not "Gutter Cleaning Hall Green Birmingham") and link
+ * to ONE Birmingham hub with the anchor below.
+ *
+ * Dec 1 2026 — OPTION A (owner decision): the HOMEPAGE is the page for "gutter cleaning
+ * birmingham" (it already ranked ~10; /gutter-cleaning-birmingham/ ranked ~60).
+ * /gutter-cleaning-birmingham/ now covers Birmingham districts and postcodes and links back
+ * to the homepage. Before Dec 1 the hub was /gutter-cleaning-birmingham/ (Option B).
  */
 
-export const BIRMINGHAM_HUB_PATH = '/gutter-cleaning-birmingham/';
-export const BIRMINGHAM_HUB_ANCHOR = 'gutter cleaning Birmingham';
+export const BIRMINGHAM_HUB_PATH = '/';
+/** The districts & postcodes page (secondary). Link to it with district/postcode wording, not the hub anchor. */
+export const BIRMINGHAM_AREAS_PATH = '/gutter-cleaning-birmingham/';
+export const BIRMINGHAM_HUB_ANCHOR = 'gutter cleaning in Birmingham';
 
 /** Places whose name needs "Birmingham" to be understood (not the US places). */
 const KEEP_SUFFIX_RE = /\b(hollywood|california)\s*,?\s+birmingham\b/i;

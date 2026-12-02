@@ -2,12 +2,6 @@ User-Agent: *
 Allow: /
 Allow: /_next/static/
 Allow: /_next/image
-Disallow: /privacy-policy/
-Disallow: /terms-and-conditions/
-Disallow: /cookie-policy/
-Disallow: /awards/
-Disallow: /talks/
-Disallow: /work/
 Disallow: /api/
 Disallow: /_next/data/
 Disallow: /admin/

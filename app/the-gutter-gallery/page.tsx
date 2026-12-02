@@ -6,6 +6,7 @@ import { colors } from '@/constants/colors';
 import GalleryGrid from '@/components/gallery/GalleryGrid';
 import { Camera, CheckCircle, Phone } from 'lucide-react';
 import Link from 'next/link';
+import BeforeAfterShowcase from '@/components/sections/BeforeAfterShowcase';
 
 export default function GutterGallery() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -70,6 +71,26 @@ export default function GutterGallery() {
             <path d="M0,60 C480,0 960,0 1440,60 L1440,60 L0,60 Z" fill="#ffffff" />
           </svg>
         </div>
+      </section>
+
+      {/* Dec 1 2026: every real before & after job with its area, date and town page link */}
+      <BeforeAfterShowcase
+        heading="Real Before & After Gutter Cleaning Jobs"
+        intro="Each job below is a real WOW Gutters clean, with the area and date it was done. The before and after photos are unedited and taken with our pole camera from the ground."
+        showGalleryLink={false}
+      />
+      <section className="px-4 pb-4 bg-slate-50">
+        <p className="max-w-3xl mx-auto text-center text-slate-700 text-base leading-relaxed">
+          Based in Birmingham? See our main{' '}
+          <Link href="/" className="font-bold text-emerald-700 underline underline-offset-2">
+            gutter cleaning Birmingham
+          </Link>{' '}
+          page, or find your district on our{' '}
+          <Link href="/gutter-cleaning-birmingham/" className="font-bold text-emerald-700 underline underline-offset-2">
+            Birmingham areas and postcodes
+          </Link>{' '}
+          page.
+        </p>
       </section>
 
       {/* Gallery Section */}

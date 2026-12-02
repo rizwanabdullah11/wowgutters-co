@@ -99,8 +99,9 @@ export default function AreaServicesHub({
     for (const slug of fallback) {
       if (slug === currentSlug) continue;
       if (!AREA_SLUGS.includes(slug)) continue;
-      if (!isIndexableAreaPath(pathForKind(serviceKind, slug))) continue;
-      nearbyLinks.push({ slug, label: areaLinkLabel(slug), href: pathForKind(serviceKind, slug) });
+      const href = pathForKind(serviceKind, slug);
+      if (!isIndexableAreaPath(href)) continue;
+      nearbyLinks.push({ slug, label: areaLinkLabel(slug), href });
       if (nearbyLinks.length >= 4) break;
     }
   }

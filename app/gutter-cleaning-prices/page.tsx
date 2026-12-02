@@ -31,7 +31,7 @@ export default function GutterCleaningPrices() {
           '@id': 'https://wowgutters.co.uk/pricing/#service',
           name: 'Gutter, Roof & Fascia Cleaning Prices',
           serviceType: 'Gutter cleaning',
-          description: 'Gutter cleaning prices across Birmingham and West Midlands.',
+          description: 'Gutter cleaning prices across the West Midlands.',
           provider: {
             '@type': 'LocalBusiness',
             name: 'WOW Gutters Ltd',
@@ -39,7 +39,7 @@ export default function GutterCleaningPrices() {
           },
           areaServed: {
             '@type': 'City',
-            name: 'Birmingham',
+            name: 'West Midlands',
           },
           offers: {
             '@type': 'AggregateOffer',
@@ -395,7 +395,7 @@ export default function GutterCleaningPrices() {
               Average Gutter Cleaning Costs by <span style={{ color: colors.primary }}>Property Type</span>
             </h2>
             <p className="mt-4 text-lg text-slate-600 leading-relaxed">
-              We believe in upfront, transparent pricing with no hidden travel fees across Birmingham and the West Midlands. Every job includes high-reach vacuum clearance, downpipe unblocking, and full before/after photos.
+              We believe in upfront, transparent pricing with no hidden travel fees across the West Midlands. Every job includes high-reach vacuum clearance, downpipe unblocking, and full before/after photos.
             </p>
           </div>
 

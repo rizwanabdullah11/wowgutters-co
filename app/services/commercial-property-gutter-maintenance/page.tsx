@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   absoluteTitle: 'Commercial Property Gutter Maintenance Birmingham | WOW Gutters Ltd',
   description:
     'Planned gutter maintenance programmes for commercial properties. Scheduled cleaning, inspection, and repairs for offices, retail, and industrial premises. Call 07421 433910.',
-  canonicalPath: '/services/commercial-property-gutter-maintenance/',
+  canonicalPath: '/services/commercial-gutter-cleaning/',
 });
 
 export default function CommercialPropertyGutterMaintenancePage() {

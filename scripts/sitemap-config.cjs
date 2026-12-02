@@ -70,6 +70,8 @@ const EXCLUDED_PATHS = new Set([
   '/commercial-gutter-cleaning/',
   '/commercial-downpipe-cleaning/',
   '/commercial-property-gutter-maintenance/',
+  // 301 → /services/commercial-gutter-cleaning/ (Dec 2026 consolidation)
+  '/services/commercial-property-gutter-maintenance/',
   '/block-management-gutter-cleaning/',
   '/approved-gutter-cleaning-contractor/',
   '/gutter-repairs-bromsgrove/',
