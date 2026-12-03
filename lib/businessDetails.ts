@@ -2,7 +2,7 @@
 
 export const WOW_GUTTERS_NAP = {
   name: 'WOW Gutters Ltd',
-  streetAddress: '38 Ryland Street',
+  streetAddress: 'Apt 11, 38 Ryland Street',
   addressLocality: 'Birmingham',
   addressRegion: 'West Midlands',
   postalCode: 'B16 8DD',
