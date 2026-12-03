@@ -8,7 +8,7 @@ const URL_PATH = 'https://wowgutters.co.uk/';
 // Dec 1 2026 (owner decision, Option A): the homepage is THE page for "gutter cleaning birmingham"
 // (ranked ~10 vs ~60 for /gutter-cleaning-birmingham/). The description keeps the West Midlands.
 // /gutter-cleaning-birmingham/ now covers districts & postcodes (lib/birminghamFocus.ts).
-const HOME_TITLE = 'Gutter Cleaning Birmingham & West Midlands £100 | WOW Gutters';
+const HOME_TITLE = 'Gutter Cleaning Birmingham | From £100 | WOW Gutters Ltd';
 
 const baseMetadata: Metadata = normalizeMetadata({
   title: 'Gutter Cleaning Birmingham & West Midlands | WOW Gutters Ltd',

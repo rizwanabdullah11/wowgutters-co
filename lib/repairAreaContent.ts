@@ -299,7 +299,7 @@ export function buildRepairLandingFromCity(input: CityData & { streets?: string[
     titleTag: `Gutter Repairs ${name} | Leaks, Sagging & Broken Gutters Fixed | WOW Gutters Ltd`,
     metaDescription: `Expert gutter repairs in ${name} from £${repairFrom}. Leaking joints, sagging runs, cracked sections — fixed with full flow testing. Postcodes ${pcLabel}. Call WOW Gutters Ltd: 07421 433910.`,
     h1: `Gutter Repairs ${name} — Leaks, Sagging & Broken Gutters Fixed`,
-    heroIntro: `WOW Gutters Ltd provides professional gutter repairs in ${name} (${pcLabel}). From leaking joints on terraced homes to sagging uPVC runs on semis and bracket replacements on detached properties, we fix every type of gutter problem. Every repair is flow-tested before we leave, and repairs undergo full water flow testing.`,
+    heroIntro: `WOW Gutters Ltd provides professional gutter repairs in ${name} (${pcLabel}). From leaking joints on terraced homes to sagging uPVC runs on semis and bracket replacements on detached properties, we fix every type of gutter problem. Every repair is flow-tested before we leave.`,
     whyTitle: `Why ${name} Homes Need Professional Gutter Repairs`,
     whyBody: repairGeneratedWhyBody(name),
     localSpotlight: undefined,
@@ -341,7 +341,7 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
       'Expert gutter repairs in Birmingham. Leaking joints, sagging runs, cracked sections, broken brackets — diagnosed and fixed with full flow testing. Call WOW Gutters Ltd: 07421 433910.',
     h1: 'Gutter Repairs Birmingham — Leaks, Sagging & Broken Gutters Fixed',
     heroIntro:
-      'WOW Gutters Ltd provides professional gutter repairs across Birmingham and all surrounding West Midlands postcodes. From leaking joints on Victorian terraces in Moseley to sagging uPVC runs on semis in Sutton Coldfield and bracket replacements on detached homes across B15–B76, we fix every type of gutter problem. Every repair is flow-tested before we leave, and repairs undergo full water flow testing.',
+      'WOW Gutters Ltd provides professional gutter repairs across Birmingham and all surrounding West Midlands postcodes. From leaking joints on Victorian terraces in Moseley to sagging uPVC runs on semis in Sutton Coldfield and bracket replacements on detached homes across B15–B76, we fix every type of gutter problem. Every repair is flow-tested before we leave.',
     whyTitle: 'Why Birmingham Homes Need Professional Gutter Repairs',
     whyBody: [
       'A leaking gutter rarely fixes itself. Water that misses the downpipe ends up against your walls, saturating brickwork, rotting fascias, and finding its way into your home. In Birmingham\'s damp West Midlands climate, small gutter issues escalate quickly into structural problems.',
@@ -371,7 +371,7 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
     geo: city?.geo ?? { latitude: 52.4862, longitude: -1.8904 },
     internalLinks: [
       { label: 'Gutter Repairs Solihull', href: repairAreaPath('solihull') },
-      { label: 'Gutter cleaning Birmingham', href: areaPath('birmingham') },
+      { label: 'Gutter cleaning Birmingham', href: '/' },
       { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
     ],
     nearbyAreas,
