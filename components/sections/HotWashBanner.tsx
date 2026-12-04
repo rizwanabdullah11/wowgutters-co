@@ -40,7 +40,10 @@ export default function HotWashBanner() {
               </h2>
               
               <p className="hot-wash-desc">
-                Hot wash cleaning helps lift stubborn grime, algae and dirt from exterior surfaces for a brighter finish on gutters, fascias, soffits, frames and conservatories.
+                Need exterior{' '}
+                <Link href="/services/upvc-cleaning/" className="underline underline-offset-2 font-semibold text-white">uPVC, fascia &amp; soffit cleaning</Link>{' '}
+                alongside your gutter clean? Explore our{' '}
+                <Link href="/services/hot-wash-cleaning/" className="underline underline-offset-2 font-semibold text-white">hot wash service</Link>.
               </p>
               
               <Link href="/services/hot-wash-cleaning/" className="hot-wash-cta">

@@ -402,6 +402,14 @@ export default function BlogDetailContent({ post, relatedPosts = [] }: BlogDetai
                 )}
               </div>
 
+              <div className="mt-8 rounded-xl border border-emerald-200 bg-emerald-50/70 px-5 py-4 text-sm sm:text-base text-slate-700">
+                Need professional{' '}
+                <Link href="/" className="font-bold text-emerald-700 underline underline-offset-2">
+                  gutter cleaning in Birmingham
+                </Link>
+                ? Fixed prices from £100, ground-level vacuum (no ladders), and before &amp; after photos on every job.
+              </div>
+
               {!bottomHtml && (
                 <>
                   {/* Share Section */}

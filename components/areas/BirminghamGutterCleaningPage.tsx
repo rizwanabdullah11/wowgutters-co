@@ -204,10 +204,10 @@ export default function BirminghamGutterCleaningPage() {
 
           <h1 className="hero-title animate-fade-in-up delay-100">
             {/* Dec 1 2026 (Option A): districts & postcodes page; the homepage targets "gutter cleaning birmingham". */}
-            <span className="title-line">Gutter Cleaning Across Birmingham</span>
+            <span className="title-line">Birmingham Areas &amp;</span>
             {' '}<br />
             <span className="title-accent" style={{ color: colors.primary }}>
-              Every District &amp; Postcode
+              Postcodes We Cover
             </span>
           </h1>
 
@@ -224,8 +224,11 @@ export default function BirminghamGutterCleaningPage() {
           </div>
 
           <p className="hero-subtitle hidden md:block">
-            WOW Gutters Ltd is Birmingham&apos;s trusted gutter cleaning specialist. We use a ground-level vacuum system —
-            no ladders, no damage, no mess. Up to 4-storey reach, before &amp; after photos on every job, and full water flow testing. Fully insured.
+            Looking for our main{' '}
+            <Link href="/" className="underline underline-offset-2 font-bold text-white">
+              gutter cleaning in Birmingham
+            </Link>{' '}
+            service? Pick your Birmingham district or B postcode below — ground-level vacuum, no ladders, before &amp; after photos, fully insured.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch justify-center gap-4 w-full max-w-xl animate-fade-in-up delay-300">
