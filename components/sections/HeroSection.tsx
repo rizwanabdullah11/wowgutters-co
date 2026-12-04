@@ -135,7 +135,7 @@ export default function HeroSection() {
 
             {/* Subtext */}
             <p className="hero-subtitle animate-fade-in-up delay-200">
-              Gutter cleaning in Birmingham and across the West Midlands, plus downpipe clearing, fascia and soffit cleaning and roof cleaning — from Wolverhampton and Walsall to Solihull and Coventry. Find your district on our{' '}
+              Gutter cleaning in Birmingham from £100 — rated 4.9★ on Google, with ground-level vacuum clearing, downpipe checks and before &amp; after photos across the West Midlands. Find your district on our{' '}
               <Link href="/gutter-cleaning-birmingham/" className="underline underline-offset-2 font-bold text-white">Birmingham areas and postcodes</Link> page.
             </p>
 

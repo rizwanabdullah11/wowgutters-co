@@ -1,3 +1,4 @@
+import { sharedDownpipesCornerHoppersBlogPost } from './sharedDownpipesCornerHoppersBlog';
 import { gutterCleaningAfterBuildingWorkBlogPost } from './gutterCleaningAfterBuildingWorkBlog';
 import { gutterSaggingStandingWaterBlogPost } from './gutterSaggingStandingWaterBlog';
 import { handsworthTreeRootsDownpipeBlogPost } from './handsworthTreeRootsDownpipeBlog';
@@ -100,6 +101,7 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  sharedDownpipesCornerHoppersBlogPost,
   gutterCleaningAfterBuildingWorkBlogPost,
   gutterSaggingStandingWaterBlogPost,
   handsworthTreeRootsDownpipeBlogPost,

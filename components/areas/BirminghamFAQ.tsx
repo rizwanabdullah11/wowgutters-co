@@ -8,7 +8,7 @@ export default function BirminghamFAQ() {
     <CollapsibleAreaFAQ
       city="Birmingham"
       faqs={BIRMINGHAM_AREA_FAQS}
-      heading="Gutter Cleaning Birmingham - Questions Answered"
+      heading="Birmingham Area Questions"
     />
   );
 }

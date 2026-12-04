@@ -11,7 +11,7 @@ function read(rel) {
 }
 
 /** Matches absolute and static-export relative area URLs (any depth). */
-const AREA_LINK_RE = /href="(?:(?:\.\.\/)+|\.\/)?gutter-cleaning-[a-z0-9-]+\/"/g;
+const AREA_LINK_RE = /href="(?:(?:\.\.\/)+|\.\/|\/)?gutter-cleaning-[a-z0-9-]+\/"/g;
 
 function countAreaLinks(html) {
   return [...html.matchAll(AREA_LINK_RE)].length;

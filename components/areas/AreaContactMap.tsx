@@ -67,7 +67,7 @@ export default function AreaContactMap({ variant = 'default', geo }: AreaContact
       {/* SXO (Dec 2026): the OSM iframe needed WebGL and added weight on mobile. A light link panel to our
           Google Business Profile loads instantly on every phone. mapSrc kept for reference only. */}
       <div className="w-full bg-[#e8efe8] border-t border-slate-200 py-12 px-4 flex flex-col items-center text-center" data-map-src={mapSrc}>
-        <p className="text-slate-800 font-bold text-lg mb-1">WOW Gutters Ltd · 38 Ryland Street, Birmingham B16 8DD</p>
+        <p className="text-slate-800 font-bold text-lg mb-1">WOW Gutters Ltd · Apt 11, 38 Ryland Street, Birmingham B16 8DD</p>
         <p className="text-slate-600 text-sm mb-5">Covering {mapLabel === 'West Midlands' ? 'Birmingham and the West Midlands' : mapLabel === 'Birmingham' ? 'every Birmingham postcode' : 'your area and the wider West Midlands'} · Open 24 hours, 7 days</p>
         <a
           href="https://share.google/9KGqrTF2RyEDoIy4Q"

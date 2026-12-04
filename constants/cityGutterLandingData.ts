@@ -1115,10 +1115,10 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     nearbyAreas: ['Shirley', 'Olton', 'Knowle', 'Dorridge', 'Dickens Heath', 'Monkspath', 'Cheswick Green', 'Chelmsley Wood', 'Balsall Common', 'Hampton-in-Arden'],
     postcodes: ['B90', 'B91', 'B92', 'B93', 'B94', 'B37', 'CV7'],
     localSpotlight:
-      'Recent Solihull visits include autumn leaf clears on Dorridge detached homes, top-floor gutters on Dickens Heath townhouses reached from the pavement, and communal gutter cleans for flats in Chelmsley Wood.',
+      'In autumn most Solihull calls are leaf clears on detached homes in Knowle and Dorridge and top-floor gutters on three-storey townhouses in Dickens Heath and Monkspath, which our vacuum reaches from the ground.',
     heroBadge: 'Solihull, Knowle & Dorridge • Up to 4 storeys',
     standardsTitle: 'What You Get With Every Solihull Clean',
-    spotlightTitle: 'Around Solihull This Season',
+    spotlightTitle: 'Solihull Gutters This Season',
     priceIntro: 'Solihull pricing is simple: £100 for a 2-bed, £110 for a 3-bed, and Premium from £200 for larger detached homes and three-storey townhouses. Mention any garage, extension or porch gutters when you book so they are in your price; conservatory gutters are £50.',
     whatsappIntro: 'Solihull customers often send us a quick photo of the house on WhatsApp — it is the fastest way to get a fixed price and a date.',
   },

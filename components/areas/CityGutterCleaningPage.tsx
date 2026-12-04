@@ -147,7 +147,7 @@ export default function CityGutterCleaningPage({
           <p className="max-w-4xl mx-auto text-center text-slate-700 text-lg">
             Need your gutters cleared as well? See our{' '}
             <Link
-              href={areaPath(data.slug)}
+              href={data.slug === 'birmingham' ? '/' : areaPath(data.slug)}
               className="font-bold underline underline-offset-2"
               style={{ color: colors.primary }}
             >
