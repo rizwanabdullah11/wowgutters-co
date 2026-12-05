@@ -2,7 +2,7 @@
 
 export const WOW_GUTTERS_NAP = {
   name: 'WOW Gutters Ltd',
-  streetAddress: 'Apt 11, 38 Ryland Street',
+  streetAddress: 'Apt 11, 38 Ryland St',
   addressLocality: 'Birmingham',
   addressRegion: 'West Midlands',
   postalCode: 'B16 8DD',
@@ -44,8 +44,8 @@ export const SOCIAL_PROFILES = [
 ] as const;
 
 export function formatNapAddress(): string {
-  const { streetAddress, addressLocality, postalCode, addressRegion } = WOW_GUTTERS_NAP;
-  return `${streetAddress}, ${addressLocality} ${postalCode}, ${addressRegion}`;
+  const { streetAddress, addressLocality, postalCode } = WOW_GUTTERS_NAP;
+  return `${streetAddress}, ${addressLocality} ${postalCode}`;
 }
 
 export function gbpProfileUrl(): string {

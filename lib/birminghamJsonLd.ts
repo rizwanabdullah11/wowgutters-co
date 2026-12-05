@@ -22,7 +22,7 @@ export function getBirminghamLocalBusinessSchema() {
         },
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Apt 11, 38 Ryland Street",
+          "streetAddress": "Apt 11, 38 Ryland St",
           "addressLocality": "Birmingham",
           "addressRegion": "West Midlands",
           "postalCode": "B16 8DD",

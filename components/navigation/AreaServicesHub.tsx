@@ -7,6 +7,7 @@ import { isIndexableAreaPath } from '@/lib/areaIndexPolicy';
 import areaIndexPolicy from '@/lib/area-index-policy.json';
 import { getAreaData } from '@/lib/getAreaData';
 import { areaLinkLabel } from '@/lib/crawlHub';
+import { BIRMINGHAM_HUB_PATH } from '@/lib/birminghamFocus';
 
 /**
  * Sitewide services hub — shown at the bottom of every area page.
@@ -202,7 +203,7 @@ export default function AreaServicesHub({
               {nearbyLinks.map((l) => (
                 <li key={l.slug}>
                   <Link
-                    href={l.href}
+                    href={hubHref(l.href)}
                     className="inline-block rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 hover:border-[#19C58B] hover:text-[#0f766e] transition-colors"
                   >
                     {serviceKind === 'roof'
@@ -234,7 +235,7 @@ export default function AreaServicesHub({
             {mainTownLinks.map((h) => (
               <li key={h.href}>
                 <Link
-                  href={h.href}
+                  href={hubHref(h.href)}
                   className="inline-block rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 hover:border-[#19C58B] hover:text-[#0f766e] transition-colors"
                 >
                   {h.label}
@@ -254,7 +255,7 @@ export default function AreaServicesHub({
               {suburbLinks.map((h) => (
                 <li key={h.href}>
                   <Link
-                    href={h.href}
+                    href={hubHref(h.href)}
                     className="inline-block rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 hover:border-[#19C58B] hover:text-[#0f766e] transition-colors"
                   >
                     {h.label}
@@ -312,6 +313,11 @@ function pathForKind(kind: AreaServiceKind, slug: string): string {
   if (kind === 'repair') return repairAreaPath(slug);
   if (kind === 'installation') return installationAreaPath(slug);
   return areaPath(slug);
+}
+
+/** "Gutter Cleaning Birmingham" links go to the homepage, the page for that search. */
+function hubHref(href: string): string {
+  return href === areaPath('birmingham') ? BIRMINGHAM_HUB_PATH : href;
 }
 
 function formatSlug(slug: string): string {
