@@ -8,10 +8,10 @@ const URL_PATH = 'https://wowgutters.co.uk/';
 // Dec 1 2026 (owner decision, Option A): the homepage is THE page for "gutter cleaning birmingham"
 // (ranked ~10 vs ~60 for /gutter-cleaning-birmingham/). The description keeps the West Midlands.
 // /gutter-cleaning-birmingham/ now covers districts & postcodes (lib/birminghamFocus.ts).
-const HOME_TITLE = 'Gutter Cleaning Birmingham | £100 | 4.9★ Google | WOW Gutters';
+const HOME_TITLE = 'Gutter Cleaning Birmingham | From £100 | 4.9★ | WOW Gutters';
 
 const baseMetadata: Metadata = normalizeMetadata({
-  title: 'Gutter Cleaning Birmingham | £100 | 4.9★ Google | WOW Gutters',
+  title: 'Gutter Cleaning Birmingham | From £100 | 4.9★ | WOW Gutters',
   
   description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
   
@@ -30,7 +30,7 @@ const baseMetadata: Metadata = normalizeMetadata({
   },
   
   openGraph: {
-    title: 'Gutter Cleaning Birmingham | £100 | 4.9★ Google | WOW Gutters',
+    title: 'Gutter Cleaning Birmingham | From £100 | 4.9★ | WOW Gutters',
     description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
     url: URL_PATH,
     siteName: 'WOW Gutters Ltd',
@@ -46,7 +46,7 @@ const baseMetadata: Metadata = normalizeMetadata({
   
   twitter: {
     card: 'summary_large_image',
-    title: 'Gutter Cleaning Birmingham | £100 | 4.9★ Google | WOW Gutters',
+    title: 'Gutter Cleaning Birmingham | From £100 | 4.9★ | WOW Gutters',
     description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
     images: ['https://wowgutters.co.uk/og/default.jpg']
   }
