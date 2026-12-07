@@ -59,7 +59,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   coventry: {
     slug: 'coventry',
     city: 'Coventry',
-    titleTag: 'Gutter Cleaning Coventry & Binley | From £100 | WOW Gutters',
+    titleTag: 'Gutter Cleaning Coventry | From £100 | WOW Gutters Ltd',
     metaDescription: 'Gutter cleaning in Coventry, Binley & Walsgrave from £100. Ground-based vacuum up to 4 storeys, before & after photos, fully insured. Call 07421 433910.',
     h1: 'Gutter Cleaning Coventry — Professional Service Across CV1-CV8',
     heroIntro:
@@ -326,7 +326,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     city: 'Sandwell',
     // Nov 25 2026: West Bromwich now leads only on /gutter-cleaning-west-bromwich/ — this page was
     // taking "gutter cleaning west bromwich" from it (GSC: Sandwell page ranked for that query).
-    titleTag: 'Gutter Cleaning Sandwell: Oldbury, Smethwick & Tipton',
+    titleTag: 'Gutter Cleaning Sandwell | From £100 | WOW Gutters Ltd',
     metaDescription: 'Gutter cleaning across Sandwell: Oldbury, Smethwick, Tipton & Wednesbury. Ground-level vacuum, photo proof, from £100. Call 07421 433910.',
     h1: 'Gutter Cleaning Sandwell — Professional Service for Oldbury, Smethwick & Beyond',
     heroIntro:
@@ -3306,7 +3306,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   lichfield: {
     slug: 'lichfield',
     city: 'Lichfield',
-    titleTag: 'Gutter Cleaning Lichfield WS13 & WS14 | WOW Gutters Ltd',
+    titleTag: 'Gutter Cleaning Lichfield | From £100 | WOW Gutters Ltd',
     metaDescription: 'Commercial and residential gutter cleaning in Lichfield. Ground-level vacuum system, before and after photos, fixed quotes. Call 07421 433910.',
     h1: 'Gutter Cleaning Lichfield — Professional Service Across WS13 & WS14',
     heroIntro: 'WOW Gutters Ltd provides professional gutter cleaning across Lichfield and the surrounding Staffordshire area, including Whittington, Fradley, Shenstone, Alrewas, Burntwood and the Lichfield district villages. Lichfield\'s historic city status means a significant proportion of properties date from the Georgian and Victorian periods, with a growing number of modern housing developments on the city outskirts. Our ground-level vacuum system handles all property types safely, without ladders against your walls, and with before and after photos on every job.',

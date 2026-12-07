@@ -251,6 +251,11 @@ AddDefaultCharset UTF-8
   RewriteCond %{HTTP_HOST} !^wowgutters\\.co\\.uk$ [NC]
   RewriteRule ^(.*)$ https://wowgutters.co.uk/$1 [R=301,L]
 
+  # Dec 2026: /blog/x// (double slash) was indexed as a separate URL. Collapse repeated
+  # slashes with a 301 (one pair per hop; the query string is kept).
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\\s([^?\\s]*?)//+([^?\\s]*)
+  RewriteRule ^ %1/%2 [R=301,L]
+
   # Share images: town pages point at /og/<town>.jpg, which mostly don't exist.
   # Serve the shared default instead of a 404 (Oct 2026).
   RewriteCond %{REQUEST_FILENAME} !-f

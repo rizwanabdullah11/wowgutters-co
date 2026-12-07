@@ -10,7 +10,7 @@ const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-wolverhampton/'
 const landingData: CityGutterLandingData = {
   slug: 'wolverhampton',
   city: 'Wolverhampton',
-  titleTag: 'Gutter Cleaning & Repairs Wolverhampton | WOW Gutters Ltd',
+  titleTag: 'Gutter Cleaning Wolverhampton | From £100 | WOW Gutters Ltd',
   metaDescription:
     'Gutter cleaning & repairs in Wolverhampton, Wednesfield, Willenhall & Bilston. Cleaning from £100, no ladders, before & after photos. Call 07421 433910.',
   h1: 'Gutter Cleaning Wolverhampton — Expert Service Across the City',
