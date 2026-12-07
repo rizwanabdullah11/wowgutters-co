@@ -1,4 +1,5 @@
 import ElfsightReviews from '@/components/sections/ElfsightReviews';
+import GoogleReviews from '@/components/sections/GoogleReviews';
 
 /**
  * Homepage reviews, directly after the price strip — the live Google reviews only.
@@ -11,7 +12,7 @@ export default function HomeTrustReviews() {
         <h2 id="home-reviews-heading" className="sr-only">
           What Customers Say About WOW Gutters Ltd
         </h2>
-        <ElfsightReviews showSummary={false} />
+        <ElfsightReviews showSummary={false} fallback={<GoogleReviews heading={null} />} />
       </div>
     </section>
   );

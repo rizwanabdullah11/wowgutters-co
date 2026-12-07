@@ -56,7 +56,7 @@ export function getAreaPageJsonLd(areaSlug: string, areaName: string) {
           '@type': 'PostalAddress',
           // Real registered address (Google wants the same NAP on every page);
           // the area itself is described by areaServed below.
-          streetAddress: 'Apt 11, 38 Ryland Street',
+          streetAddress: 'Apt 11, 38 Ryland St',
           addressLocality: 'Birmingham',
           addressRegion: 'West Midlands',
           postalCode: 'B16 8DD',
