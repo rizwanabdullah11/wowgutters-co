@@ -156,6 +156,15 @@ export default function HeroSection() {
                 </span>
               </button>
 
+              <Link
+                href="/gutter-cleaning-calculator/"
+                data-analytics-event="calculator_open"
+                data-analytics-label="hero_secondary"
+                className="btn-secondary"
+              >
+                Get your price in 30 seconds
+              </Link>
+
             </div>
 
           </div>
@@ -332,20 +341,20 @@ export default function HeroSection() {
           flex-wrap: wrap;
           align-items: center;
           justify-content: center;
-          gap: 24px;
+          gap: 14px;
           width: 100%;
-          max-width: 560px;
+          max-width: 720px;
         }
 
         .hero-primary-btn {
-          width: 70%;
-          max-width: 560px;
+          width: auto;
+          min-width: 260px;
           display: flex;
           align-items: center;
           justify-content: center;
-          gap: 16px;
+          gap: 14px;
           background: linear-gradient(135deg, #19C58B 0%, #14B27D 100%);
-          padding: 12px 12px 12px 24px;
+          padding: 13px 28px;
           border-radius: 100px;
           border: none;
           font: inherit;
@@ -361,6 +370,38 @@ export default function HeroSection() {
           background: #19C58B;
           transform: translateY(-3px);
           box-shadow: 0 14px 35px rgba(25,197,139, 0.55);
+        }
+
+        .btn-secondary {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          padding: 13px 26px;
+          border-radius: 100px;
+          border: 1.5px solid rgba(255, 255, 255, 0.65);
+          background: rgba(255, 255, 255, 0.12);
+          backdrop-filter: blur(8px);
+          color: #ffffff;
+          font-size: clamp(1rem, 1.8vw, 1.15rem);
+          font-weight: 700;
+          text-decoration: none;
+          transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+          background: rgba(255, 255, 255, 0.22);
+          border-color: #ffffff;
+          transform: translateY(-3px);
+        }
+        @media (max-width: 768px) {
+          .hero-cta-row {
+            gap: 10px;
+          }
+          .hero-primary-btn,
+          .btn-secondary {
+            width: 100%;
+            max-width: 340px;
+            padding: 11px 20px;
+          }
         }
 
         .btn-arrow {

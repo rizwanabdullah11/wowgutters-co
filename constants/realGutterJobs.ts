@@ -115,9 +115,52 @@ export const REAL_GUTTER_JOBS: RealGutterJob[] = [
  *   ],
  */
 export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
-  // Dec 2 2026: a `solihull` entry using the general /jobs/ photos labelled "Solihull & West Midlands"
-  // was removed — those photos are not confirmed Solihull jobs (see the rule at the top of this file).
-  // Add Solihull back only with real Solihull photos, area and date from the owner.
+  solihull: [
+    {
+      id: 'solihull-b91-moss-gutter-dec-2026',
+      title: 'Moss and debris cleared from a Solihull B91 gutter',
+      summary:
+        'Moss from the concrete roof tiles and dark debris had built up along this black uPVC gutter run. We cleared the full length from ground level using our high-reach vacuum (unit visible beside the bins in the before shot) and checked the result with our pole camera: the after photo shows the channel clear and empty.',
+      area: 'Solihull B91',
+      date: '7 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/solihull-page/solihull-gutter-cleaning-before-b91.jpeg',
+          alt: 'Before gutter cleaning in Solihull B91 – black uPVC gutter packed with moss and debris below concrete roof tiles',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/solihull-page/solihull-gutter-cleaning-after-b91.jpeg',
+          alt: 'After gutter cleaning in Solihull B91 – the same black gutter run completely cleared and empty',
+          label: 'After',
+        },
+      ],
+    },
+  ],
+  'selly-oak': [
+    {
+      id: 'selly-oak-b29-leaves-moss-gutter-dec-2026',
+      title: 'Leaves and moss cleared from a Selly Oak B29 gutter',
+      summary:
+        'Autumn leaves, moss and dark debris had packed this black uPVC gutter run below concrete roof tiles. We cleared the full length from ground level using our high-reach vacuum and checked the result with our pole camera: the after photo shows the channel clear and draining. Before at 14:38, after at 14:45.',
+      area: 'Selly Oak B29',
+      date: '5 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/selly-oak-page/selly-oak-gutter-cleaning-before-b29.jpeg',
+          alt: 'Before gutter cleaning in Selly Oak B29 – black uPVC gutter packed with leaves and moss below concrete roof tiles',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/selly-oak-page/selly-oak-gutter-cleaning-after-b29.jpeg',
+          alt: 'After gutter cleaning in Selly Oak B29 – the same black gutter run cleared and draining',
+          label: 'After',
+        },
+      ],
+    },
+  ],
   bournville: [
     {
       id: 'bournville-b30-leaf-moss-gutter-dec-2026',
