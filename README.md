@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WOW Gutters – Google reviews on the website (Next.js)
 
-## Getting Started
+The site shows real Google reviews in the HTML, so Google can read them. New reviews appear when the site rebuilds every day.
 
-First, run the development server:
+## 1. Get an API key (10 minutes)
+1. Go to https://console.cloud.google.com, create a project called "WOW Gutters Website".
+2. APIs & Services → Library → enable **Places API (New)**.
+3. APIs & Services → Credentials → Create credentials → API key.
+4. Edit the key → API restrictions → restrict to **Places API (New)**. (Leave application restriction as "None": the key is only used at build time on the server, never in the browser.)
+5. Add a billing account (required by Google). One build a day stays tiny.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 2. Get your Place ID (one time)
+```
+GOOGLE_PLACES_API_KEY=your_key node scripts/find-place-id.mjs
+```
+Copy the `id` for Wow Gutters Ltd (starts with `ChIJ`).
+
+## 3. Add to the project
+Copy these files into the repo:
+- `lib/googleReviews.ts`
+- `components/sections/GoogleReviews.tsx`
+- `scripts/find-place-id.mjs`
+- `.github/workflows/daily-reviews-rebuild.yml`
+
+Create `.env.local` (do NOT commit it):
+```
+GOOGLE_PLACES_API_KEY=your_key
+GOOGLE_PLACE_ID=ChIJxxxxxxxxxxxx
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 4. Show the reviews
+Homepage – `app/home-screen/page.tsx`:
+```tsx
+import GoogleReviews from "@/components/sections/GoogleReviews";
+// ...where the "What Customers Say" section is:
+<GoogleReviews />
+```
+Town pages – `components/areas/CityGutterCleaningPage.tsx` (replace or sit under the Elfsight widget):
+```tsx
+<GoogleReviews heading={`What ${cityName} customers say about WOW Gutters Ltd`} />
+```
+Use whatever variable already holds the town name in that file.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 5. Daily auto-update
+Add these secrets in GitHub → Settings → Secrets and variables → Actions:
+`GOOGLE_PLACES_API_KEY`, `GOOGLE_PLACE_ID`, `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`
+(FTP details: Hostinger hPanel → Files → FTP Accounts.)
+Then Actions → "Daily rebuild (Google reviews)" → Run workflow, to test.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Check after deploy
+- View source on the homepage: review text is in the HTML (not only inside Elfsight).
+- "Rated 4.9★ on Google" shows, with no review count.
+- Each review shows the reviewer's name with a link, plus "Reviews from Google".
 
-## Learn More
+## Rules built in
+- Shows 4★ and 5★ reviews with text, newest first, max 5.
+- No review count anywhere, no Review/AggregateRating schema.
+- If the API fails, the section hides and the build still works.
+- Reviews are fetched fresh on each build and never saved in the repo (Google's terms).
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Limit to know
+Google's Places API returns up to 5 reviews, and Google chooses which ones. To show **every** review automatically, the site needs the Google Business Profile API (owner access, Google has to approve the request first).

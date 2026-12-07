@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { colors } from '@/constants/colors';
 import ElfsightReviews from '@/components/sections/ElfsightReviews';
+import GoogleReviews from '@/components/sections/GoogleReviews';
 
 /**
  * Google reviews section. Nov 2026: the "Rated 4.9★ on Google" text box above the widget was
@@ -22,7 +23,7 @@ export default function GoogleReviewsBlock({ city, variant = 'page', className =
           <h2 id="page-reviews-heading" className="sr-only">
             {city ? `What ${city} customers say about WOW Gutters Ltd` : 'What customers say about WOW Gutters Ltd'}
           </h2>
-          <ElfsightReviews showSummary={false} />
+          <ElfsightReviews showSummary={false} fallback={<GoogleReviews heading={null} />} />
         </div>
       </section>
     );
@@ -51,7 +52,7 @@ export default function GoogleReviewsBlock({ city, variant = 'page', className =
             See All <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
-        <ElfsightReviews showSummary={false} />
+        <ElfsightReviews showSummary={false} fallback={<GoogleReviews heading={null} />} />
       </div>
     </section>
   );

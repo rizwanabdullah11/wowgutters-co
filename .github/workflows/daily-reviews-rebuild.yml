@@ -1,0 +1,55 @@
+# Rebuilds the site every day so new Google reviews appear automatically,
+# then uploads the static `out/` folder to Hostinger by FTP.
+#
+# GitHub repo → Settings → Secrets and variables → Actions → add:
+#   GOOGLE_PLACES_API_KEY, GOOGLE_PLACE_ID, FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+#   ENV_PRODUCTION = the full contents of your local .env.production file
+#     (.env.production is not in git; without it the build would ship without GA4,
+#      Firebase, Web3Forms and EmailJS keys and the quote form would break).
+#
+# IMPORTANT: this deploys the `main` branch on GitHub. Push your work to main before
+# enabling it, or it will overwrite the live site with an older version.
+
+name: Daily rebuild (Google reviews)
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day 05:17 UTC
+  workflow_dispatch: {} # "Run workflow" button for manual runs
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Write .env.production
+        env:
+          ENV_PRODUCTION: ${{ secrets.ENV_PRODUCTION }}
+        run: |
+          if [ -z "$ENV_PRODUCTION" ]; then
+            echo "::error::Add the ENV_PRODUCTION secret (contents of .env.production) before running this workflow."
+            exit 1
+          fi
+          printf '%s\n' "$ENV_PRODUCTION" > .env.production
+
+      - run: npm ci
+
+      - run: npm run build
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          GOOGLE_PLACE_ID: ${{ secrets.GOOGLE_PLACE_ID }}
+
+      - name: Deploy to Hostinger (FTP)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./out/
+          server-dir: ./public_html/

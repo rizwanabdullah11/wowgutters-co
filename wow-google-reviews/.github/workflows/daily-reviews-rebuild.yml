@@ -1,0 +1,42 @@
+# .github/workflows/daily-reviews-rebuild.yml
+# Rebuilds the site every day so new Google reviews appear automatically,
+# then uploads the static `out/` folder to Hostinger by FTP.
+# If you already deploy another way (Hostinger Git auto-deploy, etc.), keep the
+# build step and replace the deploy step with yours.
+#
+# GitHub repo → Settings → Secrets and variables → Actions → add:
+#   GOOGLE_PLACES_API_KEY, GOOGLE_PLACE_ID, FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+
+name: Daily rebuild (Google reviews)
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day 05:17 UTC
+  workflow_dispatch: {} # "Run workflow" button for manual runs
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          GOOGLE_PLACE_ID: ${{ secrets.GOOGLE_PLACE_ID }}
+
+      - name: Deploy to Hostinger (FTP)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./out/
+          server-dir: ./public_html/

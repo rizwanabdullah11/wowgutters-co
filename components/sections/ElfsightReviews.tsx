@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import StaticGoogleReviews from '@/components/sections/StaticGoogleReviews';
 import { FEATURED_GOOGLE_REVIEWS } from '@/constants/googleReviewsData';
 
@@ -84,12 +84,14 @@ function onFirstInteraction(cb: () => void): () => void {
 
 type ElfsightReviewsProps = {
   showSummary?: boolean;
+  /** Server-rendered reviews (GoogleReviews) kept in the static HTML until the widget mounts. */
+  fallback?: ReactNode;
 };
 
 // `showSummary` is kept for compatibility but no longer renders anything (Nov 2026: owner asked
 // for the summary sentence and the yellow "4.9/5 on Google" fallback card to be removed).
 export default function ElfsightReviews(props: ElfsightReviewsProps) {
-  void props;
+  const { fallback } = props;
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetRef = useRef<HTMLDivElement>(null);
   const [widgetReady, setWidgetReady] = useState(false);
@@ -140,7 +142,9 @@ export default function ElfsightReviews(props: ElfsightReviewsProps) {
   return (
     <div ref={containerRef} className="w-full">
       <div ref={widgetRef} key={widgetId} className={`elfsight-app-${widgetId}`} />
-      {!widgetReady && FEATURED_GOOGLE_REVIEWS.length > 0 ? <StaticGoogleReviews className="mb-8" /> : null}
+      {!widgetReady
+        ? fallback ?? (FEATURED_GOOGLE_REVIEWS.length > 0 ? <StaticGoogleReviews className="mb-8" /> : null)
+        : null}
     </div>
   );
 }
