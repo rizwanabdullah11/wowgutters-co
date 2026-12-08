@@ -114,6 +114,67 @@ const CITY_COVERAGE: Partial<Record<string, FaqPair>> = {
   },
 };
 
+type FaqKey = 'price' | 'freq' | 'ladder' | 'downpipe' | 'photos' | 'insured';
+
+/**
+ * Dec 2026: the standard answers below (and their localiseFaqs() rewrites, which have only 3–4
+ * wordings each) read the same on many town pages. These towns had the most text shared with
+ * other pages, so they get their own wording. Facts only: official prices, method, photos,
+ * insurance and the areas listed on each page. Used for the visible FAQs and the FAQ schema.
+ */
+const CITY_FAQ_ANSWERS: Partial<Record<string, Partial<Record<FaqKey, string>>>> = {
+  wolverhampton: {
+    price:
+      'A 2-bed home in Wolverhampton costs £100 and a 3-bed costs £110. Larger detached houses, such as many in Tettenhall and Compton, go on our Premium Service from £200, and commercial units get a custom quote. No VAT is added and the price is agreed before we start.',
+    freq:
+      'Book one clean after the leaves fall, usually in November. Tree-lined streets in Penn, Tettenhall and Compton often need a second visit in spring, while newer estates in Wednesfield and Bushbury are usually fine with one a year.',
+    ladder:
+      'No. The vacuum works from your drive or the pavement on poles that reach up to four storeys. That helps on Victorian terraces in Bilston and Wednesfield, where side access for a ladder can be tight.',
+    downpipe:
+      'Yes. Once the gutters are clear we run water through every downpipe. Older cast iron downpipes tend to block at the bends; if one is blocked, we clear it on the same visit at no extra cost.',
+    photos:
+      'Yes. Our pole camera shows the inside of each gutter run before and after, and we send you the photos, so landlords with Wolverhampton rentals can check the result without visiting.',
+    insured:
+      'Yes. WOW Gutters Ltd is fully insured for homes, flats and commercial buildings across WV1–WV14. Ask and we will send the details before your booking.',
+  },
+  bromsgrove: {
+    price:
+      'A 2-bed home in Bromsgrove costs £100 and a 3-bed costs £110. Bigger houses, extensions and long gutter runs go on the Premium Service from £200. The price covers the gutters, every downpipe and the photos, with no VAT added.',
+    freq:
+      'Homes near the Lickey Hills and in the wooded parts of Barnt Green and Blackwell collect leaves and twigs quickly, so twice a year (late autumn and spring) suits them. On the newer estates around Stoke Heath, once a year is normally enough.',
+    ladder:
+      'No. We clean from the ground with a high-reach vacuum, so nothing leans on your gutters or fascias. That includes sloping sites on the hillside roads near Lickey, where a ladder is hard to stand safely.',
+    downpipe:
+      'Yes. Every downpipe is flushed after the clean. If one is blocked with leaves or silt, we clear it on the same visit at no extra charge.',
+    photos:
+      'Yes. You get before and after photos from our pole camera, taken inside the gutter, so you can see the result from the ground.',
+    insured:
+      'Yes. We are fully insured on every job across B60 and B61, and can send the details to you or your letting agent before the visit.',
+  },
+  coventry: {
+    price:
+      'Gutter cleaning in Coventry costs £100 for a 2-bed home and £110 for a 3-bed. Large detached houses in Finham and Styvechale go on our Premium Service from £200, and shops and offices get a custom quote. No VAT added, and the price is fixed before we start.',
+    freq:
+      'Most Coventry homes need one clean a year, in late autumn. Many 1950s–1980s semis in Radford and Foleshill have uPVC gutters where moss takes hold, so if you can see green at the gutter edge, book sooner.',
+    ladder:
+      'No. Our vacuum poles reach up to four storeys from the ground, so we can clean three-storey townhouses and shared houses near the University of Warwick without putting ladders on the walls.',
+    downpipe:
+      'Yes. We flush every downpipe once the gutters are empty. Moss washed out of uPVC gutters often ends up in the downpipe; we clear any blockage at no extra cost.',
+    photos:
+      'Yes. We photograph inside the gutters before and after with a pole camera and send you the images, which helps landlords who cannot be there on the day.',
+    insured:
+      'Yes. WOW Gutters Ltd is fully insured for every job in CV1–CV6, including shared houses and commercial buildings.',
+  },
+};
+
+/** Position of each standard question in the lists below (index 5 = coverage, already per town). */
+const FAQ_KEYS: (FaqKey | null)[] = ['price', 'freq', 'ladder', 'downpipe', 'photos', null, 'insured'];
+
+function cityAnswer(slug: string, index: number, fallback: string): string {
+  const key = FAQ_KEYS[index];
+  return (key && CITY_FAQ_ANSWERS[slug]?.[key]) || fallback;
+}
+
 function defaultCoverage(
   city: string,
   postcodes: string[],
@@ -163,7 +224,7 @@ export function buildCitySchemaFaqs({
   const semiHigh = Math.min(priceFrom + 30, priceTo);
   const detachedLow = priceFrom + 30;
 
-  return withLocalBoostFaqs(slug, [
+  const standard = [
     {
       question: `How much does gutter cleaning cost in ${city}?`,
       answer: `Prices are fixed: £100 for a 2-bed home, £110 for a 3-bed home, and our Premium Service starts from £200. Fixed quote before work starts.`,
@@ -195,7 +256,11 @@ export function buildCitySchemaFaqs({
       question: 'Are you insured?',
       answer: 'Yes. Fully insured with comprehensive public liability insurance on every job.',
     },
-  ]);
+  ];
+  return withLocalBoostFaqs(
+    slug,
+    standard.map((f, i) => ({ ...f, answer: cityAnswer(slug, i, f.answer) })),
+  );
 }
 
 export function buildCityPageFaqs(input: BuildCityFaqsInput): CityFaqItem[] {
@@ -249,7 +314,7 @@ export function buildCityPageFaqs(input: BuildCityFaqsInput): CityFaqItem[] {
     input.slug,
     pairs.map((p, i) => ({
       question: p.question,
-      answer: p.page,
+      answer: cityAnswer(input.slug, i, p.page),
       icon: FAQ_ICONS[i] ?? '✓',
     })),
     { icon: '📍' },
