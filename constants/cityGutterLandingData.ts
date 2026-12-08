@@ -59,7 +59,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   coventry: {
     slug: 'coventry',
     city: 'Coventry',
-    titleTag: 'Gutter Cleaning Coventry & Binley | From £100 | WOW Gutters',
+    titleTag: 'Gutter Cleaning Coventry | From £100 | WOW Gutters Ltd',
     metaDescription: 'Gutter cleaning in Coventry, Binley & Walsgrave from £100. Ground-based vacuum up to 4 storeys, before & after photos, fully insured. Call 07421 433910.',
     h1: 'Gutter Cleaning Coventry — Professional Service Across CV1-CV8',
     heroIntro:
@@ -136,6 +136,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     ctaHeading: 'Book Your Gutter Clean in Coventry \u2014 Free Quote in 60 Seconds',
     priceTo: 140,
+    priceIntro: 'Coventry is charged at our standard fixed prices: £100 for a 2-bed and £110 for a 3-bed, gutters and downpipes included. Large houses and awkward rooflines go on the Premium Service from £200; offices and shops get a custom quote. No VAT added.',
     nearbyAreas: ['Earlsdon', 'Allesley', 'Tile Hill', 'Canley', 'Finham', 'Radford', 'Foleshill'],
     postcodes: ['CV1', 'CV2', 'CV3', 'CV4', 'CV5', 'CV6'],
     },
@@ -326,7 +327,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     city: 'Sandwell',
     // Nov 25 2026: West Bromwich now leads only on /gutter-cleaning-west-bromwich/ — this page was
     // taking "gutter cleaning west bromwich" from it (GSC: Sandwell page ranked for that query).
-    titleTag: 'Gutter Cleaning Sandwell: Oldbury, Smethwick & Tipton',
+    titleTag: 'Gutter Cleaning Sandwell | From £100 | WOW Gutters Ltd',
     metaDescription: 'Gutter cleaning across Sandwell: Oldbury, Smethwick, Tipton & Wednesbury. Ground-level vacuum, photo proof, from £100. Call 07421 433910.',
     h1: 'Gutter Cleaning Sandwell — Professional Service for Oldbury, Smethwick & Beyond',
     heroIntro:
@@ -672,6 +673,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     ctaHeading: 'Book Your Gutter Clean in Bromsgrove \u2014 Free Quote in 60 Seconds',
     priceTo: 140,
+    priceIntro: 'Bromsgrove prices are fixed: £100 for a 2-bed home and £110 for a 3-bed. Larger detached houses in Barnt Green and Blackwell are often quoted on our Premium Service, from £200. No VAT added, no call-out fee, and you know the price before we start.',
     nearbyAreas: ['Charford', 'Sidemoor', 'Barnt Green', 'Lickey', 'Catshill', 'Rubery border'],
     postcodes: ['B60', 'B61'],
   },
@@ -3306,7 +3308,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   lichfield: {
     slug: 'lichfield',
     city: 'Lichfield',
-    titleTag: 'Gutter Cleaning Lichfield WS13 & WS14 | WOW Gutters Ltd',
+    titleTag: 'Gutter Cleaning Lichfield | From £100 | WOW Gutters Ltd',
     metaDescription: 'Commercial and residential gutter cleaning in Lichfield. Ground-level vacuum system, before and after photos, fixed quotes. Call 07421 433910.',
     h1: 'Gutter Cleaning Lichfield — Professional Service Across WS13 & WS14',
     heroIntro: 'WOW Gutters Ltd provides professional gutter cleaning across Lichfield and the surrounding Staffordshire area, including Whittington, Fradley, Shenstone, Alrewas, Burntwood and the Lichfield district villages. Lichfield\'s historic city status means a significant proportion of properties date from the Georgian and Victorian periods, with a growing number of modern housing developments on the city outskirts. Our ground-level vacuum system handles all property types safely, without ladders against your walls, and with before and after photos on every job.',

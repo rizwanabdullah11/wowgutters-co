@@ -10,7 +10,7 @@ const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-wolverhampton/'
 const landingData: CityGutterLandingData = {
   slug: 'wolverhampton',
   city: 'Wolverhampton',
-  titleTag: 'Gutter Cleaning & Repairs Wolverhampton | WOW Gutters Ltd',
+  titleTag: 'Gutter Cleaning Wolverhampton | From £100 | WOW Gutters Ltd',
   metaDescription:
     'Gutter cleaning & repairs in Wolverhampton, Wednesfield, Willenhall & Bilston. Cleaning from £100, no ladders, before & after photos. Call 07421 433910.',
   h1: 'Gutter Cleaning Wolverhampton — Expert Service Across the City',
@@ -94,6 +94,8 @@ const landingData: CityGutterLandingData = {
   ],
   ctaHeading: 'Book Your Gutter Clean in Wolverhampton \u2014 Free Quote in 60 Seconds',
   priceTo: 210,
+  priceIntro:
+    'Wolverhampton homes pay the same fixed prices as everywhere we work: £100 for a 2-bed and £110 for a 3-bed, with every downpipe flushed and before & after photos included. Bigger houses go on our Premium Service from £200. No VAT added and no call-out fee.',
   nearbyAreas: ['Penn', 'Tettenhall', 'Wednesfield', 'Bilston', 'Willenhall', 'Fordhouses'],
   postcodes: ['WV1', 'WV2', 'WV3', 'WV4', 'WV5', 'WV6', 'WV7', 'WV8', 'WV9', 'WV10', 'WV11', 'WV12', 'WV13', 'WV14'],
 }
