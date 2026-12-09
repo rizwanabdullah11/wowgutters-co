@@ -128,7 +128,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4068, longitude: -1.5197 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Solihull', href: '/gutter-cleaning-solihull/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
       { label: 'Roof cleaning Coventry', href: '/help/clean/' },
@@ -222,7 +222,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     internalLinks: [
       { label: 'Gutter cleaning Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
       { label: 'Gutter cleaning Sutton Coldfield', href: '/gutter-cleaning-sutton-coldfield/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter repairs', href: '/gutter-repairs/' },
       { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
     ],
@@ -310,7 +310,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5126, longitude: -2.0810 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
       { label: 'Gutter cleaning West Bromwich', href: '/gutter-cleaning-west-bromwich/' },
       { label: 'Roof cleaning Dudley', href: '/help/clean/' },
@@ -397,7 +397,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     geo: { latitude: 52.5191, longitude: -1.9840 },
     internalLinks: [
       { label: 'gutter cleaning in West Bromwich', href: '/gutter-cleaning-west-bromwich/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Dudley', href: '/gutter-cleaning-dudley/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
       { label: 'Gutter cleaning Smethwick', href: '/gutter-cleaning-smethwick/' },
@@ -482,7 +482,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.1920, longitude: -2.2209 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Redditch', href: '/gutter-cleaning-redditch/' },
       { label: 'Gutter cleaning Bromsgrove', href: '/gutter-cleaning-bromsgrove/' },
       { label: 'Gutter repairs', href: '/gutter-repairs/' },
@@ -578,7 +578,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     internalLinks: [
       { label: 'Gutter cleaning Worcester', href: '/gutter-cleaning-worcester/' },
       { label: 'Gutter cleaning Bromsgrove', href: '/gutter-cleaning-bromsgrove/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
       { label: 'Professional gutter cleaning', href: '/help/unblock/' },
     ],
@@ -665,7 +665,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.3352, longitude: -2.0570 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Worcester', href: '/gutter-cleaning-worcester/' },
       { label: 'Gutter cleaning Redditch', href: '/gutter-cleaning-redditch/' },
       { label: 'Roof cleaning Bromsgrove', href: '/help/clean/' },
@@ -1101,7 +1101,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4129, longitude: -1.7782 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter repairs Solihull', href: '/gutter-repair-solihull/' },
       { label: 'Gutter cleaning Knowle', href: '/gutter-cleaning-knowle/' },
       { label: 'Gutter cleaning Dorridge', href: '/gutter-cleaning-dorridge/' },
@@ -1202,7 +1202,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5704, longitude: -1.8240 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
       { label: 'Gutter cleaning Tamworth', href: '/gutter-cleaning-tamworth/' },
       { label: 'Roof cleaning Sutton Coldfield', href: '/help/clean/' },
@@ -1258,7 +1258,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     internalLinks: [
       { label: 'Gutter cleaning Dudley', href: '/gutter-cleaning-dudley/' },
       { label: 'Gutter cleaning Stourbridge', href: '/gutter-cleaning-stourbridge/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Professional gutter cleaning', href: '/help/unblock/' },
       { label: 'Gutter repairs', href: '/help/repair/' },
     ],
@@ -1308,7 +1308,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     geo: { latitude: 52.6336, longitude: -1.6959 },
     internalLinks: [
       { label: 'Gutter cleaning Sutton Coldfield', href: '/gutter-cleaning-sutton-coldfield/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
       { label: 'Professional gutter cleaning', href: '/help/unblock/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -1411,7 +1411,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     internalLinks: [
       { label: 'Gutter cleaning Oldbury', href: '/gutter-cleaning-oldbury/' },
       { label: 'Gutter cleaning Sandwell', href: '/gutter-cleaning-sandwell/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Professional gutter cleaning', href: '/help/unblock/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
     ],
@@ -1493,7 +1493,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
       { label: 'Gutter cleaning Smethwick', href: '/gutter-cleaning-smethwick/' },
       { label: 'Gutter cleaning Sandwell', href: '/gutter-cleaning-sandwell/' },
       { label: 'Gutter cleaning Dudley', href: '/gutter-cleaning-dudley/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Professional gutter cleaning', href: '/help/unblock/' },
     ],
     ctaHeading: 'Book Your Gutter Clean in Oldbury \u2014 Free Quote in 60 Seconds',
@@ -1571,7 +1571,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4862, longitude: -1.8904 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
       { label: 'Gutter cleaning Coventry', href: '/gutter-cleaning-coventry/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
@@ -1671,7 +1671,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5050, longitude: -1.8850 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Erdington', href: '/gutter-cleaning-erdington/' },
       { label: 'Gutter cleaning Perry Barr', href: '/gutter-cleaning-perry-barr/' },
       { label: 'Gutter repairs', href: '/gutter-repairs/' },
@@ -1772,7 +1772,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4617, longitude: -1.9250 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Harborne', href: '/gutter-cleaning/harborne/' },
       { label: 'Gutter cleaning Selly Oak', href: '/gutter-cleaning/selly-oak/' },
       { label: 'Selly Oak B29 local guide', href: '/blog/gutter-cleaning-selly-oak/' },
@@ -1871,7 +1871,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     geo: { latitude: 52.4417, longitude: -1.9367 },
     internalLinks: [
       { label: 'Selly Oak B29 local guide', href: '/blog/gutter-cleaning-selly-oak/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Edgbaston', href: '/gutter-cleaning/edgbaston/' },
       { label: 'Gutter cleaning Harborne', href: '/gutter-cleaning/harborne/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -1968,7 +1968,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4583, longitude: -1.9500 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Edgbaston', href: '/gutter-cleaning/edgbaston/' },
       { label: 'Gutter cleaning Selly Oak', href: '/gutter-cleaning/selly-oak/' },
       { label: 'Selly Oak B29 local guide', href: '/blog/gutter-cleaning-selly-oak/' },
@@ -2107,7 +2107,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5200, longitude: -1.9350 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Handsworth', href: '/gutter-cleaning/handsworth/' },
       { label: 'Gutter cleaning Perry Barr', href: '/gutter-cleaning/perry-barr/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2158,7 +2158,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5250, longitude: -1.8383 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Aston', href: '/gutter-cleaning/aston/' },
       { label: 'Gutter cleaning Sutton Coldfield', href: '/gutter-cleaning/sutton-coldfield/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -2296,7 +2296,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5267, longitude: -1.9083 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Great Barr', href: '/gutter-cleaning/great-barr/' },
       { label: 'Gutter cleaning Handsworth', href: '/gutter-cleaning/handsworth/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -2347,7 +2347,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5417, longitude: -1.9333 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Perry Barr', href: '/gutter-cleaning/perry-barr/' },
       { label: 'Gutter cleaning Sutton Coldfield', href: '/gutter-cleaning/sutton-coldfield/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2398,7 +2398,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4700, longitude: -1.8100 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Acocks Green', href: '/gutter-cleaning/acocks-green/' },
       { label: 'Gutter cleaning Stechford', href: '/gutter-cleaning/stechford/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -2451,7 +2451,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     geo: { latitude: 52.4383, longitude: -1.8267 },
     internalLinks: [
       { label: 'Acocks Green B27 local guide', href: '/blog/gutter-cleaning-acocks-green/' },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Hall Green', href: '/gutter-cleaning-hall-green/' },
       { label: 'Gutter cleaning Moseley', href: '/gutter-cleaning-moseley/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2502,7 +2502,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4817, longitude: -1.8017 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Yardley', href: '/gutter-cleaning/yardley/' },
       { label: 'Gutter cleaning Shard End', href: '/gutter-cleaning/shard-end/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -2553,7 +2553,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4883, longitude: -1.7817 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Stechford', href: '/gutter-cleaning/stechford/' },
       { label: 'Gutter cleaning Yardley', href: '/gutter-cleaning/yardley/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -2605,7 +2605,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4450, longitude: -1.8850 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Kings Heath', href: '/gutter-cleaning-kings-heath/' },
       { label: 'Gutter cleaning Balsall Heath', href: '/gutter-cleaning-balsall-heath/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2657,7 +2657,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4617, longitude: -1.8883 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Moseley', href: '/gutter-cleaning-moseley/' },
       { label: 'Birmingham areas we cover', href: '/gutter-cleaning-birmingham/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2709,7 +2709,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4050, longitude: -1.9283 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Northfield', href: '/gutter-cleaning-northfield/' },
       { label: 'Gutter cleaning Bournville', href: '/gutter-cleaning-bournville/' },
       { label: 'Roof cleaning & moss removal', href: '/help/clean/' },
@@ -2761,7 +2761,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4333, longitude: -1.8417 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Acocks Green', href: '/gutter-cleaning-acocks-green/' },
       { label: 'Gutter cleaning Moseley', href: '/gutter-cleaning-moseley/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },
@@ -2813,7 +2813,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5188, longitude: -1.9950 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Dudley', href: '/gutter-cleaning-dudley/' },
       { label: 'Gutter cleaning Walsall', href: '/gutter-cleaning-walsall/' },
       { label: 'Gutter cleaning Sandwell', href: '/gutter-cleaning-sandwell/' },
@@ -2957,7 +2957,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4117, longitude: -1.9633 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Kings Norton', href: '/gutter-cleaning-kings-norton/' },
       { label: 'Gutter cleaning Bournville', href: '/gutter-cleaning-bournville/' },
       { label: 'Roof cleaning & moss removal', href: '/help/clean/' },
@@ -3008,7 +3008,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.5000, longitude: -1.8000 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Stechford', href: '/gutter-cleaning/stechford/' },
       { label: 'Gutter cleaning Shard End', href: '/gutter-cleaning/shard-end/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -3059,7 +3059,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4933, longitude: -1.8567 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Aston', href: '/gutter-cleaning/aston/' },
       { label: 'Gutter cleaning Small Heath', href: '/gutter-cleaning/small-heath/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -3110,7 +3110,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4700, longitude: -1.8500 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Sparkbrook', href: '/gutter-cleaning/sparkbrook/' },
       { label: 'Gutter cleaning Saltley', href: '/gutter-cleaning/saltley/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -3161,7 +3161,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4617, longitude: -1.8717 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Sparkhill', href: '/gutter-cleaning/sparkhill/' },
       { label: 'Gutter cleaning Moseley', href: '/gutter-cleaning-moseley/' },
       { label: 'Roof cleaning', href: '/help/clean/' },
@@ -3212,7 +3212,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
     ],
     geo: { latitude: 52.4533, longitude: -1.8617 },
     internalLinks: [
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter cleaning Sparkbrook', href: '/gutter-cleaning/sparkbrook/' },
       { label: 'Gutter cleaning Moseley', href: '/gutter-cleaning-moseley/' },
       { label: 'Fascia & soffit cleaning', href: '/blog/fascias-soffits-west-midlands/' },

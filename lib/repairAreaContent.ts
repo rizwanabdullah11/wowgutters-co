@@ -371,7 +371,7 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
     geo: city?.geo ?? { latitude: 52.4862, longitude: -1.8904 },
     internalLinks: [
       { label: 'Gutter Repairs Solihull', href: repairAreaPath('solihull') },
-      { label: 'Gutter cleaning Birmingham', href: '/' },
+      { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
       { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
     ],
     nearbyAreas,

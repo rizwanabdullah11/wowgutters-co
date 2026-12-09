@@ -288,9 +288,9 @@ export const LOCAL_BOOST: Record<string, LocalBoost> = {
 
   solihull: {
     place: 'Solihull',
-    heading: 'Gutter Cleaning, Repairs & Downpipes in Solihull',
+    heading: 'Guttering in Solihull: Cleaning, Clearing, Repairs & Downpipes',
     intro: [
-      'Solihull jobs are often bigger than people expect: a detached house in Knowle can have six or seven separate gutter runs once you count the garage, extension and porch. We clear every one, flush every downpipe and photograph each section.',
+      'Solihull jobs are often bigger than people expect: a detached house in Knowle can have six or seven separate gutter runs once you count the garage, extension and porch. Our gutter clearing covers every one: we flush every downpipe and photograph each section.',
       'Where a run is leaking or loose, the photos show it and we quote for the repair on the spot. You only pay for work you agree to.',
     ],
     districtsHeading: 'Solihull areas we cover',

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { HOMEPAGE_AREA_LINKS, areaLinkLabel } from '@/lib/crawlHub';
 import { areaPath } from '@/lib/areaSlugs';
 import { colors } from '@/constants/colors';
+import { BIRMINGHAM_HUB_PATH } from '@/lib/birminghamFocus';
 
 const EXTRA_WEST_MIDLANDS_SLUGS = [
   'kidderminster',
@@ -40,7 +41,11 @@ export default function HomeServiceAreasHub() {
             Gutter Cleaning Across the West Midlands
           </h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
-            Select your town or city below — we cover Birmingham and the wider West Midlands.
+            Select your town or city below. In the city itself, see our{' '}
+            <Link href={BIRMINGHAM_HUB_PATH} className="font-bold text-emerald-700 underline underline-offset-2">
+              gutter cleaning Birmingham
+            </Link>{' '}
+            page for every B postcode and local prices.
           </p>
         </div>
 

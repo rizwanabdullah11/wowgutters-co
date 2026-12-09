@@ -6,13 +6,16 @@
  * (e.g. "Gutter Cleaning Hall Green", not "Gutter Cleaning Hall Green Birmingham") and link
  * to ONE Birmingham hub with the anchor below.
  *
- * Dec 1 2026 — OPTION A (owner decision): the HOMEPAGE is the page for "gutter cleaning
- * birmingham" (it already ranked ~10; /gutter-cleaning-birmingham/ ranked ~60).
- * /gutter-cleaning-birmingham/ now covers Birmingham districts and postcodes and links back
- * to the homepage. Before Dec 1 the hub was /gutter-cleaning-birmingham/ (Option B).
+ * Dec 8 2026 — owner decision: the two pages do different jobs.
+ *   /gutter-cleaning-birmingham/  = THE page for "gutter cleaning birmingham" (the city).
+ *   /                             = the West Midlands / "gutter cleaners near me" page.
+ * Search Console showed both on the same search (home 9.5, Birmingham page 58.8), splitting
+ * the signals. The homepage no longer leads with Birmingham in its title/H1, and every
+ * "gutter cleaning in Birmingham" link points at the Birmingham page.
+ * (Dec 1–7 2026 the homepage held the Birmingham search — "Option A".)
  */
 
-export const BIRMINGHAM_HUB_PATH = '/';
+export const BIRMINGHAM_HUB_PATH = '/gutter-cleaning-birmingham/';
 /** The districts & postcodes page (secondary). Link to it with district/postcode wording, not the hub anchor. */
 export const BIRMINGHAM_AREAS_PATH = '/gutter-cleaning-birmingham/';
 export const BIRMINGHAM_HUB_ANCHOR = 'gutter cleaning in Birmingham';
