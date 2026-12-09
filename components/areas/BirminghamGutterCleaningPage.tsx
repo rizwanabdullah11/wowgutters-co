@@ -260,11 +260,11 @@ export default function BirminghamGutterCleaningPage() {
           </div>
 
           <h1 className="hero-title animate-fade-in-up delay-100">
-            {/* Dec 8 2026: THE page for "gutter cleaning birmingham" (lib/birminghamFocus.ts). */}
-            <span className="title-line">Gutter Cleaning</span>
+            {/* Option A: Birmingham districts & postcodes directory (lib/birminghamFocus.ts). */}
+            <span className="title-line">Birmingham Areas &amp;</span>
             {' '}<br />
             <span className="title-accent" style={{ color: colors.primary }}>
-              Birmingham
+              Postcodes We Cover
             </span>
           </h1>
 

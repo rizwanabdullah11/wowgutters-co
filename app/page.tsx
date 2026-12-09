@@ -5,14 +5,14 @@ import HomeScreen from './home-screen/page';
 
 const URL_PATH = 'https://wowgutters.co.uk/';
 // Exact homepage title — set after normalizeMetadata so it isn't reordered/trimmed.
-// Dec 8 2026 (owner decision): the homepage targets the West Midlands and "gutter cleaners near me";
-// /gutter-cleaning-birmingham/ is THE page for "gutter cleaning birmingham" (lib/birminghamFocus.ts).
-const HOME_TITLE = 'Gutter Cleaning West Midlands | From £100 | WOW Gutters';
+// Option A: the homepage targets "gutter cleaning birmingham"; /gutter-cleaning-birmingham/
+// is the districts & postcodes directory (lib/birminghamFocus.ts).
+const HOME_TITLE = 'Gutter Cleaning Birmingham | From £100 | 4.9★ | WOW Gutters';
 
 const baseMetadata: Metadata = normalizeMetadata({
-  title: 'Gutter Cleaning West Midlands | From £100 | WOW Gutters',
+  title: HOME_TITLE,
   
-  description: 'Local gutter cleaners across the West Midlands, rated 4.9★ on Google. From £100, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+  description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
   
   alternates: {
     canonical: URL_PATH,
@@ -29,8 +29,8 @@ const baseMetadata: Metadata = normalizeMetadata({
   },
   
   openGraph: {
-    title: 'Gutter Cleaning West Midlands | From £100 | WOW Gutters',
-    description: 'Local gutter cleaners across the West Midlands, rated 4.9★ on Google. From £100, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+    title: HOME_TITLE,
+    description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
     url: URL_PATH,
     siteName: 'WOW Gutters Ltd',
     locale: 'en_GB',
@@ -39,14 +39,14 @@ const baseMetadata: Metadata = normalizeMetadata({
       url: 'https://wowgutters.co.uk/og/default.jpg',
       width: 1200,
       height: 630,
-      alt: 'WOW Gutters Ltd — Gutter Cleaning West Midlands'
+      alt: 'WOW Gutters Ltd — Gutter Cleaning Birmingham'
     }]
   },
   
   twitter: {
     card: 'summary_large_image',
-    title: 'Gutter Cleaning West Midlands | From £100 | WOW Gutters',
-    description: 'Local gutter cleaners across the West Midlands, rated 4.9★ on Google. From £100, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+    title: HOME_TITLE,
+    description: 'Birmingham gutter cleaning from £100. 4.9★ on Google. Ground-level vacuum, no ladders, before & after photos, fully insured. Free quote: 07421 433910.',
     images: ['https://wowgutters.co.uk/og/default.jpg']
   }
 });

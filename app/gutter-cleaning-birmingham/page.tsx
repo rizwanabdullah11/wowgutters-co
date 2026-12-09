@@ -7,10 +7,9 @@ import { buildCitySchemaFaqs } from '@/lib/cityFaqs'
 const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-birmingham/'
 
 export const metadata: Metadata = normalizeMetadata({
-  // Dec 8 2026: THE page for "gutter cleaning birmingham"; the homepage targets the West
-  // Midlands and "near me" searches (lib/birminghamFocus.ts).
-  title: { absolute: 'Gutter Cleaning Birmingham | From £100 | WOW Gutters Ltd' },
-  description: 'Gutter cleaning in Birmingham from £100: 2-bed £100, 3-bed £110. Every B postcode, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+  // Option A: Birmingham districts & postcodes page; the homepage targets "gutter cleaning birmingham" (lib/birminghamFocus.ts).
+  title: { absolute: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd' },
+  description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
   alternates: {
     canonical: URL_PATH,
     languages: {
@@ -24,8 +23,8 @@ export const metadata: Metadata = normalizeMetadata({
     googleBot: { index: true, follow: true },
   },
   openGraph: {
-    title: 'Gutter Cleaning Birmingham | From £100 | WOW Gutters Ltd',
-    description: 'Gutter cleaning in Birmingham from £100: 2-bed £100, 3-bed £110. Every B postcode, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+    title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
+    description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
     url: URL_PATH,
     type: 'website',
     locale: 'en_GB',
@@ -35,14 +34,14 @@ export const metadata: Metadata = normalizeMetadata({
         url: 'https://wowgutters.co.uk/og/default.jpg',
         width: 1200,
         height: 630,
-        alt: 'WOW Gutters Ltd - gutter cleaning Birmingham',
+        alt: 'WOW Gutters Ltd - Birmingham Gutter Cleaning by Area & Postcode',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gutter Cleaning Birmingham | From £100 | WOW Gutters Ltd',
-    description: 'Gutter cleaning in Birmingham from £100: 2-bed £100, 3-bed £110. Every B postcode, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
+    title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
+    description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
     images: ['https://wowgutters.co.uk/og/default.jpg'],
   },
 })
