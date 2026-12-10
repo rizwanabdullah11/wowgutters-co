@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { colors } from '@/constants/colors';
 import { ThumbsUp, Star, MessageSquare, Clock } from 'lucide-react';
-import ElfsightReviews from '@/components/sections/ElfsightReviews';
+import SiteReviewsSection from '@/components/sections/SiteReviewsSection';
 import { GOOGLE_REVIEWS_SUMMARY, gbpReviewUrl } from '@/lib/googleReviews';
 
 export default function ReviewsPage() {
@@ -79,11 +79,11 @@ export default function ReviewsPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 text-center">
             <h2 className="text-3xl font-black text-gray-900 md:text-4xl">
-              Live <span style={{ color: colors.primary }}>Google feed</span>
+              Customer <span style={{ color: colors.primary }}>reviews</span>
             </h2>
-            <p className="mt-3 text-lg text-gray-600">Updated automatically from Google</p>
+            <p className="mt-3 text-lg text-gray-600">Reviews left by our customers. Had a clean with us? Add yours.</p>
           </div>
-          <ElfsightReviews />
+          <SiteReviewsSection showHeading={false} showAll showAllLink={false} />
         </div>
       </section>
 

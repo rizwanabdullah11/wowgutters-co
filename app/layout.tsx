@@ -254,10 +254,6 @@ fbq('track', 'PageView');`,
             }}
           />
         ) : null}
-        {/* Elfsight Google Reviews: platform.js is loaded on demand by
-            components/sections/ElfsightReviews.tsx when the widget scrolls near
-            view (data-cookieconsent="ignore" is set there), so pages without
-            reviews no longer pay for it. */}
       </head>
       <body className="font-sans antialiased content-protected" suppressHydrationWarning>
         <IosViewportStabilizer />
@@ -280,7 +276,7 @@ fbq('track', 'PageView');`,
         />
         <script src="/wow-cta-dialog-init.js?v=20260706" defer />
         <script src="/wow-quote-form-init.js?v=20260706" defer />
-        <script src="/wow-elfsight-init.js?v=20261129" defer />
+        {/* Dec 10 2026: Elfsight removed; reviews come from Firebase (SiteReviewsSection). */}
         {/* Tawk.to Live Chat Widget */}
         <script
           id="tawk-to"

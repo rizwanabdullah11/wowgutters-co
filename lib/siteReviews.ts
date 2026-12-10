@@ -1,12 +1,14 @@
 /**
- * Website reviews stored in Firebase Firestore (collection "siteReviews").
+ * Website reviews stored in Firebase Firestore (collection "siteReviews", project wowgutters-45f56).
  *
  * Uses the Firestore REST API with the public web API key instead of the Firebase SDK, so no
- * extra JavaScript is shipped. Security comes from the Firestore rules in firestore.rules:
- *   - anyone can CREATE a review, but only with approved = false and valid fields;
- *   - only reviews with approved = true can be READ;
- *   - nobody can edit or delete from the website.
- * The owner approves a review by setting approved = true in the Firebase console.
+ * extra JavaScript is shipped. Security comes from the Firestore rules (firestore.rules):
+ *   - anyone can CREATE a review with valid fields. It is saved with approved = true and shows on
+ *     the website straight away (Dec 10 2026, owner decision: no approval step);
+ *   - only reviews with approved = true can be READ, so the owner can HIDE a review by setting
+ *     approved = false in the Firebase console, or delete it there;
+ *   - nobody can edit or delete reviews from the website.
+ * Reviews are also fetched once at build time, so they are in the static HTML that Google reads.
  */
 
 export type SiteReview = {
@@ -48,9 +50,9 @@ function fromDoc(doc: FsDoc): SiteReview | null {
   };
 }
 
-/** Approved reviews, newest first. Returns [] if Firebase is not set up or the request fails. */
-export async function fetchApprovedSiteReviews(limit = 30): Promise<SiteReview[]> {
-  if (!siteReviewsEnabled) return [];
+/** Visible reviews, newest first. Returns null if Firebase is not set up or the request fails. */
+export async function fetchApprovedSiteReviews(limit = 50): Promise<SiteReview[] | null> {
+  if (!siteReviewsEnabled) return null;
   try {
     const res = await fetch(`${BASE}:runQuery?key=${API_KEY}`, {
       method: 'POST',
@@ -58,13 +60,13 @@ export async function fetchApprovedSiteReviews(limit = 30): Promise<SiteReview[]
       body: JSON.stringify({
         structuredQuery: {
           from: [{ collectionId: COLLECTION }],
-          // The rules only allow reading approved reviews, so the query must ask for exactly those.
+          // The rules only allow reading visible reviews, so the query must ask for exactly those.
           where: { fieldFilter: { field: { fieldPath: 'approved' }, op: 'EQUAL', value: { booleanValue: true } } },
-          limit: 100,
+          limit: 200,
         },
       }),
     });
-    if (!res.ok) return [];
+    if (!res.ok) return null;
     const rows = (await res.json()) as Array<{ document?: FsDoc }>;
     return rows
       .map((r) => (r.document ? fromDoc(r.document) : null))
@@ -72,32 +74,48 @@ export async function fetchApprovedSiteReviews(limit = 30): Promise<SiteReview[]
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
       .slice(0, limit);
   } catch {
-    return [];
+    return null;
   }
+}
+
+let buildMemo: Promise<SiteReview[]> | null = null;
+/** For server components at build time: one Firestore request per build, shared by every page. */
+export function getSiteReviewsForBuild(): Promise<SiteReview[]> {
+  if (!buildMemo) buildMemo = fetchApprovedSiteReviews().then((r) => r ?? []);
+  return buildMemo;
 }
 
 export type NewSiteReview = { name: string; area: string; rating: number; text: string };
 
-/** Saves a review as "waiting for approval". Throws with a readable message on failure. */
-export async function submitSiteReview(input: NewSiteReview): Promise<void> {
+/** Saves a review (visible straight away) and returns it. Throws a readable message on failure. */
+export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview> {
   if (!siteReviewsEnabled) throw new Error('Reviews are not set up yet. Please try again later.');
+  const createdAt = new Date().toISOString();
+  const review = {
+    name: input.name.trim(),
+    area: input.area.trim(),
+    rating: Math.round(input.rating),
+    text: input.text.trim(),
+  };
   const res = await fetch(`${BASE}/${COLLECTION}?key=${API_KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       fields: {
-        name: { stringValue: input.name.trim() },
-        area: { stringValue: input.area.trim() },
-        rating: { integerValue: String(Math.round(input.rating)) },
-        text: { stringValue: input.text.trim() },
-        approved: { booleanValue: false },
-        createdAt: { timestampValue: new Date().toISOString() },
+        name: { stringValue: review.name },
+        area: { stringValue: review.area },
+        rating: { integerValue: String(review.rating) },
+        text: { stringValue: review.text },
+        approved: { booleanValue: true },
+        createdAt: { timestampValue: createdAt },
       },
     }),
   });
   if (!res.ok) {
-    // 403 = the Firestore rules in firestore.rules are not published in the Firebase console.
+    // 403 = the review broke a Firestore rule (or the rules were changed in the Firebase console).
     console.warn('[siteReviews] Firestore rejected the review:', res.status, await res.text().catch(() => ''));
     throw new Error('Sorry, your review could not be sent. Please try again.');
   }
+  const doc = (await res.json()) as FsDoc;
+  return { id: doc.name?.split('/').pop() || createdAt, createdAt, ...review };
 }

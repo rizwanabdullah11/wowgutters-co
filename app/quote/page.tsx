@@ -7,7 +7,7 @@ import { colors } from '@/constants/colors';
 import QuoteModal from '@/components/QuoteModal';
 import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection';
 import ServiceSEOSection from '@/components/sections/ServiceSEOSection';
-import ElfsightReviews from '@/components/sections/ElfsightReviews';
+import SiteReviewsSection from '@/components/sections/SiteReviewsSection';
 import { GOOGLE_REVIEWS_SUMMARY } from '@/lib/googleReviews';
 import {
   CheckCircle,
@@ -337,11 +337,11 @@ export default function QuotePage() {
               <span style={{ color: colors.primary }}>Customers Say</span>
             </h2>
             <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
-              Live Google reviews from homeowners across Birmingham and the West Midlands
+              Reviews from homeowners across Birmingham and the West Midlands
             </p>
           </div>
 
-          <ElfsightReviews />
+          <SiteReviewsSection showHeading={false} />
 
           {/* CTA below reviews */}
           <div className="text-center mt-10">
