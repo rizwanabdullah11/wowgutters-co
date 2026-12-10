@@ -2,10 +2,13 @@
 
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
-import { Plus, X, Star, MessageSquareQuote, ArrowRight } from 'lucide-react';
+import { Plus, X, Star, MessageSquareQuote, ArrowRight, ImagePlus, Loader2 } from 'lucide-react';
+import { compressImage } from '@/lib/compressImage';
 import { FEATURED_GOOGLE_REVIEWS } from '@/constants/googleReviewsData';
 import {
   fetchApprovedSiteReviews,
+  fetchSitePhoto,
+  MAX_PHOTOS_PER_KIND,
   submitSiteReview,
   siteReviewsEnabled,
   type SiteReview,
@@ -22,7 +25,18 @@ import {
  * No review count and no Review schema (brand rule, lib/reviewSchema.ts).
  */
 
-type Card = { key: string; name: string; area?: string; rating: number; text: string; date: string; google?: boolean };
+type Card = {
+  key: string;
+  name: string;
+  area?: string;
+  rating: number;
+  text: string;
+  date: string;
+  google?: boolean;
+  beforePhotoIds?: string[];
+  afterPhotoIds?: string[];
+};
+type PhotoRef = { id: string; label: 'Before' | 'After' };
 
 const AVATAR_COLOURS = ['bg-emerald-600', 'bg-sky-600', 'bg-amber-500', 'bg-violet-600', 'bg-rose-500', 'bg-teal-600'];
 const PAGE_SIZE = 6;
@@ -69,12 +83,111 @@ const GOOGLE_CARDS: Card[] = FEATURED_GOOGLE_REVIEWS.map((r) => ({
 }));
 
 function toCard(r: SiteReview): Card {
-  return { key: `site-${r.id}`, name: r.name, area: r.area || undefined, rating: r.rating, text: r.text, date: r.createdAt };
+  return {
+    key: `site-${r.id}`,
+    name: r.name,
+    area: r.area || undefined,
+    rating: r.rating,
+    text: r.text,
+    date: r.createdAt,
+    beforePhotoIds: r.beforePhotoIds,
+    afterPhotoIds: r.afterPhotoIds,
+  };
+}
+
+/** One photo thumbnail, loaded from Firebase when it first comes into view. */
+function PhotoThumb({ photo, onOpen }: { photo: PhotoRef; onOpen: (src: string) => void }) {
+  const ref = useRef<HTMLButtonElement>(null);
+  const [src, setSrc] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    let cancelled = false;
+    const load = () =>
+      fetchSitePhoto(photo.id).then((d) => {
+        if (cancelled) return;
+        if (d) setSrc(d);
+        else setFailed(true);
+      });
+    if (!('IntersectionObserver' in window)) {
+      load();
+      return () => {
+        cancelled = true;
+      };
+    }
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e?.isIntersecting) {
+          io.disconnect();
+          load();
+        }
+      },
+      { rootMargin: '200px' }
+    );
+    io.observe(el);
+    return () => {
+      cancelled = true;
+      io.disconnect();
+    };
+  }, [photo.id]);
+  if (failed) return null;
+  return (
+    <button
+      ref={ref}
+      type="button"
+      onClick={() => src && onOpen(src)}
+      className="relative aspect-square overflow-hidden rounded-lg bg-slate-100"
+      aria-label={`View ${photo.label.toLowerCase()} photo`}
+    >
+      {src ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={src} alt={`${photo.label} photo from the customer`} className="h-full w-full object-cover" />
+      ) : (
+        <Loader2 className="absolute inset-0 m-auto h-5 w-5 animate-spin text-slate-400" aria-hidden="true" />
+      )}
+      <span
+        className={`absolute left-1 top-1 rounded-full px-2 py-0.5 text-[10px] font-bold text-white ${
+          photo.label === 'After' ? 'bg-emerald-600' : 'bg-red-600'
+        }`}
+      >
+        {photo.label}
+      </span>
+    </button>
+  );
+}
+
+function PhotoViewer({ src, onClose }: { src: string; onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  return (
+    <div
+      className="fixed inset-0 z-[1001] flex items-center justify-center bg-black/85 p-4"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Customer photo"
+    >
+      <button type="button" onClick={onClose} className="absolute right-4 top-4 rounded-full bg-white/15 p-2 text-white" aria-label="Close">
+        <X className="h-6 w-6" aria-hidden="true" />
+      </button>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt="Customer photo" className="max-h-[88vh] max-w-full rounded-xl object-contain" />
+    </div>
+  );
 }
 
 function ReviewCard({ card }: { card: Card }) {
   const [expanded, setExpanded] = useState(false);
+  const [viewing, setViewing] = useState<string | null>(null);
   const long = card.text.length > LONG_TEXT;
+  const photos: PhotoRef[] = [
+    ...(card.beforePhotoIds ?? []).map((id) => ({ id, label: 'Before' as const })),
+    ...(card.afterPhotoIds ?? []).map((id) => ({ id, label: 'After' as const })),
+  ];
   return (
     <li className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
       <div className="flex items-center gap-3">
@@ -98,6 +211,14 @@ function ReviewCard({ card }: { card: Card }) {
       <blockquote className={`mt-3 flex-1 text-[15px] leading-relaxed text-slate-700 ${long && !expanded ? 'line-clamp-5' : ''}`}>
         {card.text}
       </blockquote>
+      {photos.length > 0 ? (
+        <div className="mt-4 grid grid-cols-3 gap-2">
+          {photos.map((p) => (
+            <PhotoThumb key={p.id} photo={p} onOpen={setViewing} />
+          ))}
+        </div>
+      ) : null}
+      {viewing ? <PhotoViewer src={viewing} onClose={() => setViewing(null)} /> : null}
       <div className="mt-3 flex items-center justify-between gap-2">
         {long ? (
           <button
@@ -270,6 +391,9 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
   const [hover, setHover] = useState(0);
   const [text, setText] = useState('');
   const [website, setWebsite] = useState(''); // honeypot: hidden from people, bots fill it in
+  const [beforePhotos, setBeforePhotos] = useState<string[]>([]);
+  const [afterPhotos, setAfterPhotos] = useState<string[]>([]);
+  const [processing, setProcessing] = useState(false);
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [error, setError] = useState('');
   const firstField = useRef<HTMLInputElement>(null);
@@ -299,7 +423,7 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
     setStatus('sending');
     setError('');
     try {
-      const saved = await submitSiteReview({ name, area, rating, text });
+      const saved = await submitSiteReview({ name, area, rating, text, beforePhotos, afterPhotos });
       onSaved(saved);
       setStatus('done');
     } catch (err) {
@@ -416,6 +540,30 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
               <span className="mt-1 block text-right text-xs font-normal text-slate-400">{text.length}/1000</span>
             </label>
 
+            <div className="mt-4">
+              <p className="text-sm font-bold text-slate-800">
+                Photos <span className="font-normal text-slate-500">(optional, up to {MAX_PHOTOS_PER_KIND} before and {MAX_PHOTOS_PER_KIND} after)</span>
+              </p>
+              <div className="mt-2 grid gap-3 sm:grid-cols-2">
+                <PhotoPicker
+                  label="Before"
+                  photos={beforePhotos}
+                  setPhotos={setBeforePhotos}
+                  busy={processing}
+                  setBusy={setProcessing}
+                  onError={fail}
+                />
+                <PhotoPicker
+                  label="After"
+                  photos={afterPhotos}
+                  setPhotos={setAfterPhotos}
+                  busy={processing}
+                  setBusy={setProcessing}
+                  onError={fail}
+                />
+              </div>
+            </div>
+
             {/* Honeypot: hidden from people */}
             <label className="hidden" aria-hidden="true">
               Website
@@ -430,15 +578,101 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
 
             <button
               type="submit"
-              disabled={status === 'sending'}
+              disabled={status === 'sending' || processing}
               className="mt-4 w-full rounded-full bg-emerald-600 px-6 py-3.5 font-bold text-white shadow-lg shadow-emerald-600/20 hover:bg-emerald-700 disabled:opacity-60"
             >
-              {status === 'sending' ? 'Sending…' : 'Post review'}
+              {status === 'sending'
+                ? beforePhotos.length + afterPhotos.length > 0
+                  ? 'Uploading photos…'
+                  : 'Sending…'
+                : 'Post review'}
             </button>
-            <p className="mt-3 text-center text-xs text-slate-500">We only show your name, area and review.</p>
+            <p className="mt-3 text-center text-xs text-slate-500">
+              We only show your name, area, review and photos. Please do not include house numbers or faces.
+            </p>
           </form>
         )}
       </div>
+    </div>
+  );
+}
+
+function PhotoPicker({
+  label,
+  photos,
+  setPhotos,
+  busy,
+  setBusy,
+  onError,
+}: {
+  label: 'Before' | 'After';
+  photos: string[];
+  setPhotos: (fn: (p: string[]) => string[]) => void;
+  busy: boolean;
+  setBusy: (b: boolean) => void;
+  onError: (msg: string) => void;
+}) {
+  const inputRef = useRef<HTMLInputElement>(null);
+  const full = photos.length >= MAX_PHOTOS_PER_KIND;
+
+  async function onFiles(files: FileList | null) {
+    if (!files || files.length === 0) return;
+    const room = MAX_PHOTOS_PER_KIND - photos.length;
+    const chosen = Array.from(files).slice(0, room);
+    setBusy(true);
+    try {
+      for (const file of chosen) {
+        const data = await compressImage(file);
+        setPhotos((p) => (p.length < MAX_PHOTOS_PER_KIND ? [...p, data] : p));
+      }
+      if (files.length > room) onError(`Only ${MAX_PHOTOS_PER_KIND} ${label.toLowerCase()} photos can be added.`);
+    } catch (err) {
+      onError(err instanceof Error ? err.message : 'That photo could not be added.');
+    } finally {
+      setBusy(false);
+      if (inputRef.current) inputRef.current.value = '';
+    }
+  }
+
+  return (
+    <div className="rounded-xl border border-slate-200 p-3">
+      <p className={`text-xs font-bold uppercase tracking-wide ${label === 'After' ? 'text-emerald-700' : 'text-red-600'}`}>{label}</p>
+      <div className="mt-2 grid grid-cols-3 gap-2">
+        {photos.map((src, i) => (
+          <div key={i} className="relative aspect-square overflow-hidden rounded-lg bg-slate-100">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={src} alt={`${label} photo ${i + 1}`} className="h-full w-full object-cover" />
+            <button
+              type="button"
+              onClick={() => setPhotos((p) => p.filter((_, j) => j !== i))}
+              className="absolute right-1 top-1 rounded-full bg-black/60 p-0.5 text-white"
+              aria-label={`Remove ${label.toLowerCase()} photo ${i + 1}`}
+            >
+              <X className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          </div>
+        ))}
+        {!full ? (
+          <button
+            type="button"
+            onClick={() => inputRef.current?.click()}
+            disabled={busy}
+            className="flex aspect-square flex-col items-center justify-center gap-1 rounded-lg border-2 border-dashed border-slate-300 text-slate-500 hover:border-emerald-500 hover:text-emerald-700 disabled:opacity-60"
+            aria-label={`Add ${label.toLowerCase()} photos`}
+          >
+            {busy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <ImagePlus className="h-5 w-5" aria-hidden="true" />}
+            <span className="text-[11px] font-semibold">Add</span>
+          </button>
+        ) : null}
+      </div>
+      <input
+        ref={inputRef}
+        type="file"
+        accept="image/*"
+        multiple
+        className="hidden"
+        onChange={(e) => onFiles(e.target.files)}
+      />
     </div>
   );
 }

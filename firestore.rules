@@ -1,4 +1,4 @@
-// Firestore rules for project wowgutters-45f56, as published on 10 Dec 2026 (portal + quote form + website reviews).
+// Firestore rules for project wowgutters-45f56, as published on 10 Dec 2026 (portal + quote form + website reviews + review photos).
 // This is the FULL rule set: publishing this file replaces everything in the Firebase console.
 rules_version = '2';
 service cloud.firestore {
@@ -79,7 +79,7 @@ service cloud.firestore {
     match /siteReviews/{reviewId} {
       allow read: if resource.data.approved == true || isStaff();
 
-      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
+      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt', 'beforePhotoIds', 'afterPhotoIds'])
         && request.resource.data.keys().hasAll(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
         && request.resource.data.approved == true
         && request.resource.data.name is string
@@ -91,9 +91,30 @@ service cloud.firestore {
         && request.resource.data.text.size() >= 10 && request.resource.data.text.size() <= 1000
         && request.resource.data.createdAt is timestamp
         && request.resource.data.createdAt > request.time - duration.value(10, 'm')
-        && request.resource.data.createdAt < request.time + duration.value(10, 'm');
+        && request.resource.data.createdAt < request.time + duration.value(10, 'm')
+        && (!('beforePhotoIds' in request.resource.data)
+            || (request.resource.data.beforePhotoIds is list && request.resource.data.beforePhotoIds.size() <= 3))
+        && (!('afterPhotoIds' in request.resource.data)
+            || (request.resource.data.afterPhotoIds is list && request.resource.data.afterPhotoIds.size() <= 3));
 
       allow update, delete: if isStaff();
+    }
+
+    // Before/after photos for website reviews (one compressed JPEG per document, as a data URL).
+    // Anyone can add one; nobody can change it from the website; staff can delete.
+    match /siteReviewPhotos/{photoId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['kind', 'data', 'createdAt'])
+        && request.resource.data.keys().hasAll(['kind', 'data', 'createdAt'])
+        && request.resource.data.kind in ['before', 'after']
+        && request.resource.data.data is string
+        && request.resource.data.data.size() <= 500000
+        && request.resource.data.data.matches('^data:image/jpeg;base64,[A-Za-z0-9+/=]+$')
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.createdAt > request.time - duration.value(10, 'm')
+        && request.resource.data.createdAt < request.time + duration.value(10, 'm');
+      allow update: if false;
+      allow delete: if isStaff();
     }
   }
 }

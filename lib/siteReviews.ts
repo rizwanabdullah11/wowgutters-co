@@ -9,6 +9,12 @@
  *     approved = false in the Firebase console, or delete it there;
  *   - nobody can edit or delete reviews from the website.
  * Reviews are also fetched once at build time, so they are in the static HTML that Google reads.
+ *
+ * Photos (Dec 10 2026): optional before/after photos, up to 3 of each. Firebase Storage is not
+ * enabled on this project (it needs the Blaze plan), so each photo is shrunk in the browser
+ * (lib/compressImage.ts) and saved as its own Firestore document in "siteReviewPhotos"
+ * ({ kind, data: "data:image/jpeg;base64,...", createdAt }). The review keeps only the photo ids,
+ * and the photos are loaded in the browser when a review card is shown.
  */
 
 export type SiteReview = {
@@ -18,7 +24,12 @@ export type SiteReview = {
   rating: number;
   text: string;
   createdAt: string; // ISO date
+  beforePhotoIds: string[];
+  afterPhotoIds: string[];
 };
+
+export const MAX_PHOTOS_PER_KIND = 3;
+const PHOTOS = 'siteReviewPhotos';
 
 const PROJECT_ID = (process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || '').trim();
 const API_KEY = (process.env.NEXT_PUBLIC_FIREBASE_API_KEY || '').trim();
@@ -32,7 +43,13 @@ type FsValue = {
   integerValue?: string;
   booleanValue?: boolean;
   timestampValue?: string;
+  arrayValue?: { values?: FsValue[] };
 };
+
+function stringList(v?: FsValue): string[] {
+  return (v?.arrayValue?.values ?? []).map((x) => x.stringValue ?? '').filter(Boolean).slice(0, MAX_PHOTOS_PER_KIND);
+}
+const toArray = (ids: string[]): FsValue => ({ arrayValue: ids.length ? { values: ids.map((id) => ({ stringValue: id })) } : {} });
 type FsDoc = { name: string; fields?: Record<string, FsValue> };
 
 function fromDoc(doc: FsDoc): SiteReview | null {
@@ -47,6 +64,8 @@ function fromDoc(doc: FsDoc): SiteReview | null {
     rating,
     text,
     createdAt: f.createdAt?.timestampValue ?? '',
+    beforePhotoIds: stringList(f.beforePhotoIds),
+    afterPhotoIds: stringList(f.afterPhotoIds),
   };
 }
 
@@ -85,7 +104,50 @@ export function getSiteReviewsForBuild(): Promise<SiteReview[]> {
   return buildMemo;
 }
 
-export type NewSiteReview = { name: string; area: string; rating: number; text: string };
+export type NewSiteReview = {
+  name: string;
+  area: string;
+  rating: number;
+  text: string;
+  /** Compressed photos as data URLs (lib/compressImage.ts). */
+  beforePhotos?: string[];
+  afterPhotos?: string[];
+};
+
+async function savePhoto(kind: 'before' | 'after', data: string): Promise<string> {
+  const res = await fetch(`${BASE}/${PHOTOS}?key=${API_KEY}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: kind },
+        data: { stringValue: data },
+        createdAt: { timestampValue: new Date().toISOString() },
+      },
+    }),
+  });
+  if (!res.ok) {
+    console.warn('[siteReviews] Firestore rejected a photo:', res.status, await res.text().catch(() => ''));
+    throw new Error('Sorry, one of your photos could not be uploaded. Try a different photo or send the review without it.');
+  }
+  const doc = (await res.json()) as FsDoc;
+  return doc.name.split('/').pop() as string;
+}
+
+const photoCache = new Map<string, Promise<string | null>>();
+/** A review photo as a data URL, or null if it cannot be loaded. Cached per page view. */
+export function fetchSitePhoto(id: string): Promise<string | null> {
+  if (!photoCache.has(id)) {
+    photoCache.set(
+      id,
+      fetch(`${BASE}/${PHOTOS}/${encodeURIComponent(id)}?key=${API_KEY}`)
+        .then((r) => (r.ok ? (r.json() as Promise<FsDoc>) : null))
+        .then((d) => d?.fields?.data?.stringValue ?? null)
+        .catch(() => null)
+    );
+  }
+  return photoCache.get(id)!;
+}
 
 /** Saves a review (visible straight away) and returns it. Throws a readable message on failure. */
 export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview> {
@@ -97,6 +159,13 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
     rating: Math.round(input.rating),
     text: input.text.trim(),
   };
+  const before = (input.beforePhotos ?? []).slice(0, MAX_PHOTOS_PER_KIND);
+  const after = (input.afterPhotos ?? []).slice(0, MAX_PHOTOS_PER_KIND);
+  const beforePhotoIds = await Promise.all(before.map((d) => savePhoto('before', d)));
+  const afterPhotoIds = await Promise.all(after.map((d) => savePhoto('after', d)));
+  // Seed the cache so the new review shows its photos without downloading them again.
+  before.forEach((d, i) => photoCache.set(beforePhotoIds[i], Promise.resolve(d)));
+  after.forEach((d, i) => photoCache.set(afterPhotoIds[i], Promise.resolve(d)));
   const res = await fetch(`${BASE}/${COLLECTION}?key=${API_KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -108,6 +177,8 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
         text: { stringValue: review.text },
         approved: { booleanValue: true },
         createdAt: { timestampValue: createdAt },
+        beforePhotoIds: toArray(beforePhotoIds),
+        afterPhotoIds: toArray(afterPhotoIds),
       },
     }),
   });
@@ -117,5 +188,5 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
     throw new Error('Sorry, your review could not be sent. Please try again.');
   }
   const doc = (await res.json()) as FsDoc;
-  return { id: doc.name?.split('/').pop() || createdAt, createdAt, ...review };
+  return { id: doc.name?.split('/').pop() || createdAt, createdAt, ...review, beforePhotoIds, afterPhotoIds };
 }
