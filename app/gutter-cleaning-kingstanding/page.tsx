@@ -54,7 +54,7 @@ export default function KingstandingPage() {
         faqs={pageData.faqs}
       />
       <JsonLd data={howToSchema} />
-      <SuburbGutterCleaningPage data={pageData} />
+      <SuburbGutterCleaningPage data={pageData} areaSlug="kingstanding" />
     </>
   )
 }
