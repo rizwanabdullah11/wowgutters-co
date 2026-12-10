@@ -298,6 +298,53 @@ export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
       ],
     },
   ],
+  // Dec 10 2026: owner-supplied pole-camera photos; date and time are stamped on each photo.
+  kingstanding: [
+    {
+      id: 'kingstanding-b44-leaf-blocked-gutter-dec-2026',
+      title: 'Leaf-packed gutter cleared on a Kingstanding B44 home',
+      summary:
+        'The front gutter of this Kingstanding home was packed with wet leaves and debris along its full length, with moss growing on the concrete roof tiles above. We cleared it from the ground with our high-reach vacuum and checked it with the pole camera: the after photo shows the same run cleared back to the black gutter. Before at 10:50, after at 10:53.',
+      area: 'Kingstanding B44',
+      date: '7 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/kingstanding-page/kingstanding-gutter-cleaning-before-b44.jpeg',
+          alt: 'Before gutter cleaning in Kingstanding B44 – black gutter packed with wet leaves and debris below concrete roof tiles',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/kingstanding-page/kingstanding-gutter-cleaning-after-b44.jpeg',
+          alt: 'After gutter cleaning in Kingstanding B44 – the same black gutter run cleared of leaves',
+          label: 'After',
+        },
+      ],
+    },
+  ],
+  oldbury: [
+    {
+      id: 'oldbury-b69-moss-blocked-gutter-dec-2026',
+      title: 'Moss-filled gutter cleared on an Oldbury B69 home',
+      summary:
+        'This white uPVC gutter above a single-storey roof at the back of an Oldbury home was completely filled with thick moss and debris from the concrete roof tiles. We cleared the run from the ground with our high-reach vacuum and checked it with the pole camera: the after photo shows the channel emptied along its length.',
+      area: 'Oldbury B69',
+      date: '10 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/oldbury-page/oldbury-gutter-cleaning-before-b69.jpeg',
+          alt: 'Before gutter cleaning in Oldbury B69 – white uPVC gutter filled with thick moss above a single-storey roof',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/oldbury-page/oldbury-gutter-cleaning-after-b69.jpeg',
+          alt: 'After gutter cleaning in Oldbury B69 – the same white gutter run cleared of moss',
+          label: 'After',
+        },
+      ],
+    },
+  ],
 };
 
 export function realGutterJobsFor(slug: string): RealGutterJob[] | undefined {

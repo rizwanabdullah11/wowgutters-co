@@ -30,6 +30,9 @@ const SHOWCASE_TOWNS: ShowcaseTown[] = [
   { slug: 'walsall', href: '/gutter-cleaning-walsall/', linkText: 'Gutter cleaning in Walsall' },
   { slug: 'rubery', href: '/gutter-cleaning-rubery/', linkText: 'Gutter cleaning in Rubery & Rednal' },
   { slug: 'evesham', href: '/gutter-cleaning-evesham/', linkText: 'Gutter cleaning in Evesham' },
+  // Dec 10 2026: after the homepage's first 6, so they show in the gallery (no limit) and town pages.
+  { slug: 'oldbury', href: '/gutter-cleaning-oldbury/', linkText: 'Gutter cleaning in Oldbury' },
+  { slug: 'kingstanding', href: '/gutter-cleaning-kingstanding/', linkText: 'Gutter cleaning in Kingstanding' },
 ];
 
 type ShowcaseItem = { job: RealGutterJob; town: ShowcaseTown };
