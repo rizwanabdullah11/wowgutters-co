@@ -325,7 +325,7 @@ export default function GutterCleaningCalculator() {
               },
               {
                 q: 'Are there hidden costs?',
-                a: 'No. Quotes include labour, equipment, debris disposal, and VAT. Repairs or extra work are only done with your approval.',
+                a: 'No. Quotes include labour, equipment and debris disposal. No VAT is added. Repairs or extra work are only done with your approval.',
               },
               {
                 q: 'How long does a clean take?',
