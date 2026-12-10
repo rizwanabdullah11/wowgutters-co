@@ -22,12 +22,17 @@ type ShowcaseTown = {
 };
 
 const SHOWCASE_TOWNS: ShowcaseTown[] = [
+  // Dec 10 2026: newest job first; Solihull is the priority area.
+  { slug: 'solihull', href: '/gutter-cleaning-solihull/', linkText: 'Gutter cleaning in Solihull' },
   { slug: 'bournville', href: '/gutter-cleaning-bournville/', linkText: 'Gutter cleaning in Bournville' },
   { slug: 'kings-heath', href: '/gutter-cleaning-kings-heath/', linkText: 'Gutter cleaning in Kings Heath' },
-  { slug: 'birmingham', href: '/gutter-cleaning-birmingham/', linkText: 'Birmingham areas and postcodes we cover' },
+  { slug: 'birmingham', href: '/gutter-cleaning-birmingham/', linkText: 'Gutter cleaning in Birmingham' },
   { slug: 'walsall', href: '/gutter-cleaning-walsall/', linkText: 'Gutter cleaning in Walsall' },
   { slug: 'rubery', href: '/gutter-cleaning-rubery/', linkText: 'Gutter cleaning in Rubery & Rednal' },
   { slug: 'evesham', href: '/gutter-cleaning-evesham/', linkText: 'Gutter cleaning in Evesham' },
+  // Dec 10 2026: after the homepage's first 6, so they show in the gallery (no limit) and town pages.
+  { slug: 'oldbury', href: '/gutter-cleaning-oldbury/', linkText: 'Gutter cleaning in Oldbury' },
+  { slug: 'kingstanding', href: '/gutter-cleaning-kingstanding/', linkText: 'Gutter cleaning in Kingstanding' },
 ];
 
 type ShowcaseItem = { job: RealGutterJob; town: ShowcaseTown };

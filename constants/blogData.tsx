@@ -1,3 +1,4 @@
+import { hiddenGutterSiltOutletBlogPost } from './hiddenGutterSiltOutletBlog';
 import { blackWhiteGreyUpvcGuttersBlogPost } from './blackWhiteGreyUpvcGuttersBlog';
 import { bayWindowPorchGuttersBlogPost } from './bayWindowPorchGuttersBlog';
 import { springVsAutumnGutterCleaningBlogPost } from './springVsAutumnGutterCleaningBlog';
@@ -104,6 +105,7 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  hiddenGutterSiltOutletBlogPost,
   blackWhiteGreyUpvcGuttersBlogPost,
   bayWindowPorchGuttersBlogPost,
   springVsAutumnGutterCleaningBlogPost,
