@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { colors } from '@/constants/colors';
 import ElfsightReviews from '@/components/sections/ElfsightReviews';
 import GoogleReviews from '@/components/sections/GoogleReviews';
+import CustomerReviewsToggle from '@/components/sections/CustomerReviewsToggle';
 
 /**
  * Google reviews section. Nov 2026: the "Rated 4.9★ on Google" text box above the widget was
@@ -20,10 +21,12 @@ export default function GoogleReviewsBlock({ city, variant = 'page', className =
     return (
       <section className={`py-10 md:py-14 ${className}`} aria-labelledby="page-reviews-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 id="page-reviews-heading" className="sr-only">
-            {city ? `What ${city} customers say about WOW Gutters Ltd` : 'What customers say about WOW Gutters Ltd'}
-          </h2>
           <ElfsightReviews showSummary={false} fallback={<GoogleReviews heading={null} />} />
+          {/* Dec 9 2026: visible heading with a + button that opens the static reviews (in the HTML for Google). */}
+          <CustomerReviewsToggle
+            headingId="page-reviews-heading"
+            heading="What our customers say"
+          />
         </div>
       </section>
     );

@@ -1,0 +1,32 @@
+rules_version = '2';
+
+// This Firebase project (wowgutters-45f56) also runs the portal and quote form, so DO NOT replace
+// the existing rules. Copy only the "match /siteReviews/{reviewId} { ... }" block below and paste
+// it inside the existing "match /databases/{database}/documents { ... }" block, then Publish.
+// Website reviews (lib/siteReviews.ts):
+//   - visitors can add a review, but it is always saved with approved = false;
+//   - the website can only read reviews the owner has approved (approved = true);
+//   - nobody can edit or delete from the website. Approve or delete in the Firebase console.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /siteReviews/{reviewId} {
+      allow read: if resource.data.approved == true;
+
+      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
+        && request.resource.data.keys().hasAll(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
+        && request.resource.data.approved == false
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2 && request.resource.data.name.size() <= 60
+        && request.resource.data.area is string && request.resource.data.area.size() <= 60
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 10 && request.resource.data.text.size() <= 1000
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.createdAt > request.time - duration.value(10, 'm')
+        && request.resource.data.createdAt < request.time + duration.value(10, 'm');
+
+      allow update, delete: if false;
+    }
+  }
+}
