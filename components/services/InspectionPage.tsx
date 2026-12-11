@@ -8,6 +8,7 @@ import { CheckCircle, Shield } from 'lucide-react';
 import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection';
 import { useEffect, useRef, useState } from 'react';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function InspectionPage() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
@@ -99,6 +100,9 @@ export default function InspectionPage() {
           </div>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -7,6 +7,7 @@
 export const BLOG_SHORT_TITLES: Record<string, string> = {
   'three-storey-townhouse-gutter-cleaning': 'Three-Storey Townhouse Gutter Cleaning Without Ladders',
   'hidden-gutter-silt-outlet-blockages': 'Why Gutters Overflow When They Look Empty: Silt Guide',
+  'gutter-cleaning-no-side-access': 'Gutter Cleaning With No Side Access: Rear Reach Guide',
   'black-white-grey-upvc-gutters-cleaning': 'Black vs White vs Grey uPVC Gutters: Cleaning & Leaks',
   'bay-window-porch-lean-to-gutters': 'Bay Window, Porch & Lean-To Gutters: Blockage Guide',
   'spring-vs-autumn-gutter-cleaning-birmingham': 'Spring vs Autumn Gutter Cleaning in Birmingham',

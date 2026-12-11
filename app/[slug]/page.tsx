@@ -113,11 +113,10 @@ function buildGutterMetadata(areaSlug: string): Metadata {
 
   if (areaSlug === 'birmingham') {
     return buildMetadata({
-      // Dec 1 2026 (Option A): the homepage targets "gutter cleaning birmingham"; this page covers
-      // Birmingham districts & postcodes so the two pages stop competing (lib/birminghamFocus.ts).
-      absoluteTitle: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
+      // Dec 8 2026: this page targets "gutter cleaning birmingham" (lib/birminghamFocus.ts).
+      absoluteTitle: 'Gutter Cleaning Birmingham | From £100 | WOW Gutters Ltd',
       description:
-        'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
+        'Gutter cleaning in Birmingham from £100: 2-bed £100, 3-bed £110. Every B postcode, ground-level vacuum, no ladders, before & after photos. Call 07421 433910.',
       canonicalPath: areaPath(areaSlug),
       ogImagePath: '/og/birmingham.jpg',
     });

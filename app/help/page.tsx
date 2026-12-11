@@ -12,6 +12,7 @@ import {
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import SEOMeta from '@/components/seo/SEOMeta';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function HelpPage() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [searchQuery, setSearchQuery] = useState('');
@@ -107,6 +108,9 @@ export default function HelpPage() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Category Filter */}
       <section className="py-8 px-4 bg-gray-50 border-b border-gray-200 sticky top-0 z-40">

@@ -7,6 +7,7 @@ import Link from 'next/link';
 import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection';
 import { useEffect, useRef } from 'react';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function CleanPage() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -58,6 +59,9 @@ export default function CleanPage() {
           </div>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* What We Clean Section */}
       <section className="py-16" style={{ backgroundColor: colors.lightGray }}>

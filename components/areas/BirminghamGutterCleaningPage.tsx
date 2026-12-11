@@ -177,6 +177,63 @@ const COVERAGE_LINKS: { label: string; slug: string }[] = [
   { label: 'Evesham', slug: 'evesham' },
 ];
 
+/** Dec 8 2026: district-by-district notes, written for this page only (not reused on suburb pages). */
+const DISTRICT_NOTES: { area: string; postcodes: string; slug?: string; note: string }[] = [
+  {
+    area: 'Edgbaston',
+    postcodes: 'B15, B16',
+    slug: 'edgbaston',
+    note: 'Tall Victorian and Georgian villas under big mature trees. Many are three storeys with long runs at the back, so we clear them from the ground with the vacuum pole, never a ladder on the stonework.',
+  },
+  {
+    area: 'Harborne & Quinton',
+    postcodes: 'B17, B32',
+    slug: 'harborne',
+    note: 'Edwardian terraces and semis on tree-lined roads. Leaves and moss collect where the front gutter meets the bay roof, and the shared downpipes between terraces block often.',
+  },
+  {
+    area: 'Moseley & Kings Heath',
+    postcodes: 'B13, B14',
+    slug: 'moseley',
+    note: 'Large Victorian houses and long terraces with back extensions. The low gutters over the kitchen extension fill fastest, and the camera shows what the main roof gutter is hiding.',
+  },
+  {
+    area: 'Selly Oak & Bournville',
+    postcodes: 'B29, B30',
+    slug: 'selly-oak',
+    note: 'A mix of shared student houses and family homes with big gardens and old trees. We work with landlords and letting agents and send the photos straight to them.',
+  },
+  {
+    area: 'Hall Green, Acocks Green & Yardley',
+    postcodes: 'B25, B26, B27, B28',
+    slug: 'hall-green',
+    note: '1930s semis with bay windows and tiled porch roofs. The small gutter above the bay is easy to miss, so we clear it on every visit as part of the price.',
+  },
+  {
+    area: 'Erdington & Great Barr',
+    postcodes: 'B23, B24, B43, B44',
+    slug: 'erdington',
+    note: 'Inter-war and post-war semis, many with garages and lean-to roofs. Debris from the main roof washes down onto the lower roofs and blocks their gutters too.',
+  },
+  {
+    area: 'Northfield & Kings Norton',
+    postcodes: 'B30, B31, B38',
+    slug: 'northfield',
+    note: 'Estates of semis and bungalows near the Lickey Hills and the canal. Moss is the main problem here, more than leaves, and it grows back fastest on north-facing roofs.',
+  },
+  {
+    area: 'Sutton Coldfield',
+    postcodes: 'B72 to B76',
+    slug: 'sutton-coldfield',
+    note: 'Larger detached homes, many close to Sutton Park. Long gutter runs, conservatories and garages mean these jobs usually go on our Premium Service, from £200.',
+  },
+  {
+    area: 'City centre & Jewellery Quarter',
+    postcodes: 'B1 to B5, B18',
+    note: 'Flats, offices and converted workshops up to four storeys. We work from the pavement or the car park, so there is no scaffold, no tower and no road closure.',
+  },
+];
+
 const WHATSAPP_QS = [
   'How much is gutter cleaning for my property?',
   'Can you repair leaking or damaged gutters?',
@@ -203,7 +260,7 @@ export default function BirminghamGutterCleaningPage() {
           </div>
 
           <h1 className="hero-title animate-fade-in-up delay-100">
-            {/* Dec 1 2026 (Option A): districts & postcodes page; the homepage targets "gutter cleaning birmingham". */}
+            {/* Option A: Birmingham districts & postcodes directory (lib/birminghamFocus.ts). */}
             <span className="title-line">Birmingham Areas &amp;</span>
             {' '}<br />
             <span className="title-accent" style={{ color: colors.primary }}>
@@ -224,11 +281,8 @@ export default function BirminghamGutterCleaningPage() {
           </div>
 
           <p className="hero-subtitle hidden md:block">
-            Looking for our main{' '}
-            <Link href="/" className="underline underline-offset-2 font-bold text-white">
-              gutter cleaning in Birmingham
-            </Link>{' '}
-            service? Pick your Birmingham district or B postcode below — ground-level vacuum, no ladders, before &amp; after photos, fully insured.
+            Fixed-price gutter cleaning in every Birmingham postcode, from £100. Ground-level vacuum, no ladders,
+            downpipes flushed and before &amp; after photos of every job.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch justify-center gap-4 w-full max-w-xl animate-fade-in-up delay-300">
@@ -258,16 +312,24 @@ export default function BirminghamGutterCleaningPage() {
       {/* Reviews straight after the hero, like the homepage (Nov 2026) */}
       <GoogleReviewsBlock city="Birmingham" className="bg-white" />
 
-      {/* Dec 1 2026 (Option A): one link up to the homepage, the main page for this search. */}
-      <section className="px-4 py-6 bg-white" aria-label="Main Birmingham gutter cleaning page">
-        <p className="max-w-3xl mx-auto text-center text-slate-700 text-base leading-relaxed">
-          This page lists the Birmingham districts and postcodes we cover. For how the service works, what is
-          included and booking, see our main{' '}
-          <Link href="/" className="font-bold text-emerald-700 underline underline-offset-2">
-            gutter cleaning Birmingham
-          </Link>{' '}
-          page.
-        </p>
+      {/* Dec 8 2026: short answer first, for searchers and for Google's snippet. */}
+      <section className="px-4 py-8 bg-white" aria-labelledby="bham-summary-heading">
+        <div className="max-w-3xl mx-auto text-slate-700 text-base md:text-lg leading-relaxed space-y-4">
+          <h2 id="bham-summary-heading" className="text-2xl md:text-3xl font-black text-slate-900 text-center">
+            Birmingham gutter cleaning at a glance
+          </h2>
+          <ul className="grid sm:grid-cols-2 gap-3 text-base">
+            <li><strong>Price:</strong> 2-bed £100, 3-bed £110, 4+ bed from £200. No VAT added, no call-out fee.</li>
+            <li><strong>Where:</strong> every Birmingham postcode, B1 to B76, plus Solihull and the Black Country.</li>
+            <li><strong>How:</strong> a vacuum pole worked from the ground, up to four storeys. No ladders on your walls.</li>
+            <li><strong>Proof:</strong> before &amp; after photos of every section, sent to your phone the same day.</li>
+          </ul>
+          <p>
+            WOW Gutters Ltd is a Birmingham company. Our base is on Ryland Street in B16, near Five Ways, so most
+            of the city is under half an hour away. Call or WhatsApp in the morning and we can often clear your
+            gutters the same day.
+          </p>
+        </div>
       </section>
 
       <section className="py-16 md:py-20 px-4 bg-white border-b border-slate-100">
@@ -295,6 +357,38 @@ export default function BirminghamGutterCleaningPage() {
               Most Birmingham homes need their gutters cleaned once or twice a year — late autumn (October–November) being
               the most critical time, with a spring clean in April or May for properties with significant tree coverage.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Dec 8 2026: district-by-district notes (unique to this page). */}
+      <section className="py-16 md:py-20 px-4 bg-slate-50 border-b border-slate-100" aria-labelledby="bham-districts-heading">
+        <div className="max-w-6xl mx-auto">
+          <h2 id="bham-districts-heading" className="text-3xl md:text-4xl font-black text-slate-900 mb-4 text-center">
+            Gutter cleaning across Birmingham, district by district
+          </h2>
+          <p className="text-slate-600 text-center max-w-3xl mx-auto mb-10">
+            Birmingham&apos;s homes differ a lot from one side of the city to the other, and so do their gutter
+            problems. This is what we find most often in each part of the city.
+          </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {DISTRICT_NOTES.map((d) => (
+              <article key={d.area} className="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+                <h3 className="text-lg font-black text-slate-900">
+                  {d.slug ? (
+                    <Link href={areaPath(d.slug)} className="hover:text-[#0f766e] hover:underline underline-offset-2">
+                      {d.area}
+                    </Link>
+                  ) : (
+                    d.area
+                  )}
+                </h3>
+                <p className="text-xs font-bold uppercase tracking-wider mt-1" style={{ color: colors.primary }}>
+                  {d.postcodes}
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed mt-3">{d.note}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>

@@ -8,6 +8,7 @@ import { buildMetadata } from '@/lib/seo';
 import { LEICS_DISTRICTS, LEICS_TOWNS } from '@/lib/leicestershireTowns';
 import { leicsHasPage, leicsPath } from '@/lib/leicestershirePages';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export const metadata: Metadata = buildMetadata({
   absoluteTitle: 'Gutter & Roof Cleaning Leicestershire | WOW Gutters Ltd',
   description:
@@ -74,6 +75,9 @@ export default function LeicestershirePage() {
             </div>
           </div>
         </section>
+
+        {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+        <LatestReviewsStrip />
 
         <section className="py-16 px-4 border-b border-slate-100">
           <div className="max-w-5xl mx-auto grid gap-6 md:grid-cols-2">

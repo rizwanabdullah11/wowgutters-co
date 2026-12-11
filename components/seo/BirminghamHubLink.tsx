@@ -3,7 +3,7 @@ import { pickVariant } from '@/lib/localVariants';
 import { BIRMINGHAM_HUB_ANCHOR, BIRMINGHAM_HUB_PATH } from '@/lib/birminghamFocus';
 
 /**
- * One contextual link to the Birmingham hub (the homepage since Dec 1 2026, Option A) with the
+ * One contextual link to the Birmingham hub (/gutter-cleaning-birmingham/, lib/birminghamFocus.ts) with the
  * anchor "gutter cleaning Birmingham" — see lib/birminghamFocus.ts.
  * Wording varies by place so the sentence is not identical on every area page.
  */
@@ -14,12 +14,14 @@ export default function BirminghamHubLink({ place, className = '' }: { place: st
     </Link>
   );
   const variants = [
-    <>Also need a clean in the city itself? See our {link} service, with fixed prices from £100.</>,
-    <>We are based in Birmingham (B16) — read how our {link} service works, from booking to your before &amp; after photos.</>,
-    <>Looking further afield? Our {link} service covers the whole city, from Sutton Coldfield to Kings Norton.</>,
-    <>Need a clean elsewhere in the city? Find out about our {link} service and get a free quote.</>,
-    <>Comparing quotes? Our {link} page explains prices, what is included and how we work.</>,
-    <>Booking for more than one property? Our {link} service covers landlords, flats and family homes.</>,
+    // Dec 8 2026: every variant now says plainly that the link is for Birmingham city, so it does
+    // not read as if the reviews or the page above are about Birmingham.
+    <>Also own a property in Birmingham city? See our {link} page, with fixed prices from £100.</>,
+    <>Our base is in Birmingham (B16). For homes in the city itself, see our {link} page.</>,
+    <>Have a second property in Birmingham? Our {link} page covers every B postcode, from Sutton Coldfield to Kings Norton.</>,
+    <>Need a clean in Birmingham city as well? Find out about our {link} service and get a free quote.</>,
+    <>Landlord with houses in Birmingham too? Our {link} page lists prices for every B postcode.</>,
+    <>Moving to Birmingham, or letting a flat there? Our {link} page has prices and how we work.</>,
   ];
   return (
     <section className={`px-4 py-6 bg-white ${className}`} aria-label="Gutter cleaning across Birmingham">

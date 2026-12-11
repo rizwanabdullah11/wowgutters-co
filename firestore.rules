@@ -1,0 +1,121 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function profileData() {
+      return get(/databases/$(database)/documents/profiles/$(request.auth.uid)).data;
+    }
+
+    function userRole() {
+      return profileData().role;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && userRole() == 'admin';
+    }
+
+    function isStaff() {
+      return isSignedIn() && userRole() in ['admin', 'employee'];
+    }
+
+    match /profiles/{userId} {
+      allow read: if isSignedIn() && (request.auth.uid == userId || isStaff());
+      allow create: if isSignedIn()
+        && request.auth.uid == userId
+        && request.resource.data.role == 'customer';
+      allow update: if isSignedIn() && (request.auth.uid == userId || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    match /quote_requests/{id} {
+      allow create: if true;
+      allow read, update, delete: if isStaff();
+    }
+
+    match /customers/{id} {
+      allow read: if isStaff()
+        || (isSignedIn() && resource.data.profile_id == request.auth.uid);
+      allow create, update, delete: if isStaff();
+    }
+
+    match /jobs/{id} {
+      allow read: if isStaff()
+        || (isSignedIn() && resource.data.assigned_employee_id == request.auth.uid)
+        || (isSignedIn() && resource.data.customer_id != null
+            && get(/databases/$(database)/documents/customers/$(resource.data.customer_id)).data.profile_id == request.auth.uid);
+      allow create, update, delete: if isStaff();
+    }
+
+    match /invoices/{id} {
+      allow read: if isStaff()
+        || (isSignedIn() && resource.data.job_id != null
+            && exists(/databases/$(database)/documents/jobs/$(resource.data.job_id))
+            && get(/databases/$(database)/documents/jobs/$(resource.data.job_id)).data.customer_id != null
+            && get(/databases/$(database)/documents/customers/$(get(/databases/$(database)/documents/jobs/$(resource.data.job_id)).data.customer_id)).data.profile_id == request.auth.uid);
+      allow create, update, delete: if isStaff();
+    }
+
+    match /messages/{id} {
+      allow read: if isSignedIn()
+        && (resource.data.sender_id == request.auth.uid
+            || resource.data.recipient_id == request.auth.uid
+            || isStaff());
+      allow create: if isSignedIn()
+        && (request.resource.data.sender_id == request.auth.uid || isStaff());
+      allow update: if isSignedIn()
+        && (resource.data.recipient_id == request.auth.uid || isStaff());
+      allow delete: if isAdmin();
+    }
+
+    // Website reviews (wowgutters.co.uk "What our customers say" popup, lib/siteReviews.ts).
+    // Dec 10 2026: reviews show straight away (approved = true on create). The website reads only
+    // approved = true, so staff can hide a review by setting approved = false, or delete it.
+    match /siteReviews/{reviewId} {
+      allow read: if resource.data.approved == true || isStaff();
+
+      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt', 'beforePhotoIds', 'afterPhotoIds', 'photoIds'])
+        && request.resource.data.keys().hasAll(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
+        && request.resource.data.approved == true
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2 && request.resource.data.name.size() <= 60
+        && request.resource.data.area is string && request.resource.data.area.size() <= 60
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 10 && request.resource.data.text.size() <= 1000
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.createdAt > request.time - duration.value(10, 'm')
+        && request.resource.data.createdAt < request.time + duration.value(10, 'm')
+        && (!('beforePhotoIds' in request.resource.data)
+            || (request.resource.data.beforePhotoIds is list && request.resource.data.beforePhotoIds.size() <= 3))
+        && (!('afterPhotoIds' in request.resource.data)
+            || (request.resource.data.afterPhotoIds is list && request.resource.data.afterPhotoIds.size() <= 3))
+        // Dec 11 2026: one "Photos" box in the review popup (up to 6, not labelled before/after).
+        && (!('photoIds' in request.resource.data)
+            || (request.resource.data.photoIds is list && request.resource.data.photoIds.size() <= 6));
+
+      allow update, delete: if isStaff();
+    }
+
+    // Before/after photos for website reviews (one compressed JPEG per document, as a data URL).
+    // Anyone can add one; nobody can change it from the website; staff can delete.
+    match /siteReviewPhotos/{photoId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['kind', 'data', 'createdAt'])
+        && request.resource.data.keys().hasAll(['kind', 'data', 'createdAt'])
+        && request.resource.data.kind in ['before', 'after', 'photo']
+        && request.resource.data.data is string
+        && request.resource.data.data.size() <= 500000
+        && request.resource.data.data.matches('^data:image/jpeg;base64,[A-Za-z0-9+/=]+$')
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.createdAt > request.time - duration.value(10, 'm')
+        && request.resource.data.createdAt < request.time + duration.value(10, 'm');
+      allow update: if false;
+      allow delete: if isStaff();
+    }
+  }
+}

@@ -4,6 +4,7 @@ import LocalCoverageSection from '@/components/seo/LocalCoverageSection';
 import { GUTTER_PRICING, GUTTER_PRICING_PACKAGES, formatGbp } from '@/constants/gutterPricing';
 import { CheckCircle, Phone, Shield, Sparkles, Home, ArrowRight } from 'lucide-react';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function Pricing() {
   const packages = GUTTER_PRICING_PACKAGES.map((pkg) => ({
     name: pkg.title,
@@ -55,6 +56,9 @@ export default function Pricing() {
           </p>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Main Gutter Cleaning Pricing Packages */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">

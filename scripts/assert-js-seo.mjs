@@ -84,7 +84,7 @@ if (!home) {
   if (/SectionPlaceholder/i.test(home)) {
     errors.push('homepage still renders SectionPlaceholder shells instead of content');
   }
-  if (!/elfsight-app-/i.test(home) && !/verified Google reviews/i.test(home)) {
+  if (!/Rated 4\.9★ on Google/i.test(home)) {
     errors.push('homepage missing crawlable review summary text');
   }
   // Review markup intentionally disabled (lib/reviewSchema.ts) — fail if it returns.

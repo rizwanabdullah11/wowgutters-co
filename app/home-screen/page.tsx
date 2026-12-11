@@ -5,7 +5,6 @@ import HomeServiceAreasHub from '@/components/sections/HomeServiceAreasHub';
 import ProfessionalServices from '@/components/sections/ProfessionalServices';
 import HowCanWeHelp from '@/components/sections/HowCanWeHelp';
 import GutterServicesRange from '@/components/sections/GutterServicesRange';
-import HotWashBanner from '@/components/sections/HotWashBanner';
 import BlogSection from '@/components/sections/BlogSection';
 import QuestionsAnswers from '@/components/sections/QuestionsAnswers';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
@@ -26,14 +25,14 @@ export default function HomeScreen() {
       <HomepageFAQSchema />
       <HomepageWebSiteSchema />
       <HeroSection />
-      <TrustPriceStrip />
       <HomeTrustReviews />
+      <TrustPriceStrip />
       <BeforeAfterShowcase limit={6} heading="Recent Birmingham jobs" />
       <HomeServiceAreasHub />
       <ProfessionalServices />
       <HowCanWeHelp />
       <GutterServicesRange />
-      <HotWashBanner />
+      {/* Dec 8 2026: HotWashBanner (hot-wash/exterior cleaning) removed from the homepage to keep it on gutter cleaning. */}
       <BlogSection />
       <QuestionsAnswers />
       <WhyChooseUs />

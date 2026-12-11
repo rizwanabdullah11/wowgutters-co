@@ -7,8 +7,7 @@ import { buildCitySchemaFaqs } from '@/lib/cityFaqs'
 const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-birmingham/'
 
 export const metadata: Metadata = normalizeMetadata({
-  // Dec 2 2026 (Option A): the homepage targets "gutter cleaning birmingham"; this page covers
-  // Birmingham districts & postcodes so the two pages stop competing (lib/birminghamFocus.ts).
+  // Option A: Birmingham districts & postcodes page; the homepage targets "gutter cleaning birmingham" (lib/birminghamFocus.ts).
   title: { absolute: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd' },
   description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
   alternates: {
@@ -25,7 +24,7 @@ export const metadata: Metadata = normalizeMetadata({
   },
   openGraph: {
     title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
-    description: 'Every Birmingham district and B postcode we cover, with local prices from £100 and real before & after jobs.',
+    description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
     url: URL_PATH,
     type: 'website',
     locale: 'en_GB',
@@ -35,14 +34,14 @@ export const metadata: Metadata = normalizeMetadata({
         url: 'https://wowgutters.co.uk/og/default.jpg',
         width: 1200,
         height: 630,
-        alt: 'WOW Gutters Ltd - Birmingham gutter cleaning areas and postcodes',
+        alt: 'WOW Gutters Ltd - Birmingham Gutter Cleaning by Area & Postcode',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Birmingham Gutter Cleaning by Area & Postcode | WOW Gutters Ltd',
-    description: 'Every Birmingham district and B postcode we cover, with local prices from £100 and real before & after jobs.',
+    description: 'Every Birmingham district and B postcode we cover, local prices from £100 and real before & after jobs. Ground-level vacuum, fully insured. Call 07421 433910.',
     images: ['https://wowgutters.co.uk/og/default.jpg'],
   },
 })

@@ -6,6 +6,7 @@ import { colors } from '@/constants/colors';
 import { Award, Trophy, Medal, CheckCircle } from 'lucide-react';
 import Link from 'next/link';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 const achievements = [
   {
     year: '2023',
@@ -79,6 +80,9 @@ export default function AwardsPage() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Achievements Grid */}
       <section className="py-20 px-4 bg-gradient-to-b from-white to-gray-50">

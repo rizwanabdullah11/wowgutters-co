@@ -6,6 +6,7 @@ import { servicesData } from '@/constants/servicesData';
 import { colors } from '@/constants/colors';
 import { buildMetadata } from '@/lib/seo';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export const metadata: Metadata = buildMetadata({
   title: 'Our Services | WOW Gutters Ltd',
   description:
@@ -156,6 +157,9 @@ export default function Services() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Intro */}
       <section className="py-12 px-4 sm:px-6 lg:px-8">

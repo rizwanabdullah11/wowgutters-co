@@ -6,6 +6,7 @@ import { colors } from '@/constants/colors';
 import { Users, Home, PoundSterling, CheckCircle, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function NeighbourhoodDiscount() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -75,6 +76,9 @@ export default function NeighbourhoodDiscount() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* How It Works */}
       <section className="py-20 px-4 bg-gradient-to-b from-white to-gray-50">

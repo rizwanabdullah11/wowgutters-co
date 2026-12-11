@@ -67,6 +67,7 @@ export default function Footer() {
   // Site-wide links to the main money pages, with exact-match anchors (Oct 2026 SEO:
   // Google was ranking the wrong page — or none — for these searches).
   const popularLinks = [
+    // Option A: homepage = Birmingham hub (/), /gutter-cleaning-birmingham/ = districts & postcodes (lib/birminghamFocus.ts).
     { name: 'Gutter Cleaning Birmingham', path: '/' },
     { name: 'Birmingham Areas & Postcodes', path: '/gutter-cleaning-birmingham/' },
     { name: 'Roof Cleaning Birmingham', path: '/roof-cleaning-birmingham/' },
@@ -104,9 +105,7 @@ export default function Footer() {
             <div className="footer-brand-text">
               <p className="footer-company-name">WOW Gutters Ltd</p>
               <p className="footer-company-tagline">
-                {/* Site-wide links with exact anchors point at the dedicated Birmingham pages
-                    (previously "gutter cleaning in Birmingham" linked to the homepage, which
-                    made the homepage compete with /gutter-cleaning-birmingham/). */}
+                {/* Option A: "gutter cleaning in Birmingham" points to the homepage (/). */}
                 Professional{' '}
                 <Link href="/" className="footer-tagline-link">gutter cleaning in Birmingham</Link>,{' '}
                 <Link href="/roof-cleaning-birmingham/" className="footer-tagline-link">roof cleaning in Birmingham</Link>{' '}

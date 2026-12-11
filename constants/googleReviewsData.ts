@@ -10,6 +10,18 @@ export type FeaturedGoogleReview = {
   location?: string;
 };
 
+/**
+ * Shown in the "What our customers say" + panel (components/sections/CustomerReviewsToggle.tsx).
+ * ONLY real reviews copied word for word from the Google Business Profile. Format:
+ *   {
+ *     id: 'review-1',
+ *     authorName: 'First name + initial, as shown on Google',
+ *     datePublished: '2026-11-20',
+ *     rating: 5,
+ *     location: 'Harborne', // optional, only if the review or job confirms it
+ *     reviewBody: 'Exact review text from Google.',
+ *   },
+ */
 export const FEATURED_GOOGLE_REVIEWS: FeaturedGoogleReview[] = [];
 
 

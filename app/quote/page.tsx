@@ -7,8 +7,6 @@ import { colors } from '@/constants/colors';
 import QuoteModal from '@/components/QuoteModal';
 import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection';
 import ServiceSEOSection from '@/components/sections/ServiceSEOSection';
-import ElfsightReviews from '@/components/sections/ElfsightReviews';
-import { GOOGLE_REVIEWS_SUMMARY } from '@/lib/googleReviews';
 import {
   CheckCircle,
   Shield,
@@ -24,6 +22,7 @@ import {
   Hand,
 } from 'lucide-react';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 const trustStats = [
   { icon: Shield, title: 'Always Free', desc: 'Quotes cost you nothing — ever' },
   { icon: Clock, title: 'Same-Day Book', desc: 'Fast West Midlands response' },
@@ -186,6 +185,9 @@ export default function QuotePage() {
         </div>
       </section>
 
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
+
       {/* ═══════════════════════════════ PROMISES & STATS ═══════════════════════════════ */}
       <section className="py-12 px-4 bg-white border-b border-gray-100">
         <div className="max-w-6xl mx-auto">
@@ -325,26 +327,11 @@ export default function QuotePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════ REVIEWS ═══════════════════════════════ */}
-      <section className="py-16 sm:py-20 bg-white">
+      {/* ═══════════════════════════════ QUOTE CTA ═══════════════════════════════ */}
+      <section className="py-12 sm:py-14 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-white text-xs sm:text-sm font-semibold shadow mb-4" style={{ backgroundColor: colors.primaryText }}>
-              ⭐ Rated {GOOGLE_REVIEWS_SUMMARY.ratingLabel} Stars on Google
-            </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mb-4">
-              <span className="text-gray-900">What Our </span>
-              <span style={{ color: colors.primary }}>Customers Say</span>
-            </h2>
-            <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
-              Live Google reviews from homeowners across Birmingham and the West Midlands
-            </p>
-          </div>
-
-          <ElfsightReviews />
-
-          {/* CTA below reviews */}
-          <div className="text-center mt-10">
+          {/* Dec 11 2026: reviews moved up to the strip after the hero (LatestReviewsStrip). */}
+          <div className="text-center">
             <button
               onClick={openModal}
               className="inline-flex items-center gap-3 px-8 py-4 text-base font-bold text-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
