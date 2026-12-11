@@ -8,6 +8,7 @@ import { Camera, CheckCircle, Phone } from 'lucide-react';
 import Link from 'next/link';
 import BeforeAfterShowcase from '@/components/sections/BeforeAfterShowcase';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function GutterGallery() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -72,6 +73,9 @@ export default function GutterGallery() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Dec 1 2026: every real before & after job with its area, date and town page link */}
       <BeforeAfterShowcase

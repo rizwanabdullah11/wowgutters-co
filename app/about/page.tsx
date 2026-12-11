@@ -12,6 +12,7 @@ import {
 import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection';
 import TeamEeatSection from '@/components/about/TeamEeatSection';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function About() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -103,6 +104,9 @@ export default function About() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       <TeamEeatSection />
 

@@ -16,6 +16,7 @@ import { colors } from '@/constants/colors';
 import { estimateGutterCleaningPrice, type PropertyType } from '@/lib/gutterPriceCalculator';
 import { GUTTER_PRICING, formatGbp, priceForBedrooms } from '@/constants/gutterPricing';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 const INCLUDED = [
   'Complete gutter clearance from ground level',
   'Downpipe unblocking and flow testing',
@@ -89,6 +90,9 @@ export default function GutterCleaningCalculator() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       <section className="px-4 py-16">
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-5">

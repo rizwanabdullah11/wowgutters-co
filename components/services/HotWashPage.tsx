@@ -6,6 +6,7 @@ import Link from 'next/link';
 import ContentUpdatedNotice from '@/components/seo/ContentUpdatedNotice';
 import { SEASONAL_HOT_WASH_COPY } from '@/lib/contentFreshness';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function HotWashPage() {
   return (
     <main className="bg-gray-50">
@@ -41,6 +42,9 @@ export default function HotWashPage() {
           </div>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
       <section className="py-16" style={{ backgroundColor: colors.white }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-8" style={{ color: colors.text }}>

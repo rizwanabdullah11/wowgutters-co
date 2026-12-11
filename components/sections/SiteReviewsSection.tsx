@@ -64,7 +64,7 @@ function formatMonth(iso: string): string {
   return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
 }
 
-function Stars({ rating, size = 'h-4 w-4' }: { rating: number; size?: string }) {
+export function Stars({ rating, size = 'h-4 w-4' }: { rating: number; size?: string }) {
   return (
     <span className="inline-flex gap-0.5" role="img" aria-label={`${rating} out of 5 stars`}>
       {[1, 2, 3, 4, 5].map((n) => (
@@ -88,7 +88,7 @@ const GOOGLE_CARDS: Card[] = FEATURED_GOOGLE_REVIEWS.map((r) => ({
   google: true,
 }));
 
-function toCard(r: SiteReview): Card {
+export function toCard(r: SiteReview): Card {
   return {
     key: `site-${r.id}`,
     name: r.name,
@@ -242,7 +242,12 @@ function PhotoViewer({ photos, start, onClose }: { photos: PhotoRef[]; start: nu
   );
 }
 
-function ReviewCard({ card }: { card: Card }) {
+/** Lets server components (LatestReviewsStrip) render a card from a plain review; toCard must run on the client side. */
+export function ReviewCardFromReview({ review }: { review: SiteReview }) {
+  return <ReviewCard card={toCard(review)} />;
+}
+
+export function ReviewCard({ card }: { card: Card }) {
   const [expanded, setExpanded] = useState(false);
   const [viewing, setViewing] = useState<number | null>(null);
   const long = card.text.length > LONG_TEXT;
@@ -474,6 +479,25 @@ export default function SiteReviewsSection({
         />
       ) : null}
     </div>
+  );
+}
+
+/** Dec 11 2026: "Write a review" button for the reviews strip on every page (LatestReviewsStrip). Same popup. */
+export function WriteReviewButton({ className = '' }: { className?: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        className={`inline-flex items-center justify-center gap-2 rounded-full border-2 border-emerald-600 bg-white px-7 py-3 font-bold text-emerald-700 transition hover:bg-emerald-50 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-300 ${className}`}
+      >
+        <Plus className="h-4 w-4" aria-hidden="true" />
+        Write a review
+      </button>
+      {open ? <ReviewPopup onClose={() => setOpen(false)} onSaved={() => {}} /> : null}
+    </>
   );
 }
 

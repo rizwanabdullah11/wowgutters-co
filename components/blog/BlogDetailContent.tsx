@@ -14,6 +14,7 @@ import { resolveBlogImageUrl } from '@/lib/blogImageUrl';
 import { blogThumb } from '@/lib/blogThumb';
 
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 function BlogContent({ html }: { html: string }) {
   const parts: Array<{ type: 'html' | 'faq'; content: string; question?: string; answer?: string }> = [];
   const detailsRe = /<details[\s\S]*?<\/details>/gi;
@@ -317,6 +318,9 @@ export default function BlogDetailContent({ post, relatedPosts = [] }: BlogDetai
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Featured Image Section */}
       <section className="py-12 px-4 bg-gradient-to-b from-white to-gray-50">

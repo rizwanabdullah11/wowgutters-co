@@ -4,6 +4,7 @@ import { Phone, ShieldCheck, Check, ArrowRight, Droplets, Wrench, Search, Home, 
 import { colors } from '@/constants/colors';
 import { buildMetadata } from '@/lib/seo';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export const metadata: Metadata = buildMetadata({
   absoluteTitle: 'Gutter Cleaning Services — Professional Roofline Care | WOW Gutters Ltd',
   description:
@@ -95,6 +96,9 @@ export default function GutterCleaningServicesPage() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Intro */}
       <section className="py-16 md:py-20 px-4 bg-white">

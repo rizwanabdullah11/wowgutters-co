@@ -8,6 +8,7 @@ import { PoundSterling, CheckCircle, Phone, TrendingDown, Shield } from 'lucide-
 import Link from 'next/link';
 import { GUTTER_PRICING, formatGbp } from '@/constants/gutterPricing';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function GutterCleaningPrices() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -118,6 +119,9 @@ export default function GutterCleaningPrices() {
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Pricing Cards */}
       <section className="py-20 px-4 bg-gradient-to-b from-white to-gray-50">

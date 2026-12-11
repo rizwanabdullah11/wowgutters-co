@@ -1,0 +1,48 @@
+{
+  "total": 164,
+  "ratingSum": 804,
+  "reviews": [
+    {
+      "id": "google-20261207-richard-brooks",
+      "name": "Richard Brooks",
+      "area": "",
+      "rating": 5,
+      "text": "Had gutters done today. They were very bad and the guys worked hard to clear. Very happy with result. Easy to arrange through very helpful lady. Definitely recommend",
+      "createdAt": "2026-12-07T12:00:00Z",
+      "beforePhotoIds": [],
+      "afterPhotoIds": [],
+      "photoIds": [
+        "google-20261207-richard-brooks-1",
+        "google-20261207-richard-brooks-2",
+        "google-20261207-richard-brooks-3",
+        "google-20261207-richard-brooks-4"
+      ]
+    },
+    {
+      "id": "google-20261205-sian-bagci",
+      "name": "Sian Bagci",
+      "area": "",
+      "rating": 5,
+      "text": "Excellent service from initial enquiry to end result. Will def re-book from now so we don’t get into this same mess! Really happy with all aspects. Helpful and friendly. 👍🏻",
+      "createdAt": "2026-12-05T12:00:00Z",
+      "beforePhotoIds": [],
+      "afterPhotoIds": [],
+      "photoIds": [
+        "google-20261205-sian-bagci-1",
+        "google-20261205-sian-bagci-2",
+        "google-20261205-sian-bagci-3"
+      ]
+    },
+    {
+      "id": "google-20261204-james-cooper",
+      "name": "James Cooper",
+      "area": "",
+      "rating": 5,
+      "text": "Excellent work by the 2 gentlemen today who cleaned out the gutters, replaced some faulty guttering and fitted new facias. Would definitely recommend and use the company again.",
+      "createdAt": "2026-12-04T12:00:00Z",
+      "beforePhotoIds": [],
+      "afterPhotoIds": [],
+      "photoIds": []
+    }
+  ]
+}

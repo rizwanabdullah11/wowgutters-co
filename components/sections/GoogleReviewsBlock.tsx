@@ -1,8 +1,8 @@
-import CustomerReviews from '@/components/sections/CustomerReviews';
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 
 /**
- * Reviews section on town and service pages.
- * Dec 10 2026: Elfsight removed; reviews come from Firebase (components/sections/SiteReviewsSection.tsx).
+ * Reviews strip on town and service pages, straight after the hero.
+ * Dec 11 2026: shows only the newest 3 reviews and a "Show all reviews" button (to /reviews/).
  * `city` and `variant` are kept so existing pages keep compiling; the reviews are the same everywhere,
  * so the heading does not name the town.
  */
@@ -13,15 +13,11 @@ type GoogleReviewsBlockProps = {
 };
 
 export default function GoogleReviewsBlock({ variant = 'page', className = '' }: GoogleReviewsBlockProps) {
-  const headingId = variant === 'homepage' ? 'google-reviews-heading' : 'page-reviews-heading';
   return (
-    <section className={`py-12 md:py-16 ${className || 'bg-slate-50'}`} aria-labelledby={headingId}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <CustomerReviews
-          headingId={headingId}
-          heading={variant === 'homepage' ? 'What Customers Say About WOW Gutters Ltd' : 'What our customers say'}
-        />
-      </div>
-    </section>
+    <LatestReviewsStrip
+      className={className || 'bg-slate-50'}
+      headingId={variant === 'homepage' ? 'google-reviews-heading' : 'page-reviews-heading'}
+      heading={variant === 'homepage' ? 'What Customers Say About WOW Gutters Ltd' : 'What our customers say'}
+    />
   );
 }

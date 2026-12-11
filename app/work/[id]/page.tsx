@@ -5,6 +5,7 @@ import { Calendar, User, Eye, ArrowLeft, MapPin, Briefcase } from 'lucide-react'
 import Link from 'next/link';
 import { Metadata } from 'next';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 interface WorkPageProps {
   params: Promise<{
     id: string;
@@ -108,6 +109,9 @@ export default async function WorkPostPage(props: WorkPageProps) {
           </div>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Featured Image */}
       <section className="relative pt-8">

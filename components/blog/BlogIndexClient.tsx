@@ -14,6 +14,7 @@ import WhatsAppContactSection from '@/components/sections/WhatsAppContactSection
 import { formatBlogDateShort } from '@/lib/dateUtils';
 import { blogThumb } from '@/lib/blogThumb';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function BlogIndexClient({ blogPosts }: { blogPosts: BlogSummary[] }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -96,6 +97,9 @@ export default function BlogIndexClient({ blogPosts }: { blogPosts: BlogSummary[
           </svg>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Featured Post */}
       <section className="py-16 px-4 bg-gradient-to-b from-white to-gray-50">

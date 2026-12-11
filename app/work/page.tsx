@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { workPosts } from '@/constants/workData';
 import { colors } from '@/constants/colors';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function WorkPage() {
   return (
     <div className="min-h-screen bg-gray-50">
@@ -12,6 +13,9 @@ export default function WorkPage() {
           <p className="text-lg sm:text-xl text-gray-300">Noteworthy jobs that we have recently completed</p>
         </div>
       </div>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* Work Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">

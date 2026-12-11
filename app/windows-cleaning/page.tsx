@@ -7,6 +7,7 @@ import Link from 'next/link';
 import ContentUpdatedNotice from '@/components/seo/ContentUpdatedNotice';
 import { SEASONAL_WINDOWS_COPY } from '@/lib/contentFreshness';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function WindowsCleaningPage() {
   return (
     <div className="min-h-screen bg-gray-50">
@@ -33,6 +34,9 @@ export default function WindowsCleaningPage() {
           </Link>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       {/* What We Clean Section */}
       <section className="py-16">

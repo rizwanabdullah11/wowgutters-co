@@ -11,6 +11,7 @@ import GoogleMapsEmbed from '@/components/seo/GoogleMapsEmbed';
 import { formatNapAddress } from '@/lib/businessDetails';
 import { Clock3, Mail, MapPin, Phone, ShieldCheck, MessageSquare } from 'lucide-react';
 
+import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
 export default function ContactPageContent() {
 
 
@@ -66,6 +67,9 @@ export default function ContactPageContent() {
           </div>
         </div>
       </section>
+
+      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
+      <LatestReviewsStrip />
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <div className="grid gap-6 lg:grid-cols-2">

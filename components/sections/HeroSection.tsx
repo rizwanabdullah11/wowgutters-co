@@ -269,9 +269,14 @@ export default function HeroSection() {
         }
 
         /* Title */
+        /* Dec 11 2026: font size lives on the block, so the spaces between the coloured words are full size
+           (they were 16px, so "Your FREE Instant" ran together). */
         .hero-title {
           margin: 0 0 20px 0;
+          font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+          font-weight: 800;
           line-height: 1.1;
+          text-wrap: balance;
           color: white;
           text-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
@@ -282,6 +287,7 @@ export default function HeroSection() {
         .hero-title-stack > * {
           grid-area: 1 / 1;
           margin: 0;
+          align-self: center; /* shorter headlines sit in the middle, not with a gap below */
         }
         .hero-title-sizer {
           visibility: hidden;
@@ -320,9 +326,9 @@ export default function HeroSection() {
         }
         .title-bottom {
           display: block;
-          font-size: clamp(2.7rem, 5.6vw, 5.2rem);
+          font-size: clamp(2.3rem, 4.6vw, 4.3rem);
           font-weight: 850;
-          margin-top: 8px;
+          margin-top: 6px;
         }
 
         /* Subtitle */
