@@ -94,7 +94,7 @@ export default function GutterCleaningPrices() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-black text-white mb-6">
-            All Our <span style={{ color: colors.primary }}>Prices</span>: Gutters, Roofs &amp; Fascias
+            Gutter Cleaning <span style={{ color: colors.primary }}>Prices</span>{' '}in Birmingham &amp; the West Midlands
           </h1>
           
           <p className="text-xl text-gray-200 max-w-3xl mx-auto mb-8">

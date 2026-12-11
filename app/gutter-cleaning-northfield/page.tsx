@@ -9,20 +9,20 @@ const URL_PATH = 'https://wowgutters.co.uk/gutter-cleaning-northfield/'
 const pageData = suburbPages['northfield']
 
 export const metadata: Metadata = normalizeMetadata({
-  title: 'Gutter Cleaning Northfield Birmingham | WOW Gutters Ltd',
-  description: 'Professional gutter cleaning in Northfield, Birmingham (B31). 1930s semis, detached homes, no ladders, vacuum system, before & after photos. From £100. Call: 07421 433910.',
+  title: { absolute: 'Gutter Cleaning Northfield B31 | From £100 | WOW Gutters' },
+  description: 'Northfield gutter cleaning from £100. Local B31 team, cleared from the ground, before & after photos. Call 07421 433910.',
   alternates: { canonical: URL_PATH, languages: { 'en-GB': URL_PATH, 'x-default': URL_PATH } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
-    title: 'Gutter Cleaning Northfield Birmingham | WOW Gutters Ltd',
-    description: 'Professional gutter cleaning in Northfield, Birmingham (B31). No ladders, vacuum system, before & after photos. From £100. Call WOW Gutters Ltd: 07421 433910.',
+    title: 'Gutter Cleaning Northfield B31 | From £100 | WOW Gutters',
+    description: 'Northfield gutter cleaning from £100. Local B31 team, cleared from the ground, before & after photos. Call 07421 433910.',
     url: URL_PATH, type: 'website', locale: 'en_GB', siteName: 'WOW Gutters Ltd',
     images: [{ url: 'https://wowgutters.co.uk/og/northfield.jpg', width: 1200, height: 630, alt: 'WOW Gutters Ltd — Gutter Cleaning Northfield Birmingham' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gutter Cleaning Northfield Birmingham | WOW Gutters Ltd',
-    description: 'Professional gutter cleaning in Northfield B31. From £100. No ladders, before & after photos. Call WOW Gutters Ltd: 07421 433910.',
+    title: 'Gutter Cleaning Northfield B31 | From £100 | WOW Gutters',
+    description: 'Northfield gutter cleaning from £100. Local B31 team, cleared from the ground, before & after photos. Call 07421 433910.',
     images: ['https://wowgutters.co.uk/og/northfield.jpg'],
   },
 })
@@ -54,7 +54,7 @@ export default function NorthfieldPage() {
         faqs={pageData.faqs}
       />
       <JsonLd data={howToSchema} />
-      <SuburbGutterCleaningPage data={pageData} />
+      <SuburbGutterCleaningPage data={pageData} areaSlug="northfield" />
     </>
   )
 }
