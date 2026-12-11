@@ -177,6 +177,15 @@ export default function GutterCleaningCalculator() {
                   </div>
                 </div>
               )}
+              {/* Dec 11 2026: one clear job per price page — the calculator links to the main price list. */}
+              <p className="mt-6 text-sm text-gray-600 leading-relaxed">
+                Want the full list, including conservatory gutters (£50), fascia &amp; soffit (£90) and roof cleaning
+                (from £500)? See our{' '}
+                <Link href="/gutter-cleaning-prices/" className="font-bold underline underline-offset-2" style={{ color: colors.primary }}>
+                  gutter cleaning prices
+                </Link>
+                .
+              </p>
             </div>
           </div>
 
