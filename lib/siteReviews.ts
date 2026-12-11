@@ -26,9 +26,13 @@ export type SiteReview = {
   createdAt: string; // ISO date
   beforePhotoIds: string[];
   afterPhotoIds: string[];
+  /** Photos copied from the customer's Google review (not labelled before/after). Dec 11 2026. */
+  photoIds: string[];
 };
 
 export const MAX_PHOTOS_PER_KIND = 3;
+/** Dec 11 2026: the popup has one "Photos" box (not before/after), up to this many. */
+export const MAX_REVIEW_PHOTOS = 6;
 const PHOTOS = 'siteReviewPhotos';
 
 const PROJECT_ID = (process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || '').trim();
@@ -46,8 +50,8 @@ type FsValue = {
   arrayValue?: { values?: FsValue[] };
 };
 
-function stringList(v?: FsValue): string[] {
-  return (v?.arrayValue?.values ?? []).map((x) => x.stringValue ?? '').filter(Boolean).slice(0, MAX_PHOTOS_PER_KIND);
+function stringList(v?: FsValue, max = MAX_PHOTOS_PER_KIND): string[] {
+  return (v?.arrayValue?.values ?? []).map((x) => x.stringValue ?? '').filter(Boolean).slice(0, max);
 }
 const toArray = (ids: string[]): FsValue => ({ arrayValue: ids.length ? { values: ids.map((id) => ({ stringValue: id })) } : {} });
 type FsDoc = { name: string; fields?: Record<string, FsValue> };
@@ -66,11 +70,12 @@ function fromDoc(doc: FsDoc): SiteReview | null {
     createdAt: f.createdAt?.timestampValue ?? '',
     beforePhotoIds: stringList(f.beforePhotoIds),
     afterPhotoIds: stringList(f.afterPhotoIds),
+    photoIds: stringList(f.photoIds, 15),
   };
 }
 
 /** Visible reviews, newest first. Returns null if Firebase is not set up or the request fails. */
-export async function fetchApprovedSiteReviews(limit = 50): Promise<SiteReview[] | null> {
+export async function fetchApprovedSiteReviews(limit = 1000): Promise<SiteReview[] | null> {
   if (!siteReviewsEnabled) return null;
   try {
     const res = await fetch(`${BASE}:runQuery?key=${API_KEY}`, {
@@ -81,7 +86,8 @@ export async function fetchApprovedSiteReviews(limit = 50): Promise<SiteReview[]
           from: [{ collectionId: COLLECTION }],
           // The rules only allow reading visible reviews, so the query must ask for exactly those.
           where: { fieldFilter: { field: { fieldPath: 'approved' }, op: 'EQUAL', value: { booleanValue: true } } },
-          limit: 200,
+          // Dec 11 2026: 164 Google reviews imported, so read them all (was 200 / show 50).
+          limit: 1000,
         },
       }),
     });
@@ -110,11 +116,12 @@ export type NewSiteReview = {
   rating: number;
   text: string;
   /** Compressed photos as data URLs (lib/compressImage.ts). */
+  photos?: string[];
   beforePhotos?: string[];
   afterPhotos?: string[];
 };
 
-async function savePhoto(kind: 'before' | 'after', data: string): Promise<string> {
+async function savePhoto(kind: 'before' | 'after' | 'photo', data: string): Promise<string> {
   const res = await fetch(`${BASE}/${PHOTOS}?key=${API_KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -163,9 +170,12 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
   const after = (input.afterPhotos ?? []).slice(0, MAX_PHOTOS_PER_KIND);
   const beforePhotoIds = await Promise.all(before.map((d) => savePhoto('before', d)));
   const afterPhotoIds = await Promise.all(after.map((d) => savePhoto('after', d)));
+  const plain = (input.photos ?? []).slice(0, MAX_REVIEW_PHOTOS);
+  const photoIds = await Promise.all(plain.map((d) => savePhoto('photo', d)));
   // Seed the cache so the new review shows its photos without downloading them again.
   before.forEach((d, i) => photoCache.set(beforePhotoIds[i], Promise.resolve(d)));
   after.forEach((d, i) => photoCache.set(afterPhotoIds[i], Promise.resolve(d)));
+  plain.forEach((d, i) => photoCache.set(photoIds[i], Promise.resolve(d)));
   const res = await fetch(`${BASE}/${COLLECTION}?key=${API_KEY}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -179,6 +189,7 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
         createdAt: { timestampValue: createdAt },
         beforePhotoIds: toArray(beforePhotoIds),
         afterPhotoIds: toArray(afterPhotoIds),
+        photoIds: toArray(photoIds),
       },
     }),
   });
@@ -188,5 +199,5 @@ export async function submitSiteReview(input: NewSiteReview): Promise<SiteReview
     throw new Error('Sorry, your review could not be sent. Please try again.');
   }
   const doc = (await res.json()) as FsDoc;
-  return { id: doc.name?.split('/').pop() || createdAt, createdAt, ...review, beforePhotoIds, afterPhotoIds };
+  return { id: doc.name?.split('/').pop() || createdAt, createdAt, ...review, beforePhotoIds, afterPhotoIds, photoIds };
 }

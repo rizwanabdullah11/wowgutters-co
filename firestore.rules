@@ -1,5 +1,3 @@
-// Firestore rules for project wowgutters-45f56, as published on 10 Dec 2026 (portal + quote form + website reviews + review photos).
-// This is the FULL rule set: publishing this file replaces everything in the Firebase console.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -79,7 +77,7 @@ service cloud.firestore {
     match /siteReviews/{reviewId} {
       allow read: if resource.data.approved == true || isStaff();
 
-      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt', 'beforePhotoIds', 'afterPhotoIds'])
+      allow create: if request.resource.data.keys().hasOnly(['name', 'area', 'rating', 'text', 'approved', 'createdAt', 'beforePhotoIds', 'afterPhotoIds', 'photoIds'])
         && request.resource.data.keys().hasAll(['name', 'area', 'rating', 'text', 'approved', 'createdAt'])
         && request.resource.data.approved == true
         && request.resource.data.name is string
@@ -95,7 +93,10 @@ service cloud.firestore {
         && (!('beforePhotoIds' in request.resource.data)
             || (request.resource.data.beforePhotoIds is list && request.resource.data.beforePhotoIds.size() <= 3))
         && (!('afterPhotoIds' in request.resource.data)
-            || (request.resource.data.afterPhotoIds is list && request.resource.data.afterPhotoIds.size() <= 3));
+            || (request.resource.data.afterPhotoIds is list && request.resource.data.afterPhotoIds.size() <= 3))
+        // Dec 11 2026: one "Photos" box in the review popup (up to 6, not labelled before/after).
+        && (!('photoIds' in request.resource.data)
+            || (request.resource.data.photoIds is list && request.resource.data.photoIds.size() <= 6));
 
       allow update, delete: if isStaff();
     }
@@ -106,7 +107,7 @@ service cloud.firestore {
       allow read: if true;
       allow create: if request.resource.data.keys().hasOnly(['kind', 'data', 'createdAt'])
         && request.resource.data.keys().hasAll(['kind', 'data', 'createdAt'])
-        && request.resource.data.kind in ['before', 'after']
+        && request.resource.data.kind in ['before', 'after', 'photo']
         && request.resource.data.data is string
         && request.resource.data.data.size() <= 500000
         && request.resource.data.data.matches('^data:image/jpeg;base64,[A-Za-z0-9+/=]+$')

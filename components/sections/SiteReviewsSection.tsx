@@ -2,13 +2,13 @@
 
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
-import { Plus, X, Star, MessageSquareQuote, ArrowRight, ImagePlus, Loader2 } from 'lucide-react';
+import { Plus, X, Star, MessageSquareQuote, ArrowRight, ImagePlus, Loader2, ChevronLeft, ChevronRight, UploadCloud, ShieldCheck } from 'lucide-react';
 import { compressImage } from '@/lib/compressImage';
 import { FEATURED_GOOGLE_REVIEWS } from '@/constants/googleReviewsData';
 import {
   fetchApprovedSiteReviews,
   fetchSitePhoto,
-  MAX_PHOTOS_PER_KIND,
+  MAX_REVIEW_PHOTOS,
   submitSiteReview,
   siteReviewsEnabled,
   type SiteReview,
@@ -35,12 +35,18 @@ type Card = {
   google?: boolean;
   beforePhotoIds?: string[];
   afterPhotoIds?: string[];
+  photoIds?: string[];
 };
-type PhotoRef = { id: string; label: 'Before' | 'After' };
+type PhotoRef = { id: string; label: 'Before' | 'After' | 'Photo' };
 
 const AVATAR_COLOURS = ['bg-emerald-600', 'bg-sky-600', 'bg-amber-500', 'bg-violet-600', 'bg-rose-500', 'bg-teal-600'];
-const PAGE_SIZE = 6;
+// Dec 11 2026: one row of 3 first, "View more reviews" shows one more row, then the button
+// links to /reviews/, which lists every review.
+const FIRST_ROW = 3;
+const MAX_INLINE = 6;
 const LONG_TEXT = 220;
+/** Photo thumbnails shown on a card; the last one shows "+N" when there are more. */
+const THUMBS = 4;
 
 function initials(name: string): string {
   const parts = name.trim().split(/\s+/).filter(Boolean);
@@ -92,11 +98,12 @@ function toCard(r: SiteReview): Card {
     date: r.createdAt,
     beforePhotoIds: r.beforePhotoIds,
     afterPhotoIds: r.afterPhotoIds,
+    photoIds: r.photoIds,
   };
 }
 
 /** One photo thumbnail, loaded from Firebase when it first comes into view. */
-function PhotoThumb({ photo, onOpen }: { photo: PhotoRef; onOpen: (src: string) => void }) {
+function PhotoThumb({ photo, onOpen, more = 0 }: { photo: PhotoRef; onOpen: () => void; more?: number }) {
   const ref = useRef<HTMLButtonElement>(null);
   const [src, setSrc] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
@@ -136,7 +143,7 @@ function PhotoThumb({ photo, onOpen }: { photo: PhotoRef; onOpen: (src: string) 
     <button
       ref={ref}
       type="button"
-      onClick={() => src && onOpen(src)}
+      onClick={() => src && onOpen()}
       className="relative aspect-square overflow-hidden rounded-lg bg-slate-100"
       aria-label={`View ${photo.label.toLowerCase()} photo`}
     >
@@ -146,47 +153,103 @@ function PhotoThumb({ photo, onOpen }: { photo: PhotoRef; onOpen: (src: string) 
       ) : (
         <Loader2 className="absolute inset-0 m-auto h-5 w-5 animate-spin text-slate-400" aria-hidden="true" />
       )}
-      <span
-        className={`absolute left-1 top-1 rounded-full px-2 py-0.5 text-[10px] font-bold text-white ${
-          photo.label === 'After' ? 'bg-emerald-600' : 'bg-red-600'
-        }`}
-      >
-        {photo.label}
-      </span>
+      {photo.label !== 'Photo' ? (
+        <span
+          className={`absolute left-1 top-1 rounded-full px-2 py-0.5 text-[10px] font-bold text-white ${
+            photo.label === 'After' ? 'bg-emerald-600' : 'bg-red-600'
+          }`}
+        >
+          {photo.label}
+        </span>
+      ) : null}
+      {more > 0 ? (
+        <span className="absolute inset-0 flex items-center justify-center bg-black/55 text-lg font-black text-white">+{more}</span>
+      ) : null}
     </button>
   );
 }
 
-function PhotoViewer({ src, onClose }: { src: string; onClose: () => void }) {
+function PhotoViewer({ photos, start, onClose }: { photos: PhotoRef[]; start: number; onClose: () => void }) {
+  const [index, setIndex] = useState(start);
+  const [src, setSrc] = useState<string | null>(null);
+  const count = photos.length;
+  const go = (step: number) => setIndex((i) => (i + step + count) % count);
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    let cancelled = false;
+    setSrc(null);
+    fetchSitePhoto(photos[index].id).then((d) => !cancelled && setSrc(d));
+    return () => {
+      cancelled = true;
+    };
+  }, [index, photos]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+      if (e.key === 'ArrowRight') go(1);
+      if (e.key === 'ArrowLeft') go(-1);
+    };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
-  }, [onClose]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [onClose, count]);
   return (
     <div
-      className="fixed inset-0 z-[1001] flex items-center justify-center bg-black/85 p-4"
+      className="fixed inset-0 z-[1001] flex items-center justify-center bg-black/90 p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="Customer photo"
+      aria-label="Customer photos"
     >
-      <button type="button" onClick={onClose} className="absolute right-4 top-4 rounded-full bg-white/15 p-2 text-white" aria-label="Close">
+      <button type="button" onClick={onClose} className="absolute right-4 top-4 rounded-full bg-white/15 p-2 text-white hover:bg-white/25" aria-label="Close">
         <X className="h-6 w-6" aria-hidden="true" />
       </button>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt="Customer photo" className="max-h-[88vh] max-w-full rounded-xl object-contain" />
+      {src ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={src} alt={`Customer photo ${index + 1} of ${count}`} className="max-h-[85vh] max-w-full rounded-xl object-contain" onClick={(e) => e.stopPropagation()} />
+      ) : (
+        <Loader2 className="h-8 w-8 animate-spin text-white/70" aria-hidden="true" />
+      )}
+      {count > 1 ? (
+        <>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              go(-1);
+            }}
+            className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/15 p-2 text-white hover:bg-white/25"
+            aria-label="Previous photo"
+          >
+            <ChevronLeft className="h-7 w-7" aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              go(1);
+            }}
+            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/15 p-2 text-white hover:bg-white/25"
+            aria-label="Next photo"
+          >
+            <ChevronRight className="h-7 w-7" aria-hidden="true" />
+          </button>
+          <p className="absolute bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-white/15 px-3 py-1 text-sm font-bold text-white">
+            {index + 1} / {count}
+          </p>
+        </>
+      ) : null}
     </div>
   );
 }
 
 function ReviewCard({ card }: { card: Card }) {
   const [expanded, setExpanded] = useState(false);
-  const [viewing, setViewing] = useState<string | null>(null);
+  const [viewing, setViewing] = useState<number | null>(null);
   const long = card.text.length > LONG_TEXT;
   const photos: PhotoRef[] = [
     ...(card.beforePhotoIds ?? []).map((id) => ({ id, label: 'Before' as const })),
     ...(card.afterPhotoIds ?? []).map((id) => ({ id, label: 'After' as const })),
+    ...(card.photoIds ?? []).map((id) => ({ id, label: 'Photo' as const })),
   ];
   return (
     <li className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
@@ -212,13 +275,18 @@ function ReviewCard({ card }: { card: Card }) {
         {card.text}
       </blockquote>
       {photos.length > 0 ? (
-        <div className="mt-4 grid grid-cols-3 gap-2">
-          {photos.map((p) => (
-            <PhotoThumb key={p.id} photo={p} onOpen={setViewing} />
+        <div className="mt-4 grid grid-cols-4 gap-2">
+          {photos.slice(0, THUMBS).map((p, i) => (
+            <PhotoThumb
+              key={p.id}
+              photo={p}
+              onOpen={() => setViewing(i)}
+              more={i === THUMBS - 1 ? photos.length - THUMBS : 0}
+            />
           ))}
         </div>
       ) : null}
-      {viewing ? <PhotoViewer src={viewing} onClose={() => setViewing(null)} /> : null}
+      {viewing !== null ? <PhotoViewer photos={photos} start={viewing} onClose={() => setViewing(null)} /> : null}
       <div className="mt-3 flex items-center justify-between gap-2">
         {long ? (
           <button
@@ -244,6 +312,7 @@ export default function SiteReviewsSection({
   showHeading = true,
   showAll = false,
   showAllLink = true,
+  summary,
 }: {
   headingId?: string;
   heading?: string;
@@ -254,10 +323,12 @@ export default function SiteReviewsSection({
   showAll?: boolean;
   /** "See all reviews" link to /reviews/ (hidden on /reviews/ itself). */
   showAllLink?: boolean;
+  /** Total and star sum of ALL reviews at build time, for pages that only get the first few. */
+  summary?: { total: number; ratingSum: number };
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const [reviews, setReviews] = useState<SiteReview[]>(initialReviews);
-  const [visible, setVisible] = useState(showAll ? Number.MAX_SAFE_INTEGER : PAGE_SIZE);
+  const [visible, setVisible] = useState(showAll ? Number.MAX_SAFE_INTEGER : FIRST_ROW);
   const [open, setOpen] = useState(false);
 
   // Refresh from Firebase when the section comes near the screen, so new reviews show without a rebuild.
@@ -293,6 +364,12 @@ export default function SiteReviewsSection({
 
   const cards: Card[] = [...reviews.map(toCard), ...GOOGLE_CARDS];
   const shown = cards.slice(0, visible);
+  // Dec 11 2026 (owner request): total and average worked out from the reviews actually listed,
+  // never typed in by hand, so the figure is always true.
+  const listed = { total: cards.length, ratingSum: cards.reduce((sum, c) => sum + c.rating, 0) };
+  const stats = summary && summary.total > listed.total ? summary : listed;
+  const total = stats.total;
+  const average = total ? stats.ratingSum / total : 0;
 
   return (
     <div ref={rootRef}>
@@ -310,6 +387,11 @@ export default function SiteReviewsSection({
             <Stars rating={5} />
             <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
           </div>
+          {total > 0 ? (
+            <p className="mt-2 text-sm font-semibold text-slate-600">
+              {total} customer {total === 1 ? 'review' : 'reviews'} · {average.toFixed(1)} out of 5 average
+            </p>
+          ) : null}
         </div>
         <button
           type="button"
@@ -331,15 +413,25 @@ export default function SiteReviewsSection({
               <ReviewCard key={c.key} card={c} />
             ))}
           </ul>
-          {cards.length > visible ? (
+          {!showAll && cards.length > visible && visible < MAX_INLINE ? (
             <div className="mt-8 text-center">
               <button
                 type="button"
-                onClick={() => setVisible((v) => v + PAGE_SIZE)}
+                onClick={() => setVisible(MAX_INLINE)}
                 className="rounded-full border-2 border-slate-300 bg-white px-6 py-3 font-bold text-slate-800 hover:border-emerald-500 hover:text-emerald-700"
               >
-                Show more reviews
+                View more reviews
               </button>
+            </div>
+          ) : !showAll && showAllLink && cards.length > visible ? (
+            <div className="mt-8 text-center">
+              <Link
+                href="/reviews/"
+                className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 font-bold text-white hover:bg-emerald-700"
+              >
+                See all reviews
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           ) : null}
         </>
@@ -359,7 +451,8 @@ export default function SiteReviewsSection({
         </div>
       )}
 
-      {showAllLink ? (
+      {/* Plain link only when the list is short enough that the button above never turns into it. */}
+      {showAllLink && !showAll && cards.length <= MAX_INLINE ? (
         <p className="mt-6 text-center">
           <Link
             href="/reviews/"
@@ -376,7 +469,7 @@ export default function SiteReviewsSection({
           onClose={() => setOpen(false)}
           onSaved={(r) => {
             setReviews((list) => [r, ...list.filter((x) => x.id !== r.id)]);
-            setVisible((v) => Math.max(v, showAll ? Number.MAX_SAFE_INTEGER : PAGE_SIZE));
+            setVisible((v) => Math.max(v, showAll ? Number.MAX_SAFE_INTEGER : FIRST_ROW));
           }}
         />
       ) : null}
@@ -391,8 +484,7 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
   const [hover, setHover] = useState(0);
   const [text, setText] = useState('');
   const [website, setWebsite] = useState(''); // honeypot: hidden from people, bots fill it in
-  const [beforePhotos, setBeforePhotos] = useState<string[]>([]);
-  const [afterPhotos, setAfterPhotos] = useState<string[]>([]);
+  const [photos, setPhotos] = useState<string[]>([]);
   const [processing, setProcessing] = useState(false);
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [error, setError] = useState('');
@@ -423,7 +515,7 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
     setStatus('sending');
     setError('');
     try {
-      const saved = await submitSiteReview({ name, area, rating, text, beforePhotos, afterPhotos });
+      const saved = await submitSiteReview({ name, area, rating, text, photos });
       onSaved(saved);
       setStatus('done');
     } catch (err) {
@@ -445,7 +537,7 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
         aria-labelledby="review-popup-title"
         className="relative max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-3xl bg-white shadow-2xl sm:rounded-3xl"
       >
-        <div className="bg-gradient-to-r from-emerald-600 to-teal-600 px-6 pb-5 pt-6 text-white">
+        <div className="relative bg-gradient-to-br from-emerald-600 via-emerald-600 to-teal-600 px-6 pb-6 pt-6 text-white">
           <button
             type="button"
             onClick={onClose}
@@ -454,12 +546,24 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
-          <p id="review-popup-title" className="pr-10 text-2xl font-black">
-            {status === 'done' ? 'Thank you!' : 'Leave a review'}
-          </p>
-          <p className="mt-1 text-sm text-emerald-50">
-            {status === 'done' ? 'Your review is now on our website.' : 'Tell others how your gutter clean went.'}
-          </p>
+          <div className="flex items-center gap-4 pr-10">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/wow-gutters-mascot.webp"
+              alt="WOW Gutters Ltd"
+              width={64}
+              height={64}
+              className="h-16 w-16 shrink-0 rounded-2xl bg-white p-1 shadow-lg ring-4 ring-white/30"
+            />
+            <div>
+              <p id="review-popup-title" className="text-2xl font-black leading-tight">
+                {status === 'done' ? 'Thank you!' : 'How did we do?'}
+              </p>
+              <p className="mt-1 text-sm text-emerald-50">
+                {status === 'done' ? 'Your review is now on our website.' : 'Your review helps local homeowners choose with confidence.'}
+              </p>
+            </div>
+          </div>
         </div>
 
         {status === 'done' ? (
@@ -479,7 +583,7 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
           <form onSubmit={onSubmit} noValidate className="px-6 pb-6 pt-5">
             <fieldset>
               <legend className="text-sm font-bold text-slate-800">Your rating</legend>
-              <div className="mt-2 flex items-center gap-3">
+              <div className="mt-2 flex flex-wrap items-center gap-3 rounded-2xl bg-amber-50/70 px-3 py-2 ring-1 ring-amber-100">
                 <div className="flex gap-1" onMouseLeave={() => setHover(0)}>
                   {[1, 2, 3, 4, 5].map((n) => (
                     <button
@@ -542,26 +646,9 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
 
             <div className="mt-4">
               <p className="text-sm font-bold text-slate-800">
-                Photos <span className="font-normal text-slate-500">(optional, up to {MAX_PHOTOS_PER_KIND} before and {MAX_PHOTOS_PER_KIND} after)</span>
+                Photos <span className="font-normal text-slate-500">(optional, up to {MAX_REVIEW_PHOTOS})</span>
               </p>
-              <div className="mt-2 grid gap-3 sm:grid-cols-2">
-                <PhotoPicker
-                  label="Before"
-                  photos={beforePhotos}
-                  setPhotos={setBeforePhotos}
-                  busy={processing}
-                  setBusy={setProcessing}
-                  onError={fail}
-                />
-                <PhotoPicker
-                  label="After"
-                  photos={afterPhotos}
-                  setPhotos={setAfterPhotos}
-                  busy={processing}
-                  setBusy={setProcessing}
-                  onError={fail}
-                />
-              </div>
+              <PhotoDropzone photos={photos} setPhotos={setPhotos} busy={processing} setBusy={setProcessing} onError={fail} />
             </div>
 
             {/* Honeypot: hidden from people */}
@@ -582,13 +669,14 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
               className="mt-4 w-full rounded-full bg-emerald-600 px-6 py-3.5 font-bold text-white shadow-lg shadow-emerald-600/20 hover:bg-emerald-700 disabled:opacity-60"
             >
               {status === 'sending'
-                ? beforePhotos.length + afterPhotos.length > 0
+                ? photos.length > 0
                   ? 'Uploading photos…'
                   : 'Sending…'
                 : 'Post review'}
             </button>
-            <p className="mt-3 text-center text-xs text-slate-500">
-              We only show your name, area, review and photos. Please do not include house numbers or faces.
+            <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-xs text-slate-500">
+              <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" />
+              We only show your name, area, review and photos. Please avoid house numbers and faces.
             </p>
           </form>
         )}
@@ -597,15 +685,13 @@ function ReviewPopup({ onClose, onSaved }: { onClose: () => void; onSaved: (r: S
   );
 }
 
-function PhotoPicker({
-  label,
+function PhotoDropzone({
   photos,
   setPhotos,
   busy,
   setBusy,
   onError,
 }: {
-  label: 'Before' | 'After';
   photos: string[];
   setPhotos: (fn: (p: string[]) => string[]) => void;
   busy: boolean;
@@ -613,19 +699,21 @@ function PhotoPicker({
   onError: (msg: string) => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
-  const full = photos.length >= MAX_PHOTOS_PER_KIND;
+  const [dragging, setDragging] = useState(false);
+  const full = photos.length >= MAX_REVIEW_PHOTOS;
 
-  async function onFiles(files: FileList | null) {
-    if (!files || files.length === 0) return;
-    const room = MAX_PHOTOS_PER_KIND - photos.length;
-    const chosen = Array.from(files).slice(0, room);
+  async function onFiles(files: FileList | File[] | null) {
+    const list = Array.from(files ?? []).filter((f) => f.type.startsWith('image/'));
+    if (list.length === 0) return;
+    const room = MAX_REVIEW_PHOTOS - photos.length;
+    const chosen = list.slice(0, room);
     setBusy(true);
     try {
       for (const file of chosen) {
         const data = await compressImage(file);
-        setPhotos((p) => (p.length < MAX_PHOTOS_PER_KIND ? [...p, data] : p));
+        setPhotos((p) => (p.length < MAX_REVIEW_PHOTOS ? [...p, data] : p));
       }
-      if (files.length > room) onError(`Only ${MAX_PHOTOS_PER_KIND} ${label.toLowerCase()} photos can be added.`);
+      if (list.length > room) onError(`You can add up to ${MAX_REVIEW_PHOTOS} photos.`);
     } catch (err) {
       onError(err instanceof Error ? err.message : 'That photo could not be added.');
     } finally {
@@ -635,44 +723,71 @@ function PhotoPicker({
   }
 
   return (
-    <div className="rounded-xl border border-slate-200 p-3">
-      <p className={`text-xs font-bold uppercase tracking-wide ${label === 'After' ? 'text-emerald-700' : 'text-red-600'}`}>{label}</p>
-      <div className="mt-2 grid grid-cols-3 gap-2">
-        {photos.map((src, i) => (
-          <div key={i} className="relative aspect-square overflow-hidden rounded-lg bg-slate-100">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={src} alt={`${label} photo ${i + 1}`} className="h-full w-full object-cover" />
-            <button
-              type="button"
-              onClick={() => setPhotos((p) => p.filter((_, j) => j !== i))}
-              className="absolute right-1 top-1 rounded-full bg-black/60 p-0.5 text-white"
-              aria-label={`Remove ${label.toLowerCase()} photo ${i + 1}`}
-            >
-              <X className="h-3.5 w-3.5" aria-hidden="true" />
-            </button>
-          </div>
-        ))}
-        {!full ? (
-          <button
-            type="button"
-            onClick={() => inputRef.current?.click()}
-            disabled={busy}
-            className="flex aspect-square flex-col items-center justify-center gap-1 rounded-lg border-2 border-dashed border-slate-300 text-slate-500 hover:border-emerald-500 hover:text-emerald-700 disabled:opacity-60"
-            aria-label={`Add ${label.toLowerCase()} photos`}
-          >
-            {busy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <ImagePlus className="h-5 w-5" aria-hidden="true" />}
-            <span className="text-[11px] font-semibold">Add</span>
-          </button>
-        ) : null}
-      </div>
-      <input
-        ref={inputRef}
-        type="file"
-        accept="image/*"
-        multiple
-        className="hidden"
-        onChange={(e) => onFiles(e.target.files)}
-      />
+    <div className="mt-2">
+      {!full ? (
+        <button
+          type="button"
+          onClick={() => inputRef.current?.click()}
+          onDragOver={(e) => {
+            e.preventDefault();
+            setDragging(true);
+          }}
+          onDragLeave={() => setDragging(false)}
+          onDrop={(e) => {
+            e.preventDefault();
+            setDragging(false);
+            onFiles(e.dataTransfer.files);
+          }}
+          disabled={busy}
+          className={`flex w-full flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed px-4 py-6 text-center transition-colors disabled:opacity-60 ${
+            dragging ? 'border-emerald-500 bg-emerald-50' : 'border-slate-300 bg-slate-50 hover:border-emerald-500 hover:bg-emerald-50/60'
+          }`}
+        >
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-emerald-600 shadow-sm ring-1 ring-slate-200">
+            {busy ? <Loader2 className="h-6 w-6 animate-spin" aria-hidden="true" /> : <UploadCloud className="h-6 w-6" aria-hidden="true" />}
+          </span>
+          <span className="text-sm font-bold text-slate-800">{busy ? 'Adding photos…' : 'Tap to add photos or drag them here'}</span>
+          <span className="text-xs text-slate-500">
+            One or several images · JPG, PNG or HEIC · {photos.length}/{MAX_REVIEW_PHOTOS} added
+          </span>
+        </button>
+      ) : (
+        <p className="rounded-xl bg-emerald-50 px-3 py-2 text-center text-xs font-semibold text-emerald-800">
+          {MAX_REVIEW_PHOTOS} photos added, the maximum.
+        </p>
+      )}
+      {photos.length > 0 ? (
+        <ul className="m-0 mt-3 grid list-none grid-cols-3 gap-2 p-0 sm:grid-cols-6">
+          {photos.map((src, i) => (
+            <li key={i} className="relative aspect-square overflow-hidden rounded-xl bg-slate-100 ring-1 ring-slate-200">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={src} alt={`Photo ${i + 1}`} className="h-full w-full object-cover" />
+              <button
+                type="button"
+                onClick={() => setPhotos((p) => p.filter((_, j) => j !== i))}
+                className="absolute right-1 top-1 rounded-full bg-black/65 p-1 text-white hover:bg-black/80"
+                aria-label={`Remove photo ${i + 1}`}
+              >
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            </li>
+          ))}
+          {!full ? (
+            <li>
+              <button
+                type="button"
+                onClick={() => inputRef.current?.click()}
+                disabled={busy}
+                className="flex aspect-square w-full items-center justify-center rounded-xl border-2 border-dashed border-slate-300 text-slate-500 hover:border-emerald-500 hover:text-emerald-700 disabled:opacity-60"
+                aria-label="Add more photos"
+              >
+                <ImagePlus className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </li>
+          ) : null}
+        </ul>
+      ) : null}
+      <input ref={inputRef} type="file" accept="image/*" multiple className="hidden" onChange={(e) => onFiles(e.target.files)} />
     </div>
   );
 }

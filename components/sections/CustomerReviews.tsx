@@ -6,6 +6,9 @@ import { getSiteReviewsForBuild } from '@/lib/siteReviews';
  * HTML (Google reads it), then SiteReviewsSection refreshes the list in the browser.
  */
 export default async function CustomerReviews({ headingId, heading }: { headingId: string; heading?: string }) {
-  const initialReviews = await getSiteReviewsForBuild();
-  return <SiteReviewsSection headingId={headingId} heading={heading} initialReviews={initialReviews} />;
+  // Only the cards the section can show inline (one row + "View more"); /reviews/ has the full list.
+  const all = await getSiteReviewsForBuild();
+  const initialReviews = all.slice(0, 6);
+  const summary = { total: all.length, ratingSum: all.reduce((s, r) => s + r.rating, 0) };
+  return <SiteReviewsSection headingId={headingId} heading={heading} initialReviews={initialReviews} summary={summary} />;
 }
