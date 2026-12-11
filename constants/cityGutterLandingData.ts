@@ -53,6 +53,18 @@ export type CityGutterLandingData = {
   faqIntro?: string;
   /** Use the hand-written `faqs` above instead of the shared primary-city FAQ template. */
   useOwnFaqs?: boolean;
+  /**
+   * Dec 11 2026: extra town-specific H2 sections (e.g. repairs, local areas), shown after the
+   * property types on the gutter cleaning page only. Each item can link to a page.
+   */
+  extraSections?: CityExtraSection[];
+};
+
+export type CityExtraSection = {
+  heading: string;
+  paragraphs?: string[];
+  items?: { title: string; text: string; href?: string }[];
+  links?: { label: string; href: string }[];
 };
 
 export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
@@ -241,11 +253,13 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   dudley: {
     slug: 'dudley',
     city: 'Dudley',
-    titleTag: 'Gutter Cleaning Dudley | From £100 | WOW Gutters Ltd',
-    metaDescription: 'Gutter cleaning in Dudley, Sedgley, Kingswinford & Brierley Hill from £100. No ladders, before & after photos, fully insured. Call 07421 433910.',
-    h1: 'Gutter Cleaning Dudley — Expert Service Across the Black Country',
+    // Dec 11 2026 audit: local H1/title for the Dudley areas that rank (Sedgley, Coseley, Brierley Hill),
+    // own FAQs, a repairs section and a section per area.
+    titleTag: 'Gutter Cleaning Dudley, Sedgley & Coseley | From £100',
+    metaDescription: 'Gutter cleaning in Dudley, Sedgley, Coseley, Kingswinford & Brierley Hill from £100. Repairs from £30. No ladders, before & after photos. Call 07421 433910.',
+    h1: 'Gutter Cleaning Dudley – Sedgley, Coseley, Kingswinford & Brierley Hill',
     heroIntro:
-      "Dudley sits at the heart of the Black Country, dominated by Dudley Castle and its famous zoo on a hill that is visible for miles. The borough contains some of the most diverse housing in the West Midlands \u2014 from the Victorian back-to-backs of Netherton and Cradley Heath to the large detached homes of Pedmore and Hagley. Properties near the Dudley Canal and close to the Waterfront development experience debris from adjacent mature woodland. Stourbridge Road and the A459 corridor contain a mix of 1930s and post-war housing that benefits from our annual clean service.",
+      "Dudley borough has some of the most varied housing in the Black Country: Victorian terraces in Netherton and Cradley Heath, 1930s semis in Kingswinford and Sedgley, inter-war and post-war estates in Coseley, and big detached homes in Pedmore. We clear all of them from the ground with a high-reach vacuum, flush every downpipe and send you before & after photos.",
     whyTitle: 'Gutter Cleaning in Dudley \u2014 What Makes the Black Country Different',
     whyBody: [
       'The Dudley area sits on higher ground than much of the West Midlands, which means it catches more wind-driven rain and leaf debris than many surrounding towns. Properties along the ridge through Sedgley, Gornal and Upper Gornal are particularly exposed, and their gutters can fill with moss and debris more rapidly than lower-lying areas.',
@@ -255,57 +269,94 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
       'Ground-level vacuum system \u2014 no ladders placed against your property',
       'Reaches up to 4 storeys \u2014 homes, flats and commercial buildings',
       'Before & after photos included as standard on every job',
-      
-      'Fully insured \u2014 comprehensive public liability cover on every visit',
-      '4.9? rating from verified Google reviews',
+      'Every downpipe flushed, so water runs freely before we leave',
+      'Fully insured, and the price agreed before we start',
     ],
-    propertyTypesTitle: 'Gutter Cleaning for All Property Types in Dudley',
+    standardsTitle: 'How We Work on Dudley Homes',
+    propertyTypesTitle: 'Dudley Homes We Clean Most Often',
     propertyTypes: [
       {
-        label: 'Victorian terraces (Netherton, Cradley Heath)',
-        detail: 'Dense housing with aging gutter systems. We clear carefully and flag any repairs needed.',
+        label: 'Black Country terraces (Netherton, Cradley Heath, Quarry Bank)',
+        detail: 'Narrow gutters on old roofs, often with moss and grit from slates. Cleared from the pavement, with rear runs reached over the roof where possible.',
       },
       {
-        label: '1930s semis (Kingswinford, Sedgley)',
-        detail: 'Classic uPVC gutter runs. Moss and leaf build-up cleared thoroughly with our vacuum system.',
+        label: '1930s semis (Kingswinford, Sedgley, Gornal)',
+        detail: 'Hipped roofs and bay fronts with gutters on three sides. We clear the bay roof too, which is often missed.',
       },
       {
-        label: 'Detached homes (Pedmore, Hagley border)',
-        detail: 'Larger properties with complex rooflines. Our 4-storey reach handles all sections.',
+        label: 'Inter-war and post-war estates (Coseley, Woodsetton, Russells Hall)',
+        detail: 'uPVC gutters that are now decades old. Your photos show any sagging runs or dripping joints so you can decide on repairs.',
       },
       {
-        label: 'Modern estates (Brierley Hill Waterfront area)',
-        detail: 'Newer estates with standard uPVC guttering. Annual clean keeps systems in top condition.',
+        label: 'Detached homes (Pedmore, Kingswinford, Wall Heath)',
+        detail: 'Long runs over garages, extensions and conservatories. Often on our Premium Service, from £200.',
+      },
+      {
+        label: 'Newer homes and flats (Brierley Hill, Waterfront area)',
+        detail: 'Modern uPVC, but leaves and silt still build up. A yearly clean keeps the outlets clear.',
+      },
+    ],
+    extraSections: [
+      {
+        heading: 'Gutter Problems We Find in Dudley Homes',
+        items: [
+          { title: 'Moss sludge on hilltop roofs', text: 'Homes on the Sedgley and Gornal ridge catch more wind and rain, so moss grows fast on the roof and washes into the gutter as a thick sludge that blocks the outlets.' },
+          { title: 'Sagging uPVC on older estates', text: 'Many gutters in Coseley, Russells Hall and Woodsetton are 30–50 years old. Brackets loosen, the run dips, and water sits at the low point and fills with silt.' },
+          { title: 'Cast iron on Victorian terraces', text: 'Some Netherton and Cradley Heath terraces still have cast iron gutters. Rust and cracked joints let water down the brickwork, so we photograph any weak sections.' },
+          { title: 'Leaves on tree-lined roads', text: 'Detached homes in Pedmore and Kingswinford often sit under big garden trees. One autumn of leaf fall can block a whole run and overflow onto the patio.' },
+        ],
+      },
+      {
+        heading: 'Gutter Repairs in Dudley',
+        paragraphs: [
+          'Clearing a gutter often shows up a fault: a leaking joint, a sagging section, a loose bracket or a cracked length of cast iron. We fix these too. Gutter repairs start from £30, are priced separately, and we only go ahead if you are happy with the price.',
+          'Common repairs across Dudley borough are resealing dripping joints on older uPVC, refitting brackets so the run falls back towards the downpipe, and replacing split or rusted sections. If the whole run is past repair, new guttering is fitted from £300.',
+        ],
+        links: [
+          { label: 'Gutter repairs', href: '/gutter-repairs/' },
+          { label: 'New gutter installation', href: '/services/gutter-installation/' },
+        ],
+      },
+      {
+        heading: 'Sedgley, Coseley & Brierley Hill',
+        items: [
+          { title: 'Sedgley (DY3)', text: 'Sedgley sits high on the ridge below Sedgley Beacon, with 1930s semis and detached homes around the Bull Ring and Gospel End. Exposed roofs mean more moss, so we often recommend a spring clean as well as autumn.' },
+          { title: 'Coseley (WV14)', text: 'Coseley has many inter-war and post-war semis and terraces near the Wolverhampton border and the canal. Ageing uPVC gutters and shared downpipes between neighbours are the usual problem.' },
+          { title: 'Brierley Hill (DY5)', text: 'Brierley Hill mixes Victorian terraces off the High Street with newer homes around Merry Hill and the Waterfront. Terraces need care with tight access; newer homes mostly need leaf and silt clearing.' },
+          { title: 'Kingswinford (DY6)', text: 'Kingswinford and Wall Heath have large estates of 1930s to 1970s semis and detached homes with mature gardens. Long runs over garages and extensions are cleared on the same visit.' },
+        ],
       },
     ],
     areasTitle: 'Areas We Cover Around Dudley',
     areasInline:
-      'Brierley Hill, Halesowen, Netherton, Cradley Heath | Kingswinford, Sedgley, Coseley, Quarry Bank | Lye, Wollescote, Pedmore, Stourbridge border | Tipton border | Nearby: Birmingham, West Bromwich, Wolverhampton, Kidderminster',
-    faqsTitle: 'FAQs \u2014 Gutter Cleaning Dudley',
+      'DY1: Dudley town, Russells Hall | DY2: Netherton | DY3: Sedgley, Gornal | DY5: Brierley Hill, Quarry Bank | DY6: Kingswinford, Wall Heath | DY8–DY9: Stourbridge border, Pedmore, Lye | WV14: Coseley | Nearby: Halesowen, Cradley Heath, Tipton',
+    faqsTitle: 'Dudley Gutter Cleaning — Common Questions',
+    faqIntro: 'What Dudley customers usually ask before they book.',
+    useOwnFaqs: true,
     faqs: [
       {
         question: 'How much does gutter cleaning cost in Dudley?',
-        answer: 'WOW Gutters Ltd provides fixed quotes for all properties across DY1\u2013DY3, DY5, DY8\u2013DY9. Get yours online at wowgutters.co.uk or call 07421 433910. No hidden fees.',
+        answer: 'A 2-bed home is £100 and a 3-bed is £110, for the front and back gutters, downpipe flushing and photos. Larger detached homes in Pedmore and Kingswinford go on our Premium Service from £200. No VAT added and no call-out fee.',
       },
       {
-        question: 'Do you cover Netherton, Kingswinford and Pedmore?',
-        answer:
-          'Yes \u2014 the whole Dudley borough including Brierley Hill, Halesowen, Stourbridge border, Netherton, Cradley Heath, Kingswinford, Sedgley, Coseley, Pedmore and all surrounding areas.',
+        question: 'Do you cover Sedgley, Coseley and Brierley Hill?',
+        answer: 'Yes. We work across the whole borough, including Sedgley, Gornal, Coseley, Brierley Hill, Kingswinford, Netherton, Quarry Bank and the Stourbridge border, at the same fixed prices.',
       },
       {
-        question: 'Is there a gutter cleaning service near me in Dudley?',
-        answer:
-          'Yes \u2014 we cover all DY postcodes across the Dudley borough. Same-day availability in many areas \u2014 call 07421 433910 to check.',
+        question: 'Can you repair leaking or sagging gutters in Dudley?',
+        answer: 'Yes. Repairs start from £30: resealing joints, refitting brackets and replacing damaged sections. We show you the fault in the photos and only go ahead if you agree the price.',
       },
       {
-        question: 'Do you offer roof cleaning in Dudley?',
-        answer:
-          'Yes \u2014 professional soft-wash roof cleaning and moss removal across Dudley, Brierley Hill and Kingswinford. We often recommend combining a roof clean with a gutter clean for best value.',
+        question: 'Do you use ladders?',
+        answer: 'No. We clear gutters from the ground with a vacuum pole that reaches up to four storeys, so nothing is propped against your walls.',
+      },
+      {
+        question: 'My house is on the Sedgley ridge and the gutters fill with moss. How often should I book?',
+        answer: 'Twice a year is usually best on exposed roofs: once in late autumn after the leaves fall and once in spring, when moss washed off over winter has built up.',
       },
       {
         question: 'Do you clear downpipes too?',
-        answer:
-          'Yes \u2014 downpipe flow checks and clearing are included as standard in every gutter clean at no extra charge.',
+        answer: 'Yes. Every downpipe is flushed and checked as part of the standard price.',
       },
     ],
     geo: { latitude: 52.5126, longitude: -2.0810 },
@@ -412,10 +463,12 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   worcester: {
     slug: 'worcester',
     city: 'Worcester',
-    titleTag: 'Gutter Cleaning Worcester | From £100 | WOW Gutters Ltd',
+    // Dec 11 2026 audit: two-thirds of this page's impressions are guttering/repair searches, so the
+    // title, H1 and two new sections now cover repairs and new guttering as well as cleaning.
+    titleTag: 'Gutter Cleaning & Repairs Worcester | WR1–WR5 | From £100',
     metaDescription:
-      'Gutter cleaning and guttering repairs in Worcester (WR1–WR5) from £100. Cleared from the ground with a 4-storey vacuum, downpipes flushed, before & after photos. Call 07421 433910.',
-    h1: 'Gutter Cleaning Worcester — Covering Every WR1–WR5 Postcode',
+      'Gutter cleaning, repairs and new guttering across Worcester (WR1–WR5). Cleaning from £100, repairs from £30, before & after photos. Call 07421 433910.',
+    h1: 'Gutter Cleaning & Guttering Repairs in Worcester',
     heroIntro:
       'From Georgian townhouses near the Cathedral to family homes in Warndon Villages, we clear Worcester gutters from the ground with a high-reach vacuum. Downpipes are flushed, every job is photographed, and the price is fixed before we start.',
     whyTitle: 'Why Gutters Block So Quickly in Worcester',
@@ -453,6 +506,34 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
       {
         label: 'Riverside flats & conversions (Diglis, Severn Street, Henwick Road)',
         detail: 'Damp air from the Severn speeds up moss growth. We clear communal gutters for managing agents and residents’ associations, with photo reports for your records.',
+      },
+    ],
+    extraSections: [
+      {
+        heading: 'Guttering Repairs in Worcester',
+        paragraphs: [
+          'Leaking joints, sagging runs, holes, dents and loose brackets are the faults we find most often on Worcester homes. On older properties near the city centre and in St John’s you will also see cast iron gutters with rusted or cracked sections.',
+          'Gutter repairs start from £30. We clear the gutter first so we can see the fault properly, show it to you in the photos, and give you a fixed price before any repair is done. A dripping joint is usually resealed, a dipping run is re-bracketed so it falls back to the downpipe, and a split length is replaced.',
+        ],
+        links: [{ label: 'Gutter repairs', href: '/gutter-repairs/' }],
+      },
+      {
+        heading: 'New Guttering & Replacement in Worcester',
+        paragraphs: [
+          'If a gutter run is too far gone to repair, for example badly split uPVC or cast iron that is rusting through, we fit new guttering from £300. We match the profile and colour to the rest of the house where we can, and fit new downpipes and brackets so the whole run drains properly.',
+          'New guttering is common on 1960s–80s homes in Warndon, Dines Green and Ronkswood, where the original uPVC is now brittle, and on Victorian terraces where cast iron has failed.',
+        ],
+        links: [{ label: 'New gutter installation', href: '/services/gutter-installation/' }],
+      },
+      {
+        heading: 'Gutter Cleaning Across Worcestershire',
+        paragraphs: [
+          'As well as Worcester city, we clean gutters in the towns around it: Droitwich Spa to the north-east, Malvern to the south-west, and Pershore and the villages in between. Prices are the same fixed prices as in Worcester.',
+        ],
+        links: [
+          { label: 'Gutter cleaning Droitwich Spa', href: '/gutter-cleaning-droitwich-spa/' },
+          { label: 'Gutter cleaning Malvern', href: '/gutter-cleaning-malvern/' },
+        ],
       },
     ],
     areasTitle: 'Worcester Areas We Cover',
@@ -496,7 +577,7 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
       'Typical jobs in Worcester include clearing moss-packed gutters on riverside flats in Diglis, unblocking cast iron hoppers on Barbourne terraces, and autumn leaf clears for semis backing onto the parks in St John’s and Battenhall. Out-of-town homes in Fernhill Heath, Claines and Lower Wick are covered at the same fixed prices.',
     heroBadge: 'Worcester WR1–WR5 • Cleared from the ground',
     standardsTitle: 'Our Promise to Worcester Customers',
-    spotlightTitle: 'Recent Jobs in Worcester',
+    spotlightTitle: 'Typical Jobs in Worcester',
     priceIntro: 'Worcester homes are priced the same as everywhere we work: £100 for a 2-bed, £110 for a 3-bed and Premium from £200 for large or three-storey homes. Downpipe flushing and photos are always included.',
     whatsappIntro: 'Near the Cathedral, in St John’s or out in Warndon Villages? WhatsApp us your road and we will reply with a price and our next Worcester date.',
     faqIntro: 'Answers to the things Worcester homeowners ask us most.',
@@ -1025,10 +1106,11 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
   solihull: {
     slug: 'solihull',
     city: 'Solihull',
-    titleTag: 'Gutter Cleaning Solihull | From £100 | No Ladders',
+    // Dec 11 2026 audit: price in the H1/title, plus area and repair sections with links to the suburb pages.
+    titleTag: 'Gutter Cleaning & Guttering Solihull | From £100',
     metaDescription:
       'Gutter cleaning in Solihull from £100: Knowle & Dorridge detached homes, Shirley & Olton semis, Dickens Heath. Cleared from the ground. 07421 433910.',
-    h1: 'Gutter Cleaning Solihull — Knowle, Dorridge, Shirley & Dickens Heath',
+    h1: 'Gutter Cleaning Solihull – Fixed Prices From £100',
     heroIntro:
       'Solihull homes tend to have more gutter than most: long runs on Knowle and Dorridge detached houses, three-storey townhouses in Dickens Heath and Monkspath, and bay-fronted semis in Olton and Shirley. We clear them all from the ground with a high-reach vacuum and send you photos of every run.',
     whyTitle: 'Why Solihull Gutters Need More Attention Than You Think',
@@ -1065,6 +1147,29 @@ export const CITY_GUTTER_LANDINGS: Record<string, CityGutterLandingData> = {
       {
         label: 'Flats and maisonettes (Chelmsley Wood, Kingshurst, Smith’s Wood)',
         detail: 'Communal gutters and shared downpipes cleared for residents, landlords and managing agents.',
+      },
+    ],
+    extraSections: [
+      {
+        heading: 'Areas We Cover in Solihull',
+        paragraphs: ['Each of these areas has its own page with local prices, house types and the questions we get asked there.'],
+        items: [
+          { title: 'Knowle (B93)', text: 'Large detached homes with garage and extension gutters, under mature trees.', href: '/gutter-cleaning-knowle/' },
+          { title: 'Dorridge (B93)', text: 'Long rooflines and conservatories close to the village’s oak and beech trees.', href: '/gutter-cleaning-dorridge/' },
+          { title: 'Shirley (B90)', text: 'Interwar and 1950s semis with bay fronts, plus newer estates off the Stratford Road.', href: '/gutter-cleaning-shirley/' },
+          { title: 'Dickens Heath (B90)', text: 'Three-storey townhouses and apartments with gutters well out of ladder reach.', href: '/gutter-cleaning-dickens-heath/' },
+          { title: 'Monkspath (B90)', text: '1990s family homes and townhouses with dormers and shallow-pitch roofs.', href: '/gutter-cleaning-monkspath/' },
+        ],
+      },
+      {
+        heading: 'Guttering Repairs in Solihull',
+        paragraphs: [
+          'When we clean your gutters we also check them. If we find a leaking joint, a sagging run, a loose bracket or a cracked section, we show you in the photos and give you a fixed price to fix it. Gutter repairs start from £30, and new guttering is from £300.',
+        ],
+        links: [
+          { label: 'Gutter repairs in Solihull', href: '/gutter-repair-solihull/' },
+          { label: 'New gutter installation', href: '/services/gutter-installation/' },
+        ],
       },
     ],
     areasTitle: 'Solihull Areas We Cover',

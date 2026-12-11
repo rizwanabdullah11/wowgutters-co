@@ -181,6 +181,15 @@ export default function GutterCleaningCalculator() {
                   </div>
                 </div>
               )}
+              {/* Dec 11 2026: one clear job per price page — the calculator links to the main price list. */}
+              <p className="mt-6 text-sm text-gray-600 leading-relaxed">
+                Want the full list, including conservatory gutters (£50), fascia &amp; soffit (£90) and roof cleaning
+                (from £500)? See our{' '}
+                <Link href="/gutter-cleaning-prices/" className="font-bold underline underline-offset-2" style={{ color: colors.primary }}>
+                  gutter cleaning prices
+                </Link>
+                .
+              </p>
             </div>
           </div>
 
@@ -329,7 +338,7 @@ export default function GutterCleaningCalculator() {
               },
               {
                 q: 'Are there hidden costs?',
-                a: 'No. Quotes include labour, equipment, debris disposal, and VAT. Repairs or extra work are only done with your approval.',
+                a: 'No. Quotes include labour, equipment and debris disposal. No VAT is added. Repairs or extra work are only done with your approval.',
               },
               {
                 q: 'How long does a clean take?',

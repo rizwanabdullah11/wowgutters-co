@@ -1,3 +1,5 @@
+import { threeStoreyTownhouseGutterBlogPost } from './threeStoreyTownhouseGutterBlog';
+import { hiddenGutterSiltOutletBlogPost } from './hiddenGutterSiltOutletBlog';
 import { noSideAccessGutterCleaningBlogPost } from './noSideAccessGutterCleaningBlog';
 import { blackWhiteGreyUpvcGuttersBlogPost } from './blackWhiteGreyUpvcGuttersBlog';
 import { bayWindowPorchGuttersBlogPost } from './bayWindowPorchGuttersBlog';
@@ -105,6 +107,8 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  threeStoreyTownhouseGutterBlogPost,
+  hiddenGutterSiltOutletBlogPost,
   noSideAccessGutterCleaningBlogPost,
   blackWhiteGreyUpvcGuttersBlogPost,
   bayWindowPorchGuttersBlogPost,

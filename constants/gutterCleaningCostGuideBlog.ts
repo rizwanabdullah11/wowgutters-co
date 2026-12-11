@@ -128,6 +128,7 @@ ${ctaBox}
 <img src="${IMG_AFTER}" alt="Clean, clear gutter after a professional vacuum gutter clean" width="1670" height="942" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; margin: 24px 0;" />
 
 <h2 id="birmingham-prices" style="${h2}">Our gutter cleaning prices in Birmingham</h2>
+<p style="${p}">See our full <a href="/gutter-cleaning-prices/" style="${link}">gutter cleaning price list</a> or get an exact figure with the <a href="/gutter-cleaning-calculator/" style="${link}">gutter cleaning cost calculator</a>.</p>
 <p style="${p}">We publish fixed prices so you know the cost before we arrive:</p>
 <div style="overflow-x: auto; margin: 20px 0;">
 <table style="width: 100%; max-width: 560px; border-collapse: collapse; font-size: 0.95rem; border: 1px solid #e2e8f0;">

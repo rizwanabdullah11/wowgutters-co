@@ -27,7 +27,7 @@ export default function HomeScreen() {
       <HeroSection />
       <HomeTrustReviews />
       <TrustPriceStrip />
-      <BeforeAfterShowcase limit={4} heading="Recent jobs across Birmingham & the West Midlands" />
+      <BeforeAfterShowcase limit={6} heading="Recent Birmingham jobs" />
       <HomeServiceAreasHub />
       <ProfessionalServices />
       <HowCanWeHelp />
