@@ -273,6 +273,48 @@ export default function CityGutterCleaningPage({
         </div>
       </section>
 
+      {serviceKind === 'gutter' && data.extraSections?.length
+        ? data.extraSections.map((sec, i) => (
+            <section key={sec.heading} className={`py-14 px-4 border-t border-slate-100 ${i % 2 ? 'bg-white' : 'bg-slate-50'}`}>
+              <div className="max-w-5xl mx-auto">
+                <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-5">{sec.heading}</h2>
+                {sec.paragraphs?.map((p) => (
+                  <p key={p.slice(0, 40)} className="text-slate-700 text-lg leading-relaxed mb-4">
+                    {p}
+                  </p>
+                ))}
+                {sec.items?.length ? (
+                  <ul className="grid gap-4 md:grid-cols-2 mt-2">
+                    {sec.items.map((it) => (
+                      <li key={it.title} className="rounded-xl border border-slate-200 bg-white p-5">
+                        <h3 className="font-black text-slate-900">
+                          {it.href ? (
+                            <Link href={it.href} className="hover:text-emerald-700 hover:underline underline-offset-2">
+                              {it.title}
+                            </Link>
+                          ) : (
+                            it.title
+                          )}
+                        </h3>
+                        <p className="text-slate-600 mt-2 leading-relaxed">{it.text}</p>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {sec.links?.length ? (
+                  <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+                    {sec.links.map((l) => (
+                      <Link key={l.href} href={l.href} className="font-bold text-emerald-700 underline underline-offset-2">
+                        {l.label}
+                      </Link>
+                    ))}
+                  </p>
+                ) : null}
+              </div>
+            </section>
+          ))
+        : null}
+
       {/* Oct 31 2026: removed the 'Complete Exterior Property Solutions' block — identical on every area page (duplicate content). */}
 
       <section className="relative overflow-hidden border-t border-white/10 bg-gradient-to-r from-[#0b1634] via-[#0f2347] to-[#0b1f3f] py-20 px-4">
