@@ -1,4 +1,3 @@
-import { HERO_IMAGE_SRC, HERO_IMAGE_SRCSET } from '@/lib/heroImage';
 import { normalizeMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import HomeScreen from './home-screen/page';
@@ -85,12 +84,11 @@ const VIDEO_OBJECT_SCHEMA = {
 export default function Home() {
   return (
     <div className="min-h-screen">
-      {/* Homepage-only LCP preload (not applied site-wide) */}
+      {/* The hero preload comes from React itself (fetchPriority="high" in HeroVideo); a second one here was a duplicate. */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(VIDEO_OBJECT_SCHEMA) }}
       />
-      <link rel="preload" as="image" href={HERO_IMAGE_SRC} imageSrcSet={HERO_IMAGE_SRCSET} imageSizes="100vw" fetchPriority="high" />
       <HomeScreen />
     </div>
   );

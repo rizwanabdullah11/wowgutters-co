@@ -96,7 +96,7 @@ export default function ServiceCardsSection() {
                     {/* Demo-style service image */}
                     <div className="how-help-image-wrap">
                       <div className="how-help-image-ring" style={{ borderColor: card.accentColor }}>
-                        <img src={card.imageSrc} alt={card.imageAlt} className="how-help-service-image" />
+                        <img src={card.imageSrc} alt={card.imageAlt} className="how-help-service-image" loading="lazy" decoding="async" />
                       </div>
                     </div>
 

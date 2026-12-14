@@ -317,7 +317,6 @@ export default function SiteReviewsSection({
   showHeading = true,
   showAll = false,
   showAllLink = true,
-  summary,
 }: {
   headingId?: string;
   heading?: string;
@@ -328,8 +327,6 @@ export default function SiteReviewsSection({
   showAll?: boolean;
   /** "See all reviews" link to /reviews/ (hidden on /reviews/ itself). */
   showAllLink?: boolean;
-  /** Total and star sum of ALL reviews at build time, for pages that only get the first few. */
-  summary?: { total: number; ratingSum: number };
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const [reviews, setReviews] = useState<SiteReview[]>(initialReviews);
@@ -369,12 +366,6 @@ export default function SiteReviewsSection({
 
   const cards: Card[] = [...reviews.map(toCard), ...GOOGLE_CARDS];
   const shown = cards.slice(0, visible);
-  // Dec 11 2026 (owner request): total and average worked out from the reviews actually listed,
-  // never typed in by hand, so the figure is always true.
-  const listed = { total: cards.length, ratingSum: cards.reduce((sum, c) => sum + c.rating, 0) };
-  const stats = summary && summary.total > listed.total ? summary : listed;
-  const total = stats.total;
-  const average = total ? stats.ratingSum / total : 0;
 
   return (
     <div ref={rootRef}>
@@ -392,11 +383,6 @@ export default function SiteReviewsSection({
             <Stars rating={5} />
             <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
           </div>
-          {total > 0 ? (
-            <p className="mt-2 text-sm font-semibold text-slate-600">
-              {total} customer {total === 1 ? 'review' : 'reviews'} · {average.toFixed(1)} out of 5 average
-            </p>
-          ) : null}
         </div>
         <button
           type="button"

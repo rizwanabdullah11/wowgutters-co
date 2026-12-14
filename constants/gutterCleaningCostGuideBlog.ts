@@ -47,6 +47,7 @@ export const gutterCleaningCostGuideBlogPost: BlogPost = {
   title: 'How Much Does Gutter Cleaning Cost in the UK? 2026 Price Guide',
   excerpt:
     'UK gutter cleaning costs £75–£200. WOW Gutters charges a fixed £100 for 2-bed, £110 for 3-bed, from £200 for 4+ bed. No VAT added, photos every job.',
+  hideExcerpt: true,
   image: IMG_HERO,
   date: '2026-10-21',
   views: '0',

@@ -1266,7 +1266,7 @@ function generateSmartContent(keyword: string, slug: string): { heroTitle: strin
         heading: `Why Choose WOW Gutters Ltd for Your Property`,
         content: `Our local technicians are equipped with advanced camera inspection tools and industrial vacuums, ensuring every gutter run is completely clear and structurally sound. We offer fixed pricing with no hidden charges and same-week availability across the West Midlands.`,
         bullets: [
-          'Local, experienced team with hundreds of 5-star customer reviews',
+          'Local, experienced team rated 4.9★ on Google',
           'Prevents costly water damage, internal damp, and timber decay',
           'Free 60-second online quote with same-day and next-day booking',
           'Combined gutter, roof cleaning, and uPVC washing packages available',

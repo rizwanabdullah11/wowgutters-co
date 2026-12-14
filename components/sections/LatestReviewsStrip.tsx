@@ -22,7 +22,6 @@ export default function LatestReviewsStrip({
 }) {
   const reviews = latest.reviews as SiteReview[];
   if (reviews.length === 0) return null;
-  const average = latest.total ? latest.ratingSum / latest.total : 0;
   return (
     <section aria-labelledby={headingId} className={`py-10 md:py-14 ${className}`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -38,11 +37,6 @@ export default function LatestReviewsStrip({
               <Stars rating={5} />
               <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
             </span>
-            {latest.total > 0 ? (
-              <span className="text-sm font-semibold text-slate-600">
-                {latest.total} customer reviews · {average.toFixed(1)} out of 5 average
-              </span>
-            ) : null}
           </div>
         </div>
         <ul className="m-0 mt-6 grid list-none gap-5 p-0 md:grid-cols-3">

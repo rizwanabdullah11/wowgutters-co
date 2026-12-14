@@ -2,6 +2,8 @@ export interface BlogPost {
   id: string;
   title: string;
   excerpt: string;
+  /** Keep the excerpt as the meta description only, when it repeats the quick answer on the page. */
+  hideExcerpt?: boolean;
   image: string;
   heroVideo?: string;
   date: string;

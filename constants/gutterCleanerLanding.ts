@@ -14,7 +14,7 @@ export const GUTTER_CLEANER_LANDING: CityGutterLandingData = {
   whyBody: [
     'Not all gutter cleaners are the same. Many sole traders use ladders, work alone, carry no insurance and provide no evidence of the work carried out. A professional gutter cleaner should carry comprehensive public liability insurance, use equipment that does not damage your property, include downpipe clearance as standard, and provide photographic proof of both the before condition and the result \u2014 so you know the job has been done properly.',
     'WOW Gutters Ltd operates as a fully insured limited company with directly employed, trained engineers. We use SkyVac industrial vacuum equipment with carbon fibre poles \u2014 a ground-level system that reaches up to four storeys without ladders on walls. Every visit is documented with photographs taken from multiple angles, sent to you the same day via email or WhatsApp. Our downpipe check is included on every job: we flush and test all downpipes before leaving, and clear any blockages found at no extra charge.',
-    'Every clean includes high-volume water flow testing to ensure gutters and downpipes drain completely without obstruction. Across the West Midlands, we hold a 4.9\u2605 average rating from over 300 verified Google reviews \u2014 the result of consistent, professional work on every property we visit.',
+    'Every clean includes high-volume water flow testing to ensure gutters and downpipes drain completely without obstruction. Across the West Midlands, we are rated 4.9\u2605 on Google \u2014 the result of consistent, professional work on every property we visit.',
   ],
   guarantees: [
     'Ground-level vacuum system \u2014 no ladders against your property',

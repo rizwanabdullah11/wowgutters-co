@@ -319,9 +319,6 @@ export default function BlogDetailContent({ post, relatedPosts = [] }: BlogDetai
         </div>
       </section>
 
-      {/* Dec 11 2026: newest 3 reviews straight after the hero, on every page. */}
-      <LatestReviewsStrip />
-
       {/* Featured Image Section */}
       <section className="py-12 px-4 bg-gradient-to-b from-white to-gray-50">
         <div className="max-w-5xl mx-auto">
@@ -385,11 +382,13 @@ export default function BlogDetailContent({ post, relatedPosts = [] }: BlogDetai
               )}
 
               {/* Excerpt */}
-              <div className="mb-10 pb-8 border-b border-gray-100">
-                <p className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed text-gray-700">
-                  {post.excerpt}
-                </p>
-              </div>
+              {!post.hideExcerpt && (
+                <div className="mb-10 pb-8 border-b border-gray-100">
+                  <p className="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed text-gray-700">
+                    {post.excerpt}
+                  </p>
+                </div>
+              )}
 
               {/* Main Article Body (Headings, Content, Before/After Images, FAQs) */}
               <div className="prose prose-lg max-w-none blog-content">
@@ -670,6 +669,9 @@ export default function BlogDetailContent({ post, relatedPosts = [] }: BlogDetai
           </div>
         )}
       </section>
+
+      {/* Dec 14 2026: reviews sit after the article so the Quick Answer comes first. */}
+      <LatestReviewsStrip />
 
       {/* Related Posts Section */}
       {relatedPosts.length > 0 && (

@@ -12,6 +12,8 @@
     "lint": "eslint",
     "marketing:check": "node scripts/marketing/check-config.mjs",
     "marketing:tracking-plan": "node scripts/marketing/generate-tracking-plan.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "similarity": "node scripts/similarity.mjs",
     "upload:verify": "node scripts/verify-upload-files.mjs",
     "upload:prepare": "node scripts/prepare-clean-upload.mjs",
     "upload:ready": "npm run build && npm run upload:prepare"

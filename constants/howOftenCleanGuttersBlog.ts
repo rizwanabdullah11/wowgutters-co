@@ -39,7 +39,7 @@ export const howOftenCleanGuttersBlogPost: BlogPost = {
   seoTitle: 'How Often Should Gutters Be Cleaned in the UK?',
   title: 'How Often Should Gutters Be Cleaned in the UK?',
   excerpt:
-    'Once a year is right for most UK homes, but trees, roof type and your area can mean twice. Here is how to work out the right schedule for your house.',
+    'Most UK homes need gutters cleaned once or twice a year: late autumn, plus spring if trees are nearby. How to pick the right schedule for your house.',
   image: IMG_HERO,
   date: '2026-10-21',
   views: '0',
@@ -47,20 +47,20 @@ export const howOftenCleanGuttersBlogPost: BlogPost = {
   authorRole: 'Professional Gutter Cleaning & Repair Specialists',
   category: 'Guides',
   featured: true,
-  lastUpdated: '2026-10-21',
+  lastUpdated: '2026-12-14',
   quickAnswer:
-    'Most UK homes need their gutters cleaned once a year, ideally in late autumn (November) after the leaves have fallen. Homes near trees, with mossy roofs or with flat roofs and valley gutters often need twice a year: late autumn and spring. New-build homes with no nearby trees can sometimes go 18–24 months between cleans.',
+    'Most UK homes need their gutters cleaned once or twice a year: once in late autumn (November) after the leaves have fallen, and again in spring (April–May) if there are trees nearby. Homes with mossy roofs, flat roofs or valley gutters often need both cleans too. New-build homes with no nearby trees can sometimes go 18–24 months between cleans.',
   shortSummary: 'How Often To Clean Gutters',
   breadcrumbName: 'How Often to Clean Gutters',
   content: `
-<p style="${p}">Gutters don't come with a service light. They quietly fill with leaves, moss and silt until one heavy shower sends water over the edge and down your wall. So how often should you have them cleaned? For most UK homes the answer is <strong>once a year</strong>, but some houses need it twice and a few can wait longer. This guide explains how to work out the right schedule for yours.</p>
+<p style="${p}">Gutters don't come with a service light. They quietly fill with leaves, moss and silt until one heavy shower sends water over the edge and down your wall. So how often should you have them cleaned? For most UK homes the answer is <strong>once or twice a year</strong>: always in late autumn, and again in spring if there are trees nearby. A few homes can wait longer. This guide explains how to work out the right schedule for yours.</p>
 
 <h2 id="short-answer" style="${h2}">The short answer</h2>
 <div style="overflow-x: auto; margin: 20px 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem; border: 1px solid #e2e8f0;">
   <thead><tr><th style="${th}">Your home</th><th style="${th}">How often</th><th style="${th}">Best time</th></tr></thead>
   <tbody>
-    <tr><td style="${td}">Typical house, a few trees nearby</td><td style="${td}"><strong>Once a year</strong></td><td style="${td}">Late autumn (November)</td></tr>
+    <tr><td style="${td}">Typical house, a few trees nearby</td><td style="${td}"><strong>Once or twice a year</strong></td><td style="${td}">Late autumn (November), plus spring if leaves or seeds build up</td></tr>
     <tr><td style="${td}">Overhanging or neighbouring trees</td><td style="${td}"><strong>Twice a year</strong></td><td style="${td}">Late autumn and spring</td></tr>
     <tr><td style="${td}">Mossy concrete or clay tile roof</td><td style="${td}"><strong>Twice a year</strong></td><td style="${td}">Autumn and spring</td></tr>
     <tr><td style="${td}">Flat roof, box or valley gutters</td><td style="${td}"><strong>Twice a year</strong></td><td style="${td}">Autumn and spring</td></tr>
@@ -115,7 +115,7 @@ ${ctaBox}
 
 <h2 id="faq" style="${h2}">FAQ: How Often to Clean Gutters</h2>
 <div>
-${faq('How often should gutters be cleaned in the UK?', 'Once a year for most homes, ideally in late autumn. Homes near trees, with mossy roofs or with valley and box gutters usually need twice a year: late autumn and spring.')}
+${faq('How often should gutters be cleaned in the UK?', 'Once or twice a year for most homes: late autumn, plus spring if there are trees nearby. Homes with mossy roofs or with valley and box gutters usually need both cleans.')}
 ${faq('What month is best for gutter cleaning?', 'November is usually best, after most leaves have fallen and before winter rain and frost. A second clean in April or May suits homes near trees.')}
 ${faq('Can I leave my gutters for two years?', 'Sometimes, on newer homes with no trees nearby. Most homes build up enough leaves, moss and silt in a year to start overflowing, so annual cleaning is the safer choice.')}
 ${faq('Do gutter guards mean I never need to clean my gutters?', 'No. Guards reduce leaves but fine silt, moss and seeds still get through or sit on top, so gutters with guards still need checking and occasional cleaning.')}
