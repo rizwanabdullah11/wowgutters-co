@@ -40,7 +40,7 @@ export default function AreaRecentWork({ jobs, heading, intro }: Props) {
                   <figure key={photo.src} className="relative m-0">
                     <img
                       src={photo.src}
-                      alt={job.area ? `${photo.alt} in ${job.area}` : photo.alt}
+                      alt={job.area && !photo.alt.includes(job.area) ? `${photo.alt} in ${job.area}` : photo.alt}
                       className={`w-full object-cover ${job.landscape ? 'aspect-video' : 'aspect-[3/4]'}`}
                       loading="lazy"
                       decoding="async"

@@ -362,6 +362,21 @@ export function buildBirminghamRepairLanding(): CityGutterLandingData {
       { label: 'Large detached homes', detail: 'Sutton Coldfield, Edgbaston and Solihull detached properties — complex gutter runs inspected and repaired in a single visit.' },
       { label: 'Flats & managed blocks', detail: 'We coordinate with managing agents, provide photographic documentation, and can schedule planned maintenance programmes.' },
     ],
+    extraSections: [
+      {
+        heading: 'Areas We Cover Around Birmingham',
+        paragraphs: [
+          'We repair gutters in every Birmingham postcode and in the towns around the city. Choose your area for local details:',
+        ],
+        links: [
+          { label: 'Solihull', href: '/gutter-cleaning-solihull/' },
+          { label: 'Sutton Coldfield', href: '/gutter-cleaning-sutton-coldfield/' },
+          { label: 'West Bromwich', href: '/gutter-cleaning-west-bromwich/' },
+          { label: 'Walsall', href: '/gutter-cleaning-walsall/' },
+          { label: 'Dudley', href: '/gutter-cleaning-dudley/' },
+        ],
+      },
+    ],
     areasTitle: 'Areas We Cover Around Birmingham',
     areasInline:
       'Moseley, Harborne, Edgbaston, Kings Heath, Sutton Coldfield, Erdington, Selly Oak, Northfield, Acocks Green, Hall Green, Solihull, West Bromwich, Walsall, Wolverhampton, Dudley',

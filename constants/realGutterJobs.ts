@@ -345,6 +345,30 @@ export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
       ],
     },
   ],
+  // Dec 12 2026: owner-supplied pole-camera photos; date and time are stamped on each photo.
+  malvern: [
+    {
+      id: 'malvern-wr14-moss-debris-gutter-dec-2026',
+      title: 'Dark debris cleared from a Malvern WR14 gutter',
+      summary:
+        'This white gutter above a lean-to roof at the back of a Malvern home was lined with dark, wet debris, with moss growing on the concrete roof tiles above. We cleared it from the ground with our high-reach vacuum and checked it with the pole camera: the after photo shows the white channel clear again. Before at 10:26, after at 10:28.',
+      area: 'Malvern WR14',
+      date: '12 December 2026',
+      landscape: true,
+      photos: [
+        {
+          src: '/area-pages/malvern-page/malvern-gutter-cleaning-before-wr14.jpeg',
+          alt: 'Before gutter cleaning in Malvern WR14 – white gutter filled with dark debris below mossy concrete roof tiles',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/malvern-page/malvern-gutter-cleaning-after-wr14.jpeg',
+          alt: 'After gutter cleaning in Malvern WR14 – the same white gutter run cleared, above a lean-to roof',
+          label: 'After',
+        },
+      ],
+    },
+  ],
 };
 
 export function realGutterJobsFor(slug: string): RealGutterJob[] | undefined {
