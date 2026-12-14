@@ -1,3 +1,32 @@
+# Google reviews → Firebase (automatic, every hour)
+
+Every new review on the WOW Gutters Google Business Profile is copied to Firebase (`siteReviews`) with its name, date, stars, text and photos. The job is `.github/workflows/sync-google-reviews.yml`, which runs `scripts/sync-google-reviews.mjs`.
+
+Use the Google account that **owns the Business Profile**. It also needs Editor access to the Firebase project `wowgutters-45f56`.
+
+## Setup (one time)
+1. **Ask Google for access.** Open https://console.cloud.google.com, select project `wowgutters-45f56` and copy its **Project number**. Then fill in https://support.google.com/business/contact/api_default and choose **Application for Basic API Access**. Wait for Google's approval email before going on.
+2. **Turn on 3 APIs** in APIs & Services → Library: *Business Profile Reviews API*, *My Business Account Management API*, *My Business Business Information API*.
+3. **Set up the login screen** in APIs & Services → OAuth consent screen: type **External**, then press **Publish app** so it says "In production". If it stays on "Testing", the login stops working after 7 days.
+4. **Create the login key** in Credentials → Create credentials → OAuth client ID → **Desktop app**. Download the JSON file. Keep it outside this folder.
+5. **Log in once** on your computer and tick both permission boxes. If Google says the app is not verified, choose Advanced → continue (it is your own app).
+   ```
+   node scripts/google-reviews-login.mjs "C:/path/to/client_secret.json"
+   ```
+6. **Test without saving anything.** The existing reviews should be counted as "linked", and only reviews missing from Firebase as "added".
+   ```
+   node scripts/sync-google-reviews.mjs --dry-run
+   ```
+7. **Switch it on.** In GitHub → Settings → Secrets and variables → Actions, add the 4 values from `.env.google-reviews`: `GOOGLE_OAUTH_CLIENT_ID`, `GOOGLE_OAUTH_CLIENT_SECRET`, `GOOGLE_OAUTH_REFRESH_TOKEN`, `GOOGLE_LOCATION_ID`. Merge to `main`, then Actions → "Sync Google reviews to Firebase" → **Run workflow**.
+
+## Good to know
+- /reviews/ shows new reviews straight away. The 3-review strip on other pages changes on the next build and upload.
+- All star ratings are saved. Reviews with stars but no text are skipped.
+- To hide a review, set `approved` to `false` in Firebase. The sync never turns it back on.
+- A review deleted on Google stays in Firebase until you delete it there.
+
+---
+
 # WOW Gutters – Google reviews on the website (Next.js)
 
 The site shows real Google reviews in the HTML, so Google can read them. New reviews appear when the site rebuilds every day.
