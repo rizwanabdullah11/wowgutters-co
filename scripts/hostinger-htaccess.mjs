@@ -79,6 +79,29 @@ function fallbackFor(path) {
   return '/services/gutter-cleaning/';
 }
 
+const readJson = (file) => JSON.parse(readFileSync(join(process.cwd(), file), 'utf8'));
+
+/** Every old path that has its own 301 outside keyword-redirects.json: '/old/' → '/new/'. */
+function legacyTargets() {
+  return {
+    ...Object.fromEntries(
+      Object.entries(readJson('scripts/blog-legacy-redirects.json')).map(([from, to]) => [`/blog/${from}/`, `/blog/${to}/`])
+    ),
+    ...Object.fromEntries(
+      Object.entries(readJson('scripts/legacy-path-redirects.json')).map(([from, to]) => [`/${from}/`, to])
+    ),
+    '/services/commercial-property-gutter-maintenance/': '/services/commercial-gutter-cleaning/',
+  };
+}
+const LEGACY_TARGETS = legacyTargets();
+
+/** Old URL → old URL → page becomes old URL → page. Noindex posts stay the target: they are live. */
+function followLegacy(to) {
+  let t = to;
+  for (let i = 0; i < 6 && LEGACY_TARGETS[t]; i++) t = LEGACY_TARGETS[t];
+  return t;
+}
+
 /** Follow redirect chains and step out of noindex pages, so every 301 lands on one indexable page. */
 function resolveTarget(to, map = keywordMap()) {
   let t = to;
@@ -87,7 +110,7 @@ function resolveTarget(to, map = keywordMap()) {
     if (seen.has(t)) break;
     seen.add(t);
     const slug = t.replace(/^\/|\/$/g, '');
-    const next = map.redirects[slug] ?? map.staticPages[slug];
+    const next = map.redirects[slug] ?? map.staticPages[slug] ?? LEGACY_TARGETS[t];
     if (next && next !== t) { t = next; continue; }
     if (t !== '/' && isNoindexPolicyPath(t)) { t = fallbackFor(t); continue; }
     break;
@@ -138,7 +161,7 @@ function legacyLinkRules() {
   const paths = JSON.parse(readFileSync(join(process.cwd(), 'scripts/legacy-path-redirects.json'), 'utf8'));
   const esc = (s) => s.replace(/[.+*?^$()[\]{}|\\]/g, '\\$&');
   const blogRules = Object.entries(blog).map(
-    ([from, to]) => `  RewriteRule ^blog/${esc(from)}/?$ /blog/${to}/ [R=301,L]`
+    ([from, to]) => `  RewriteRule ^blog/${esc(from)}/?$ ${followLegacy(`/blog/${to}/`)} [R=301,L]`
   );
   const pathRules = Object.entries(paths).map(
     ([from, to]) => `  RewriteRule ^${esc(from)}/?$ ${resolveTarget(to)} [R=301,L]`
@@ -338,6 +361,8 @@ ${legacy}
 
   # Removed service area pages → 301 to the matching live page (Oct 2026: several of these
   # still ranked 8–16 in GSC, so pass that ranking on instead of returning 410 Gone).
+  # 0) Not towns: "service(s)" would match rule 1 and redirect twice (Dec 2026).
+  RewriteRule ^commercial-gutter-cleaning-(?:services|service-near-me)/?$ /services/commercial-gutter-cleaning/ [R=301,L]
   # 1) Same area exists as a gutter / roof cleaning page → send there.
   RewriteCond %{DOCUMENT_ROOT}/gutter-cleaning-$1/index.html -f
   RewriteRule ^(?:gutter-inspection|commercial-gutter-cleaning|commercial-gutter-clearing|exterior-upvc-cleaning|conservatory-cleaning|conservatory-gutter-cleaning)-([a-zA-Z0-9-]+)/?$ /gutter-cleaning-$1/ [R=301,L]

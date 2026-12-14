@@ -10,7 +10,7 @@ const {
   REQUIRED_INDEXABLE_PATHS,
   isExcludedSitemapPath,
 } = require('./sitemap-config.cjs');
-const { getLastModForPath, refreshSitemapLastmods } = require('./content-freshness.cjs');
+const { refreshSitemapLastmods } = require('./content-freshness.cjs');
 
 const SITE = 'https://wowgutters.co.uk';
 const file = path.join(process.cwd(), 'public', 'sitemap.xml');
@@ -21,26 +21,10 @@ function parsePaths(xml) {
   );
 }
 
-function buildUrlEntry(p, lastmod) {
-  const loc = `${SITE}${normalizePath(p)}`;
-  const priority =
-    p === '/'
-      ? '1'
-      : p === '/contact/' || p === '/quote/'
-        ? '0.95'
-        : p.startsWith('/gutter-cleaning-') ||
-            p.startsWith('/roof-cleaning-') ||
-            p.startsWith('/gutter-repair-')
-          ? '0.85'
-          : p === '/roof-cleaning-service-areas/'
-            ? '0.75'
-            : '0.8';
-  const changefreq = p === '/' || p === '/contact/' ? 'weekly' : 'monthly';
+// lastmod is filled in per URL by refreshSitemapLastmods() below.
+function buildUrlEntry(p) {
   return `<url>
-<loc>${loc}</loc>
-<lastmod>${lastmod}</lastmod>
-<changefreq>${changefreq}</changefreq>
-<priority>${priority}</priority>
+<loc>${SITE}${normalizePath(p)}</loc>
 </url>`;
 }
 
@@ -73,9 +57,8 @@ for (const p of mustInclude) {
   }
 }
 
-const lastmod = getLastModForPath('/');
 if (added.length > 0) {
-  const block = added.map((p) => buildUrlEntry(p, lastmod)).join('\n');
+  const block = added.map((p) => buildUrlEntry(p)).join('\n');
   if (!xml.includes('</urlset>')) {
     console.error('public/sitemap.xml missing </urlset>');
     process.exit(1);

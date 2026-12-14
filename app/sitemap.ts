@@ -2,7 +2,6 @@ import { MetadataRoute } from 'next';
 import { AREA_SLUGS, areaPath, roofAreaPath, repairAreaPath, installationAreaPath } from '@/lib/areaSlugs';
 import { blogPosts } from '@/constants/blogData';
 import { servicesData } from '@/constants/servicesData';
-import { CONTENT_LAST_UPDATED_ISO } from '@/lib/contentFreshness';
 import { getAllKeywordSlugs } from '@/lib/keywordPages';
 // Same exclusion rules as next-sitemap / post-sitemap-sync (noindex, redirected, removed pages),
 // so /sitemap.xml stays clean even if a later build step is skipped.
@@ -13,59 +12,18 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 /**
- * SEO Sitemap Configuration
- * 
- * IMPORTANT: Update these dates when content changes:
- * - lastUpdated: When area pages or main content is updated
- * - legalLastUpdated: When privacy/terms/cookie policies change
- * 
- * Priority Guidelines:
- * - 1.0: Homepage only
- * - 0.95: Conversion pages (contact, quote)
- * - 0.9: Service pages and pricing
- * - 0.85: Area/location pages
- * - 0.8: General info pages
- * - 0.7: Blog posts
- * - 0.6: Help pages
- * - 0.75: HTML roof-cleaning service-areas index (internal linking hub)
+ * URL list only. <lastmod> is added after the build by scripts/post-sitemap-sync.mjs from each
+ * page's real date (see scripts/content-freshness.cjs), so no dates are set here. No
+ * changefreq/priority either: Google ignores both.
  *
  * Excluded from sitemap (still reachable via footer; noindex + robots disallow):
  * - Legal: privacy, terms, cookies
  * - Low-value: awards, talks, work portfolio
  */
 
-const FRESH_SERVICE_ROUTES = new Set([
-  '/windows-cleaning',
-  '/services/hot-wash-cleaning',
-  '/the-gutter-gallery',
-  '/gutter-cleaning-prices',
-  '/about',
-  '/contact',
-  '/quote',
-  '/citations',
-]);
-
-function lastModForRoute(route: string, fallback: Date): Date {
-  if (FRESH_SERVICE_ROUTES.has(route)) {
-    return new Date(`${CONTENT_LAST_UPDATED_ISO}T12:00:00.000Z`);
-  }
-  const areaSlug =
-    route.match(/^\/(?:gutter|roof)-cleaning-(.+)$/)?.[1] ??
-    route.match(/^\/gutter-repair-(.+)$/)?.[1] ??
-    route.match(/^\/gutter-installation-(.+)$/)?.[1];
-  if (areaSlug) {
-    const base = new Date('2026-05-20T09:00:00.000Z');
-    const offset = [...areaSlug].reduce((n, c) => n + c.charCodeAt(0), 0) % 12;
-    base.setUTCDate(base.getUTCDate() + offset);
-    return base;
-  }
-  return fallback;
-}
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://wowgutters.co.uk';
-  const lastUpdated = new Date(`${CONTENT_LAST_UPDATED_ISO}T08:00:00.000Z`);
-  
+
   const withTrailingSlash = (route: string) => {
     if (!route) return `${baseUrl}/`;
     return route.endsWith('/') ? `${baseUrl}${route}` : `${baseUrl}${route}/`;
@@ -107,36 +65,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...servicesData.map((s) => `/services/${s.id}`),
   ];
 
-  const staticRoutes = staticPages.map((route) => {
-    let priority = 0.8;
-    let changeFreq: 'daily' | 'weekly' | 'monthly' = 'weekly';
-    
-    if (route === '') priority = 1;
-    else if (route === '/contact' || route === '/quote') priority = 0.95;
-    else if (route === '/services' || route === '/gutter-cleaning-prices') priority = 0.9;
-    else if (route === '/roof-cleaning-service-areas' || route === '/gutter-cleaning-service-areas' || route === '/gutter-repair-service-areas') {
-      priority = 0.75;
-      changeFreq = 'weekly';
-    }
-    else if (route === '/service-areas') {
-      priority = 0.9;
-      changeFreq = 'weekly';
-    }
-
-    return {
-      url: withTrailingSlash(route),
-      lastModified: lastModForRoute(route, lastUpdated),
-      changeFrequency: changeFreq,
-      priority,
-    };
-  });
-
-  const serviceRoutes = servicePages.map((route) => ({
-    url: withTrailingSlash(route),
-    lastModified: lastModForRoute(route, lastUpdated),
-    changeFrequency: 'monthly' as const,
-    priority: 0.9,
-  }));
+  const staticRoutes = staticPages.map((route) => ({ url: withTrailingSlash(route) }));
+  const serviceRoutes = servicePages.map((route) => ({ url: withTrailingSlash(route) }));
 
   // Out-of-area doorway pages to exclude from sitemap (outside West Midlands service area)
   const EXCLUDED_DOORWAY_PAGES = [
@@ -148,61 +78,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'wendover',
   ];
 
-  const areaRoutes = AREA_SLUGS.filter((slug) => !EXCLUDED_DOORWAY_PAGES.includes(slug)).flatMap((slug) => [
-    {
-      url: withTrailingSlash(areaPath(slug)),
-      lastModified: lastModForRoute(areaPath(slug), lastUpdated),
-      changeFrequency: 'monthly' as const,
-      priority: 0.85,
-    },
-    {
-      url: withTrailingSlash(roofAreaPath(slug)),
-      lastModified: lastModForRoute(roofAreaPath(slug), lastUpdated),
-      changeFrequency: 'monthly' as const,
-      priority: 0.85,
-    },
-    {
-      url: withTrailingSlash(repairAreaPath(slug)),
-      lastModified: lastModForRoute(repairAreaPath(slug), lastUpdated),
-      changeFrequency: 'monthly' as const,
-      priority: 0.85,
-    },
-    {
-      url: withTrailingSlash(installationAreaPath(slug)),
-      lastModified: lastModForRoute(installationAreaPath(slug), lastUpdated),
-      changeFrequency: 'monthly' as const,
-      priority: 0.85,
-    },
-  ]);
+  const areaRoutes = AREA_SLUGS.filter((slug) => !EXCLUDED_DOORWAY_PAGES.includes(slug)).flatMap((slug) =>
+    [areaPath(slug), roofAreaPath(slug), repairAreaPath(slug), installationAreaPath(slug)].map((route) => ({
+      url: withTrailingSlash(route),
+    })),
+  );
 
-  const keywordSlugs = getAllKeywordSlugs();
-
-  const keywordRoutes = keywordSlugs.map((slug) => ({
-    url: withTrailingSlash(`/${slug}`),
-    lastModified: lastUpdated,
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
-
-  const blogRoutes = blogPosts.map((post) => {
-    let postDate = lastUpdated;
-    if (post.date) {
-      try {
-        const parsed = new Date(post.date);
-        if (!isNaN(parsed.getTime())) {
-          postDate = parsed;
-        }
-      } catch {
-        // Use default lastUpdated
-      }
-    }
-    return {
-      url: withTrailingSlash(`/blog/${post.id}`),
-      lastModified: postDate,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    };
-  });
+  const keywordRoutes = getAllKeywordSlugs().map((slug) => ({ url: withTrailingSlash(`/${slug}`) }));
+  const blogRoutes = blogPosts.map((post) => ({ url: withTrailingSlash(`/blog/${post.id}`) }));
 
   // De-duplicate URLs (some routes can overlap if lists change)
   const all = [

@@ -32,7 +32,7 @@ export default function BlogSection() {
 
         <div className="flex items-end justify-between mb-10">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black" style={{ color: colors.text }}>
-            Latest Tips &amp; Advice
+            Latest Guides
           </h2>
           <Link
             href="/blog/"

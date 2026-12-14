@@ -3,9 +3,13 @@
  *
  *  - Blog posts: the post's own dateModified (falls back to datePublished), read from the
  *    Article/BlogPosting JSON-LD in the exported out/blog/<slug>/index.html.
+ *  - /blog/: the date of the newest post, because that is when the list last changed.
  *  - Other pages: the last git commit that touched the page's own source file
- *    (app/<route>/page.tsx, or app/page.tsx for "/").
+ *    (app/<route>/page.tsx, or app/page.tsx for "/"), skipping LAYOUT_ONLY_COMMITS.
+ *  - Pages with no file of their own (town and keyword pages drawn by app/[slug]/page.tsx)
+ *    get no <lastmod>: the template's commit date says nothing about one page's content.
  *  - No real date available → <lastmod> is omitted (never a made-up or shared date).
+ *  - Every date is written in UTC ("...Z").
  *
  * Also strips <changefreq> and <priority> (Google ignores both).
  */
@@ -18,20 +22,32 @@ const { normalizePath } = require('./sitemap-config.cjs');
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'out');
 
+/**
+ * Commits that edited many page files without changing what the pages say. Add the full hash
+ * here after a site-wide layout or code change, so it does not mark every page as updated.
+ */
+const LAYOUT_ONLY_COMMITS = new Set([
+  'e3727a11d976708341d5a99eae716e2ef89097d4', // 11 Dec 2026: reviews strip added to every page
+  'e968c74751d017ce7b0287d44eaa513b07585a96', // 14 Dec 2026: duplicate hero preload removed from app/page.tsx
+]);
+
 let gitDates = null;
-/** file (repo-relative, forward slashes) → ISO date of the latest commit touching it */
+/** file (repo-relative, forward slashes) → UTC date of the latest content commit touching it */
 function loadGitDates() {
   if (gitDates) return gitDates;
   gitDates = new Map();
   try {
-    const log = execFileSync('git', ['log', '--format=@@%cI', '--name-only', '--', 'app'], {
+    const log = execFileSync('git', ['log', '--format=@@%H %cI', '--name-only', '--', 'app'], {
       cwd: ROOT,
       encoding: 'utf8',
       maxBuffer: 256 * 1024 * 1024,
     });
     let current = null;
     for (const line of log.split(/\r?\n/)) {
-      if (line.startsWith('@@')) current = line.slice(2).trim();
+      if (line.startsWith('@@')) {
+        const [hash, date] = line.slice(2).trim().split(' ');
+        current = LAYOUT_ONLY_COMMITS.has(hash) ? null : isoDate(date);
+      }
       else if (line && current && !gitDates.has(line)) gitDates.set(line, current);
     }
   } catch {
@@ -40,9 +56,17 @@ function loadGitDates() {
   return gitDates;
 }
 
+/** Any date → UTC, e.g. 2026-12-09T15:56:18Z. Null when it is missing or not a date. */
 function isoDate(value) {
-  const d = new Date(value);
-  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+  if (!value) return null;
+  let d = new Date(value);
+  if (Number.isNaN(d.getTime())) return null;
+  // "9 December 2026" has no time zone, so JS reads it as local midnight and a UK or Pakistan
+  // build machine would shift it to another day. Read dates without a time as UTC.
+  if (!/\d:\d/.test(String(value)) && !/^\d{4}-\d{2}-\d{2}$/.test(String(value))) {
+    d = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  }
+  return d.toISOString().replace(/\.\d{3}Z$/, 'Z');
 }
 
 function collectNodes(data, acc = []) {
@@ -78,18 +102,22 @@ function pageLastMod(norm) {
   const candidates = route
     ? [`app/${route}/page.tsx`, `app/${route}/page.ts`, `app/${route}/layout.tsx`]
     : ['app/page.tsx'];
-  // Single-segment pages with no folder of their own (e.g. /gutter-cleaning-dudley/,
-  // /roof-cleaning-dudley/, /downpipe-unblocking/) are rendered by app/[slug]/page.tsx —
-  // use that template's last commit date.
-  if (route && !route.includes('/')) candidates.push('app/[slug]/page.tsx');
   for (const file of candidates) {
     if (dates.has(file)) return dates.get(file);
   }
   return null;
 }
 
+/** Newest post date (ISO strings sort by time). */
+function newestBlogLastMod() {
+  const dir = path.join(OUT, 'blog');
+  if (!fs.existsSync(dir)) return null;
+  return fs.readdirSync(dir).map((slug) => blogLastMod(`/blog/${slug}/`)).filter(Boolean).sort().pop() ?? null;
+}
+
 function getLastModForPath(p) {
   const norm = normalizePath(p);
+  if (norm === '/blog/') return newestBlogLastMod() ?? pageLastMod(norm);
   if (/^\/blog\/[^/]+\/$/.test(norm)) return blogLastMod(norm);
   return pageLastMod(norm);
 }

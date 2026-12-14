@@ -52,6 +52,10 @@ if (!fs.existsSync(sitemapPath)) {
   if (unique.size < 5) {
     errors.push(`sitemap: expected varied lastmod dates, got ${unique.size} unique value(s)`);
   }
+  const notUtc = lastmods.filter((d) => !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(d));
+  if (notUtc.length) errors.push(`sitemap: ${notUtc.length} lastmod value(s) not in UTC, e.g. ${notUtc[0]}`);
+  const future = lastmods.filter((d) => new Date(d).getTime() > Date.now());
+  if (future.length) errors.push(`sitemap: ${future.length} lastmod value(s) in the future, e.g. ${future[0]}`);
   const windowsBlock = xml.match(/<loc>https:\/\/wowgutters\.co\.uk\/windows-cleaning\/<\/loc>[\s\S]*?<\/url>/);
   if (!windowsBlock || !/<lastmod>\d{4}-\d{2}-\d{2}T/.test(windowsBlock[0])) {
     errors.push('sitemap: windows-cleaning should carry a real lastmod (git date of its page)');

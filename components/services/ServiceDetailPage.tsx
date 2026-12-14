@@ -755,6 +755,10 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
                 <Link href="/roof-cleaning-birmingham/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                   roof cleaning in Birmingham
                 </Link>
+                {' '}or{' '}
+                <Link href="/roof-cleaning-loughborough/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
+                  roof cleaning in Loughborough
+                </Link>
                 , combine with{' '}
                 <Link href="/services/gutter-cleaning/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                   gutter cleaning
