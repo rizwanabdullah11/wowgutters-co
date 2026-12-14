@@ -103,6 +103,35 @@ export async function fetchApprovedSiteReviews(limit = 1000): Promise<SiteReview
   }
 }
 
+let countMemo: Promise<number | null> | null = null;
+/** How many Google reviews are saved and visible, star-only ones included (one request per page view). */
+export function fetchGoogleReviewCount(): Promise<number | null> {
+  if (!siteReviewsEnabled) return Promise.resolve(null);
+  const equals = (fieldPath: string, value: object) => ({ fieldFilter: { field: { fieldPath }, op: 'EQUAL', value } });
+  countMemo ??= fetch(`${BASE}:runAggregationQuery?key=${API_KEY}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      structuredAggregationQuery: {
+        aggregations: [{ alias: 'total', count: {} }],
+        structuredQuery: {
+          from: [{ collectionId: COLLECTION }],
+          where: {
+            compositeFilter: {
+              op: 'AND',
+              filters: [equals('approved', { booleanValue: true }), equals('source', { stringValue: 'google' })],
+            },
+          },
+        },
+      },
+    }),
+  })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((rows) => Number(rows?.[0]?.result?.aggregateFields?.total?.integerValue) || null)
+    .catch(() => null);
+  return countMemo;
+}
+
 let buildMemo: Promise<SiteReview[]> | null = null;
 /** For server components at build time: one Firestore request per build, shared by every page. */
 export function getSiteReviewsForBuild(): Promise<SiteReview[]> {

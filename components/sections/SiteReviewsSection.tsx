@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { Plus, X, Star, MessageSquareQuote, ArrowRight, ImagePlus, Loader2, ChevronLeft, ChevronRight, UploadCloud, ShieldCheck } from 'lucide-react';
+import GoogleReviewCount from '@/components/sections/GoogleReviewCount';
 import { compressImage } from '@/lib/compressImage';
 import { FEATURED_GOOGLE_REVIEWS } from '@/constants/googleReviewsData';
 import {
@@ -22,7 +23,7 @@ import {
  * - initialReviews come from Firebase at build time (components/sections/CustomerReviews.tsx),
  *   so the text is in the static HTML for Google. The browser then loads the newest list.
  * - Real Google reviews copied into constants/googleReviewsData.ts are shown too.
- * No review count and no Review schema (brand rule, lib/reviewSchema.ts).
+ * The Google review count is live (GoogleReviewCount). No Review schema (brand rule, lib/reviewSchema.ts).
  */
 
 type Card = {
@@ -381,7 +382,7 @@ export default function SiteReviewsSection({
           ) : null}
           <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
             <Stars rating={5} />
-            <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
+            <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google<GoogleReviewCount /></span>
           </div>
         </div>
         <button

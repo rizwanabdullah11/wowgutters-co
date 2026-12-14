@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { ReviewCardFromReview, Stars, WriteReviewButton } from '@/components/sections/SiteReviewsSection';
+import GoogleReviewCount from '@/components/sections/GoogleReviewCount';
 import latest from '@/constants/latestReviews.generated.json';
 import type { SiteReview } from '@/lib/siteReviews';
 
@@ -35,7 +36,7 @@ export default function LatestReviewsStrip({
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
               <Stars rating={5} />
-              <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
+              <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google<GoogleReviewCount /></span>
             </span>
           </div>
         </div>
