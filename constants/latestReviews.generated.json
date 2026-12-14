@@ -1,7 +1,29 @@
 {
-  "total": 164,
-  "ratingSum": 804,
+  "total": 153,
+  "ratingSum": 752,
   "reviews": [
+    {
+      "id": "google-20261212-max-s",
+      "name": "Max S",
+      "area": "",
+      "rating": 5,
+      "text": "Excellent service , left gutters very clean , very reasonabl price . Definetly recommend.",
+      "createdAt": "2026-12-12T13:06:42Z",
+      "beforePhotoIds": [],
+      "afterPhotoIds": [],
+      "photoIds": []
+    },
+    {
+      "id": "google-20261212-michael-biddlestone",
+      "name": "Michael Biddlestone",
+      "area": "",
+      "rating": 5,
+      "text": "Great service highly recommend",
+      "createdAt": "2026-12-12T11:47:11Z",
+      "beforePhotoIds": [],
+      "afterPhotoIds": [],
+      "photoIds": []
+    },
     {
       "id": "google-20261207-richard-brooks",
       "name": "Richard Brooks",
@@ -17,32 +39,6 @@
         "google-20261207-richard-brooks-3",
         "google-20261207-richard-brooks-4"
       ]
-    },
-    {
-      "id": "google-20261205-sian-bagci",
-      "name": "Sian Bagci",
-      "area": "",
-      "rating": 5,
-      "text": "Excellent service from initial enquiry to end result. Will def re-book from now so we don’t get into this same mess! Really happy with all aspects. Helpful and friendly. 👍🏻",
-      "createdAt": "2026-12-05T12:00:00Z",
-      "beforePhotoIds": [],
-      "afterPhotoIds": [],
-      "photoIds": [
-        "google-20261205-sian-bagci-1",
-        "google-20261205-sian-bagci-2",
-        "google-20261205-sian-bagci-3"
-      ]
-    },
-    {
-      "id": "google-20261204-james-cooper",
-      "name": "James Cooper",
-      "area": "",
-      "rating": 5,
-      "text": "Excellent work by the 2 gentlemen today who cleaned out the gutters, replaced some faulty guttering and fitted new facias. Would definitely recommend and use the company again.",
-      "createdAt": "2026-12-04T12:00:00Z",
-      "beforePhotoIds": [],
-      "afterPhotoIds": [],
-      "photoIds": []
     }
   ]
 }

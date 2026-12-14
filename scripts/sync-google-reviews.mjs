@@ -8,10 +8,12 @@
  *   node scripts/sync-google-reviews.mjs            save new and edited reviews
  *   node scripts/sync-google-reviews.mjs --dry-run  only show what would change
  *
- * - The 164 reviews imported by hand on Dec 10 are matched by name and text (or date), never added twice.
+ * - Reviews added by hand before this sync existed are matched by name and text (or date), never added twice.
  * - A review hidden in Firebase (approved = false) stays hidden.
- * - Every star rating is saved. Star-only reviews (no text) are skipped: the site needs text.
- * - Reviews deleted on Google are not deleted here.
+ * - Every star rating is saved. Star-only reviews (no text) are saved too, so Firebase has the same
+ *   number of reviews as Google, but the website only shows reviews with text.
+ * - A review that is no longer on Google is hidden here (approved = false, removedFromGoogle = true),
+ *   not deleted, and shown again if Google brings it back.
  */
 import fs from 'node:fs';
 
@@ -20,6 +22,8 @@ const LOCAL_ENV = '.env.google-reviews';
 const MAX_PHOTOS = 15; // lib/siteReviews.ts reads up to 15 per review
 /** The owner's own account: not a customer review. */
 const OWNER_NAMES = ['rizwan abdullah'];
+/** More than this missing from Google in one run looks like a Google fault: hide nothing and fail. */
+const MAX_HIDDEN_PER_RUN = 10;
 
 function env(name) {
   if (process.env[name]) return process.env[name].trim();
@@ -79,6 +83,8 @@ async function savedReviews(headers) {
       source: f.source?.stringValue ?? '',
       googleReviewId: f.googleReviewId?.stringValue ?? '',
       googleUpdateTime: f.googleUpdateTime?.stringValue ?? '',
+      approved: f.approved?.booleanValue ?? false,
+      removedFromGoogle: f.removedFromGoogle?.booleanValue ?? false,
       name: f.name?.stringValue ?? '',
       text: f.text?.stringValue ?? '',
       createdAt: f.createdAt?.timestampValue ?? '',
@@ -194,7 +200,8 @@ async function main() {
   };
   const [google, saved] = await Promise.all([googleReviews(headers), savedReviews(headers)]);
   const byGoogleId = new Map(saved.filter((s) => s.googleReviewId).map((s) => [s.googleReviewId, s]));
-  const count = { added: 0, linked: 0, updated: 0, skipped: 0, failed: 0 };
+  const count = { added: 0, linked: 0, updated: 0, hidden: 0, shownAgain: 0, skipped: 0, failed: 0 };
+  const onGoogle = new Set(); // Firebase ids of saved reviews that are still on Google
 
   for (const r of google) {
     const review = {
@@ -207,17 +214,24 @@ async function main() {
       photos: r.reviewMediaItems,
     };
     const validRating = Number.isInteger(review.rating) && review.rating >= 1 && review.rating <= 5;
-    if (!review.googleId || !review.text || !validRating || OWNER_NAMES.includes(review.name.toLowerCase())) {
+    if (!review.googleId || !validRating || OWNER_NAMES.includes(review.name.toLowerCase())) {
       count.skipped++;
       continue;
     }
     try {
       const known = byGoogleId.get(review.googleId);
       if (known) {
+        onGoogle.add(known.id);
+        if (known.removedFromGoogle) {
+          console.log(`back on Google: ${review.name}`);
+          if (!DRY) await updateReview(known.id, { approved: { booleanValue: true }, removedFromGoogle: { booleanValue: false } }, headers);
+          count.shownAgain++;
+        }
         if (known.googleUpdateTime === review.updateTime) continue;
         console.log(`edited on Google: ${review.name}`);
         if (!DRY) {
           await updateReview(known.id, {
+            name: { stringValue: review.name },
             text: { stringValue: review.text },
             rating: { integerValue: String(review.rating) },
             googleUpdateTime: { stringValue: review.updateTime },
@@ -228,6 +242,7 @@ async function main() {
       }
       const imported = findImported(saved, review);
       if (imported) {
+        onGoogle.add(imported.id);
         if (!DRY) {
           await updateReview(imported.id, {
             googleReviewId: { stringValue: review.googleId },
@@ -247,6 +262,21 @@ async function main() {
     } catch (err) {
       count.failed++;
       console.error(`${review.name}: ${err.message}`);
+    }
+  }
+
+  // Only after every Google review was handled without an error.
+  const gone = saved.filter((s) => s.source === 'google' && s.approved && !onGoogle.has(s.id));
+  if (gone.length && count.failed === 0) {
+    if (gone.length > MAX_HIDDEN_PER_RUN) {
+      count.failed++;
+      console.error(`${gone.length} saved reviews are missing from Google, which looks wrong. None were hidden. Check the Google profile.`);
+    } else {
+      for (const s of gone) {
+        console.log(`no longer on Google, hidden: ${s.name}`);
+        if (!DRY) await updateReview(s.id, { approved: { booleanValue: false }, removedFromGoogle: { booleanValue: true } }, headers);
+        count.hidden++;
+      }
     }
   }
   console.log(`${DRY ? 'DRY RUN, nothing saved. ' : ''}Google: ${google.length} reviews.`, JSON.stringify(count));

@@ -21,9 +21,9 @@ Use the Google account that **owns the Business Profile**. It also needs Editor 
 
 ## Good to know
 - /reviews/ shows new reviews straight away. The 3-review strip on other pages changes on the next build and upload.
-- All star ratings are saved. Reviews with stars but no text are skipped.
+- All star ratings are saved. Reviews with stars but no text are saved too, so Firebase has the same number as Google, but the website only shows reviews with text.
 - To hide a review, set `approved` to `false` in Firebase. The sync never turns it back on.
-- A review deleted on Google stays in Firebase until you delete it there.
+- A review that is removed from Google is hidden on the website (approved = false) and kept in Firebase. If more than 10 disappear at once, nothing is hidden and the job fails so you can check.
 
 ---
 

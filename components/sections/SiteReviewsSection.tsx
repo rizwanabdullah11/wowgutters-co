@@ -59,9 +59,9 @@ function avatarColour(name: string): string {
   return AVATAR_COLOURS[h % AVATAR_COLOURS.length];
 }
 
-function formatMonth(iso: string): string {
+function formatReviewDate(iso: string): string {
   const d = new Date(iso);
-  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/London' });
 }
 
 export function Stars({ rating, size = 'h-4 w-4' }: { rating: number; size?: string }) {
@@ -269,7 +269,7 @@ export function ReviewCard({ card }: { card: Card }) {
           <p className="truncate font-bold text-slate-900">{card.name}</p>
           <p className="truncate text-xs text-slate-500">
             {card.area ? `${card.area} · ` : ''}
-            {card.date ? <time dateTime={card.date}>{formatMonth(card.date)}</time> : null}
+            {card.date ? <time dateTime={card.date}>{formatReviewDate(card.date)}</time> : null}
           </p>
         </div>
       </div>
