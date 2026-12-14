@@ -31,5 +31,5 @@ export default function GoogleReviewCount() {
     };
   }, []);
 
-  return <span ref={ref}>{count > 0 ? ` · ${count} reviews` : ''}</span>;
+  return <span ref={ref}>{count > 0 ? <> <span className="whitespace-nowrap">· {count} reviews</span></> : null}</span>;
 }

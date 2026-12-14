@@ -380,9 +380,9 @@ export default function SiteReviewsSection({
               </h2>
             </>
           ) : null}
-          <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
+          <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-2 ring-1 sm:gap-2 sm:px-4 ring-amber-200">
             <Stars rating={5} />
-            <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google<GoogleReviewCount /></span>
+            <span className="text-[13px] font-bold text-slate-800 sm:text-sm">Rated 4.9★ on Google<GoogleReviewCount /></span>
           </div>
         </div>
         <button
@@ -400,7 +400,7 @@ export default function SiteReviewsSection({
 
       {cards.length > 0 ? (
         <>
-          <ul className="m-0 mt-8 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="m-0 mt-8 grid list-none grid-cols-1 gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {shown.map((c) => (
               <ReviewCard key={c.key} card={c} />
             ))}

@@ -34,13 +34,13 @@ export default function LatestReviewsStrip({
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-2 ring-1 sm:gap-2 sm:px-4 ring-amber-200">
               <Stars rating={5} />
-              <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google<GoogleReviewCount /></span>
+              <span className="text-[13px] font-bold text-slate-800 sm:text-sm">Rated 4.9★ on Google<GoogleReviewCount /></span>
             </span>
           </div>
         </div>
-        <ul className="m-0 mt-6 grid list-none gap-5 p-0 md:grid-cols-3">
+        <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-5 p-0 md:grid-cols-3">
           {reviews.map((r) => (
             <ReviewCardFromReview key={r.id} review={r} />
           ))}
