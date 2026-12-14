@@ -87,7 +87,7 @@ export default function HeroVideo({
         width={1600}
         height={900}
         fetchPriority="high"
-        decoding="async"
+        decoding="sync"
         className={className}
         style={FILL}
       />

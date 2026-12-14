@@ -1,3 +1,4 @@
+import { loftExtensionDormerGutterBlogPost } from './loftExtensionDormerGutterBlog';
 import { threeStoreyTownhouseGutterBlogPost } from './threeStoreyTownhouseGutterBlog';
 import { hiddenGutterSiltOutletBlogPost } from './hiddenGutterSiltOutletBlog';
 import { noSideAccessGutterCleaningBlogPost } from './noSideAccessGutterCleaningBlog';
@@ -107,6 +108,7 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  loftExtensionDormerGutterBlogPost,
   threeStoreyTownhouseGutterBlogPost,
   hiddenGutterSiltOutletBlogPost,
   noSideAccessGutterCleaningBlogPost,

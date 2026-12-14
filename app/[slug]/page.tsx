@@ -130,7 +130,7 @@ function buildGutterMetadata(areaSlug: string): Metadata {
       canonicalPath: areaPath(areaSlug),
       ogImagePath: `/og/${areaSlug}.jpg`,
       // Nov 2026: keep the price / "No Ladders" hooks on these town titles instead of cutting them.
-      keepTitleSegments: areaSlug === 'walsall' || areaSlug === 'solihull',
+      keepTitleSegments: ['walsall', 'solihull', 'worcester', 'dudley'].includes(areaSlug),
     });
   }
 

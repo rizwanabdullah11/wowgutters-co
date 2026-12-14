@@ -1,6 +1,6 @@
 /**
- * Dec 11 2026: saves the newest 3 website reviews (Firebase "siteReviews") plus the total count and
- * star sum to constants/latestReviews.generated.json. components/sections/LatestReviewsStrip.tsx
+ * Dec 11 2026: saves the newest 3 website reviews (Firebase "siteReviews") plus the number of
+ * Google reviews to constants/latestReviews.generated.json. components/sections/LatestReviewsStrip.tsx
  * imports that file, so the reviews strip under every hero is in the static HTML, including pages
  * that are client components. If Firebase cannot be reached, the existing file is kept.
  */
@@ -35,8 +35,10 @@ try {
     }),
   });
   if (!res.ok) throw new Error(`Firestore ${res.status}`);
-  const all = (await res.json())
-    .filter((r) => r.document)
+  const docs = (await res.json()).filter((r) => r.document);
+  // Star-only Google reviews count too, so the number matches the Google listing.
+  const googleTotal = docs.filter((r) => r.document.fields?.source?.stringValue === 'google').length;
+  const all = docs
     .map(({ document: d }) => {
       const f = d.fields || {};
       return {
@@ -53,10 +55,10 @@ try {
     })
     .filter((r) => r.text && r.rating >= 1 && r.rating <= 5)
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
-  const data = { total: all.length, ratingSum: all.reduce((s, r) => s + r.rating, 0), reviews: all.slice(0, 3) };
+  const data = { googleTotal, reviews: all.slice(0, 3) };
   fs.writeFileSync(OUT, JSON.stringify(data, null, 2) + '\n');
-  console.log(`generate-latest-reviews: ${data.total} reviews, newest: ${data.reviews.map((r) => r.name).join(', ')}`);
+  console.log(`generate-latest-reviews: ${googleTotal} Google reviews, ${all.length} with text, newest: ${data.reviews.map((r) => r.name).join(', ')}`);
 } catch (err) {
-  if (!fs.existsSync(OUT)) fs.writeFileSync(OUT, JSON.stringify({ total: 0, ratingSum: 0, reviews: [] }, null, 2) + '\n');
+  if (!fs.existsSync(OUT)) fs.writeFileSync(OUT, JSON.stringify({ googleTotal: 0, reviews: [] }, null, 2) + '\n');
   console.warn(`generate-latest-reviews: kept existing file (${err.message})`);
 }

@@ -9,6 +9,14 @@ import Link from 'next/link';
 import { GUTTER_PRICING, formatGbp } from '@/constants/gutterPricing';
 
 import LatestReviewsStrip from '@/components/sections/LatestReviewsStrip';
+const PRICE_AREAS = [
+  { label: 'Solihull gutter cleaning', href: '/gutter-cleaning-solihull/' },
+  { label: 'Walsall', href: '/gutter-cleaning-walsall/' },
+  { label: 'Dudley', href: '/gutter-cleaning-dudley/' },
+  { label: 'Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
+  { label: 'Coventry', href: '/gutter-cleaning-coventry/' },
+];
+
 export default function GutterCleaningPrices() {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -467,6 +475,19 @@ export default function GutterCleaningPrices() {
               </tbody>
             </table>
           </div>
+
+          {/* Dec 12 2026: same fixed prices in every town; Solihull is the priority area. */}
+          <p className="text-center text-lg text-slate-600 leading-relaxed">
+            The same fixed prices apply across the West Midlands:{' '}
+            {PRICE_AREAS.map((a, i) => (
+              <span key={a.href}>
+                {i > 0 ? ' · ' : ''}
+                <Link href={a.href} className="font-bold text-emerald-700 underline underline-offset-2">
+                  {a.label}
+                </Link>
+              </span>
+            ))}
+          </p>
         </div>
       </section>
 

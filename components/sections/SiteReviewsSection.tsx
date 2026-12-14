@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { Plus, X, Star, MessageSquareQuote, ArrowRight, ImagePlus, Loader2, ChevronLeft, ChevronRight, UploadCloud, ShieldCheck } from 'lucide-react';
+import GoogleReviewCount from '@/components/sections/GoogleReviewCount';
 import { compressImage } from '@/lib/compressImage';
 import { FEATURED_GOOGLE_REVIEWS } from '@/constants/googleReviewsData';
 import {
@@ -22,7 +23,7 @@ import {
  * - initialReviews come from Firebase at build time (components/sections/CustomerReviews.tsx),
  *   so the text is in the static HTML for Google. The browser then loads the newest list.
  * - Real Google reviews copied into constants/googleReviewsData.ts are shown too.
- * No review count and no Review schema (brand rule, lib/reviewSchema.ts).
+ * The Google review count is live (GoogleReviewCount). No Review schema (brand rule, lib/reviewSchema.ts).
  */
 
 type Card = {
@@ -59,9 +60,9 @@ function avatarColour(name: string): string {
   return AVATAR_COLOURS[h % AVATAR_COLOURS.length];
 }
 
-function formatMonth(iso: string): string {
+function formatReviewDate(iso: string): string {
   const d = new Date(iso);
-  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/London' });
 }
 
 export function Stars({ rating, size = 'h-4 w-4' }: { rating: number; size?: string }) {
@@ -269,7 +270,7 @@ export function ReviewCard({ card }: { card: Card }) {
           <p className="truncate font-bold text-slate-900">{card.name}</p>
           <p className="truncate text-xs text-slate-500">
             {card.area ? `${card.area} · ` : ''}
-            {card.date ? <time dateTime={card.date}>{formatMonth(card.date)}</time> : null}
+            {card.date ? <time dateTime={card.date}>{formatReviewDate(card.date)}</time> : null}
           </p>
         </div>
       </div>
@@ -317,7 +318,6 @@ export default function SiteReviewsSection({
   showHeading = true,
   showAll = false,
   showAllLink = true,
-  summary,
 }: {
   headingId?: string;
   heading?: string;
@@ -328,8 +328,6 @@ export default function SiteReviewsSection({
   showAll?: boolean;
   /** "See all reviews" link to /reviews/ (hidden on /reviews/ itself). */
   showAllLink?: boolean;
-  /** Total and star sum of ALL reviews at build time, for pages that only get the first few. */
-  summary?: { total: number; ratingSum: number };
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const [reviews, setReviews] = useState<SiteReview[]>(initialReviews);
@@ -369,12 +367,6 @@ export default function SiteReviewsSection({
 
   const cards: Card[] = [...reviews.map(toCard), ...GOOGLE_CARDS];
   const shown = cards.slice(0, visible);
-  // Dec 11 2026 (owner request): total and average worked out from the reviews actually listed,
-  // never typed in by hand, so the figure is always true.
-  const listed = { total: cards.length, ratingSum: cards.reduce((sum, c) => sum + c.rating, 0) };
-  const stats = summary && summary.total > listed.total ? summary : listed;
-  const total = stats.total;
-  const average = total ? stats.ratingSum / total : 0;
 
   return (
     <div ref={rootRef}>
@@ -388,15 +380,10 @@ export default function SiteReviewsSection({
               </h2>
             </>
           ) : null}
-          <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
+          <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-2 ring-1 sm:gap-2 sm:px-4 ring-amber-200">
             <Stars rating={5} />
-            <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
+            <span className="text-[13px] font-bold text-slate-800 sm:text-sm">Rated 4.9★ on Google<GoogleReviewCount /></span>
           </div>
-          {total > 0 ? (
-            <p className="mt-2 text-sm font-semibold text-slate-600">
-              {total} customer {total === 1 ? 'review' : 'reviews'} · {average.toFixed(1)} out of 5 average
-            </p>
-          ) : null}
         </div>
         <button
           type="button"
@@ -413,7 +400,7 @@ export default function SiteReviewsSection({
 
       {cards.length > 0 ? (
         <>
-          <ul className="m-0 mt-8 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="m-0 mt-8 grid list-none grid-cols-1 gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {shown.map((c) => (
               <ReviewCard key={c.key} card={c} />
             ))}

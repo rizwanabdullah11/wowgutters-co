@@ -259,7 +259,7 @@ ${ctaBox}
 
 <p>WOW Gutters Ltd uses an industrial-grade SkyVac gutter vacuum system that reaches up to four storeys from ground level. There are no ladders on your property. No tiles disturbed. No fascia boards stressed. Our operatives work entirely from the ground, using carbon-fibre poles and camera inspection heads to clear and check every section of your gutter system. Every job \u2014 without exception \u2014 includes before and after photographs so you have documented evidence of the condition found and the work completed.</p>
 
-<p>This is how professional gutter maintenance works. It\u2019s also why, across more than 4,900 verified customer reviews at 4.9 stars, our customers keep coming back every season.</p>
+<p>This is how professional gutter maintenance works. It\u2019s also why we are rated 4.9★ on Google and our customers keep coming back every season.</p>
 
 <p><strong>Call WOW Gutters Ltd:</strong> <a href="tel:07421433910" style="font-weight: 700; color: #047857; text-decoration: none;">07421 433910</a><br/>
 <strong>Email:</strong> <a href="mailto:support@wowgutters.co.uk" style="font-weight: 700; color: #047857; text-decoration: none;">support@wowgutters.co.uk</a><br/>
@@ -303,7 +303,7 @@ ${ctaBox}
 
 <p>Don\u2019t wait for the drip. The best time to clear your gutters is before there\u2019s a problem \u2014 not after one has announced itself through a damp patch on the ceiling or a stained fascia board.</p>
 
-<p>WOW Gutters Ltd serves homeowners, landlords, and commercial property owners across Birmingham and the West Midlands with professional gutter cleaning, gutter clearing, downpipe unblocking, and roof cleaning. Every job is completed from the ground using our industrial vacuum system. Every job includes before and after photographs. And every job is backed by over 4,900 verified five-star reviews from customers across the region.</p>
+<p>WOW Gutters Ltd serves homeowners, landlords, and commercial property owners across Birmingham and the West Midlands with professional gutter cleaning, gutter clearing, downpipe unblocking, and roof cleaning. Every job is completed from the ground using our industrial vacuum system. Every job includes before and after photographs. We are fully insured and rated 4.9★ on Google.</p>
 
 <p><strong>Call now:</strong> <a href="tel:07421433910" style="font-weight: 700; color: #047857; text-decoration: none;">07421 433910</a><br/>
 <strong>Email:</strong> <a href="mailto:support@wowgutters.co.uk" style="font-weight: 700; color: #047857; text-decoration: none;">support@wowgutters.co.uk</a><br/>

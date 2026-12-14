@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { ReviewCardFromReview, Stars, WriteReviewButton } from '@/components/sections/SiteReviewsSection';
+import GoogleReviewCount from '@/components/sections/GoogleReviewCount';
 import latest from '@/constants/latestReviews.generated.json';
 import type { SiteReview } from '@/lib/siteReviews';
 
@@ -22,7 +23,6 @@ export default function LatestReviewsStrip({
 }) {
   const reviews = latest.reviews as SiteReview[];
   if (reviews.length === 0) return null;
-  const average = latest.total ? latest.ratingSum / latest.total : 0;
   return (
     <section aria-labelledby={headingId} className={`py-10 md:py-14 ${className}`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -34,18 +34,13 @@ export default function LatestReviewsStrip({
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-4 py-2 ring-1 ring-amber-200">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-2 ring-1 sm:gap-2 sm:px-4 ring-amber-200">
               <Stars rating={5} />
-              <span className="text-sm font-bold text-slate-800">Rated 4.9★ on Google</span>
+              <span className="text-[13px] font-bold text-slate-800 sm:text-sm">Rated 4.9★ on Google<GoogleReviewCount /></span>
             </span>
-            {latest.total > 0 ? (
-              <span className="text-sm font-semibold text-slate-600">
-                {latest.total} customer reviews · {average.toFixed(1)} out of 5 average
-              </span>
-            ) : null}
           </div>
         </div>
-        <ul className="m-0 mt-6 grid list-none gap-5 p-0 md:grid-cols-3">
+        <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-5 p-0 md:grid-cols-3">
           {reviews.map((r) => (
             <ReviewCardFromReview key={r.id} review={r} />
           ))}

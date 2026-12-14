@@ -273,7 +273,7 @@ export default function CityGutterCleaningPage({
         </div>
       </section>
 
-      {serviceKind === 'gutter' && data.extraSections?.length
+      {(serviceKind === 'gutter' || (serviceKind === 'repair' && data.slug === 'birmingham')) && data.extraSections?.length
         ? data.extraSections.map((sec, i) => (
             <section key={sec.heading} className={`py-14 px-4 border-t border-slate-100 ${i % 2 ? 'bg-white' : 'bg-slate-50'}`}>
               <div className="max-w-5xl mx-auto">

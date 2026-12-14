@@ -16,7 +16,7 @@ export const HOMEPAGE_FAQS: HomepageFaq[] = [
   {
     question: 'How often should gutters be cleaned in the UK?',
     answer:
-      'Most UK homes need their gutters cleaned once a year, ideally in late October or November after the leaves have fallen. Homes near tall trees, parks or woodland should book a second clean in April or May. Water spilling over the edge, plants in the gutter or damp patches on walls mean a clean is overdue.',
+      'Most UK homes need their gutters cleaned once or twice a year: late October or November after the leaves have fallen, plus April or May for homes near trees. Homes near tall trees, parks or woodland should book a second clean in April or May. Water spilling over the edge, plants in the gutter or damp patches on walls mean a clean is overdue.',
   },
   {
     question: 'Can gutters be cleaned without a ladder?',

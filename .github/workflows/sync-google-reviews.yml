@@ -1,0 +1,50 @@
+# Every hour: copies new Google reviews into Firebase (scripts/sync-google-reviews.mjs).
+# It does not rebuild or upload the website.
+#
+# GitHub repo → Settings → Secrets and variables → Actions → add the 4 values from
+# .env.google-reviews (setup steps in README.md):
+#   GOOGLE_OAUTH_CLIENT_ID, GOOGLE_OAUTH_CLIENT_SECRET, GOOGLE_OAUTH_REFRESH_TOKEN, GOOGLE_LOCATION_ID
+# Scheduled workflows only run from the main branch.
+
+name: Sync Google reviews to Firebase
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-google-reviews
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+      GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+      GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
+      GOOGLE_LOCATION_ID: ${{ secrets.GOOGLE_LOCATION_ID }}
+    steps:
+      - name: Check setup
+        id: setup
+        run: |
+          if [ -z "$GOOGLE_OAUTH_REFRESH_TOKEN" ]; then
+            echo "::notice::Not set up yet: add the 4 Google secrets (README.md)."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.setup.outputs.ready == 'true'
+        uses: actions/checkout@v4
+      - if: steps.setup.outputs.ready == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.setup.outputs.ready == 'true'
+        run: npm ci
+      - if: steps.setup.outputs.ready == 'true'
+        run: node scripts/sync-google-reviews.mjs

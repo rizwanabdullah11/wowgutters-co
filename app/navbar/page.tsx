@@ -112,7 +112,8 @@ export default function Navbar() {
                 width={160}
                 height={70}
                 className="h-[52px] w-auto object-contain"
-                priority
+                loading="eager"
+                fetchPriority="low"
               />
             </Link>
 

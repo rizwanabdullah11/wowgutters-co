@@ -33,6 +33,7 @@ const SHOWCASE_TOWNS: ShowcaseTown[] = [
   // Dec 10 2026: after the homepage's first 6, so they show in the gallery (no limit) and town pages.
   { slug: 'oldbury', href: '/gutter-cleaning-oldbury/', linkText: 'Gutter cleaning in Oldbury' },
   { slug: 'kingstanding', href: '/gutter-cleaning-kingstanding/', linkText: 'Gutter cleaning in Kingstanding' },
+  { slug: 'malvern', href: '/gutter-cleaning-malvern/', linkText: 'Gutter cleaning in Malvern' },
 ];
 
 type ShowcaseItem = { job: RealGutterJob; town: ShowcaseTown };

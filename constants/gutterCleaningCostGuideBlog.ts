@@ -47,6 +47,7 @@ export const gutterCleaningCostGuideBlogPost: BlogPost = {
   title: 'How Much Does Gutter Cleaning Cost in the UK? 2026 Price Guide',
   excerpt:
     'UK gutter cleaning costs £75–£200. WOW Gutters charges a fixed £100 for 2-bed, £110 for 3-bed, from £200 for 4+ bed. No VAT added, photos every job.',
+  hideExcerpt: true,
   image: IMG_HERO,
   date: '2026-10-21',
   views: '0',
@@ -128,7 +129,7 @@ ${ctaBox}
 <img src="${IMG_AFTER}" alt="Clean, clear gutter after a professional vacuum gutter clean" width="1670" height="942" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; margin: 24px 0;" />
 
 <h2 id="birmingham-prices" style="${h2}">Our gutter cleaning prices in Birmingham</h2>
-<p style="${p}">See our full <a href="/gutter-cleaning-prices/" style="${link}">gutter cleaning price list</a> or get an exact figure with the <a href="/gutter-cleaning-calculator/" style="${link}">gutter cleaning cost calculator</a>.</p>
+<p style="${p}"><a href="/gutter-cleaning-prices/" style="${link}">See our Birmingham prices</a> in full, or <a href="/gutter-cleaning-calculator/" style="${link}">work out your price</a> with the calculator. The same fixed rates apply outside the city, including our <a href="/gutter-cleaning-solihull/" style="${link}">prices for Solihull homes</a>.</p>
 <p style="${p}">We publish fixed prices so you know the cost before we arrive:</p>
 <div style="overflow-x: auto; margin: 20px 0;">
 <table style="width: 100%; max-width: 560px; border-collapse: collapse; font-size: 0.95rem; border: 1px solid #e2e8f0;">
@@ -140,7 +141,7 @@ ${ctaBox}
   </tbody>
 </table>
 </div>
-<p style="${p}">Every clean includes downpipe flushing, before and after photos and a condition check. We cover <a href="/" style="${link}">gutter cleaning in Birmingham</a> and across the West Midlands, including <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>.</p>
+<p style="${p}">Every clean includes downpipe flushing, before and after photos and a condition check. We cover <a href="/" style="${link}">gutter cleaning in Birmingham</a> and across the West Midlands, including Solihull, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>.</p>
 
 <h2 id="save-money" style="${h2}">How to keep gutter cleaning costs down</h2>
 <ul style="${p} padding-left: 22px;">
