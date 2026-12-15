@@ -290,7 +290,7 @@ ${ctaMid}
   <li><strong>Written condition report:</strong> <a href="/blog/birmingham-gutter-inspection/" style="${link}">Gutter condition report Birmingham</a> — every WOW Gutters inspection documents joint conditions, bracket assessment, fascia moisture evidence, and roof moss coverage</li>
 </ul>
 
-<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter cleaning results</a> — inspection photographs across <a href="/blog/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="${link}">Coventry</a>, and all Birmingham postcodes show what ground-level assessment cannot reveal.</p>
+<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter cleaning results</a> — inspection photographs across <a href="/blog/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="${link}">Coventry</a>, and all Birmingham postcodes show what ground-level assessment cannot reveal.</p>
 
 <h2 id="five-minute-check">13. The Five-Minute Ground Check Every Birmingham Homeowner Should Do Monthly</h2>
 

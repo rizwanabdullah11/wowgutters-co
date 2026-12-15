@@ -277,7 +277,7 @@ ${ctaBox}
 <details style="border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 0.75rem; overflow: hidden;">
   <summary style="padding: 1rem 1.25rem; background: #f8fafc; cursor: pointer; font-weight: 700; color: #1e293b; list-style: none;">How often should gutters be vacuum cleaned?</summary>
   <div style="padding: 1rem 1.25rem; background: #fff; border-top: 1px solid #e2e8f0;">
-    <p>For most Birmingham properties: once a year in late autumn (November–December, after the main leaf fall) is the minimum. Properties under heavy tree cover – oak, lime, or sycamore – often need a second visit in late spring to clear seed and blossom debris. Our <a href="/blog/gutter-maintenance-birmingham/" style="${link}">Birmingham gutter maintenance calendar</a> sets out the recommended schedule by property type and tree proximity.</p>
+    <p>For most Birmingham properties: once a year in late autumn (November–December, after the main leaf fall) is the minimum. Properties under heavy tree cover – oak, lime, or sycamore – often need a second visit in late spring to clear seed and blossom debris. Our <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham gutter maintenance calendar</a> sets out the recommended schedule by property type and tree proximity.</p>
   </div>
 </details>
 
@@ -291,7 +291,7 @@ ${ctaBox}
 <details style="border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 0.75rem; overflow: hidden;">
   <summary style="padding: 1rem 1.25rem; background: #f8fafc; cursor: pointer; font-weight: 700; color: #1e293b; list-style: none;">Can you clean gutters on a listed or period property?</summary>
   <div style="padding: 1rem 1.25rem; background: #fff; border-top: 1px solid #e2e8f0;">
-    <p>Yes – the ground-based vacuum system is ideal for listed and period properties precisely because there is no ladder contact with historic masonry, original render, or period stonework. WOW Gutters has experience with Victorian terraces, Edwardian semis, and pre-war detached properties throughout <a href="/locations/birmingham/" style="${link}">Birmingham</a> and the wider West Midlands. See our guide to <a href="/blog/victorian-gutter-cleaning-birmingham/" style="${link}">gutter cleaning for Victorian homes</a>.</p>
+    <p>Yes – the ground-based vacuum system is ideal for listed and period properties precisely because there is no ladder contact with historic masonry, original render, or period stonework. WOW Gutters has experience with Victorian terraces, Edwardian semis, and pre-war detached properties throughout <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider West Midlands. See our guide to <a href="/blog/victorian-gutter-cleaning-birmingham/" style="${link}">gutter cleaning for Victorian homes</a>.</p>
   </div>
 </details>
 

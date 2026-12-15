@@ -101,7 +101,10 @@ function ServiceCard({
 
 export default function Services() {
   const residential = servicesData.filter((s) => RESIDENTIAL_IDS.has(s.id));
-  const commercial = servicesData.filter((s) => !RESIDENTIAL_IDS.has(s.id));
+  // commercial-property-gutter-maintenance 301s to commercial-gutter-cleaning (already listed), so no card.
+  const commercial = servicesData.filter(
+    (s) => !RESIDENTIAL_IDS.has(s.id) && s.id !== 'commercial-property-gutter-maintenance'
+  );
 
   return (
     <div className="min-h-screen bg-slate-50">

@@ -284,7 +284,7 @@ ${ctaBox}
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li><strong><a href="/gutter-cleaning-walsall/" style="${link}">Gutter Cleaning Walsall</a></strong></li>
   <li><strong><a href="/gutter-cleaning-west-bromwich/" style="${link}">Gutter Cleaning West Bromwich</a></strong></li>
-  <li><strong><a href="/blog/wolverhampton-gutter-cleaning/" style="${link}">Wolverhampton Gutter Cleaning: A Local Guide to Doing It Properly</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton Gutter Cleaning: A Local Guide to Doing It Properly</a></strong></li>
   <li><strong><a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a></strong></li>
   <li><strong><a href="/blog/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning Birmingham: Gutters, Fascias &amp; Soffits</a></strong></li>
   <li><strong><a href="/blog/downpipe-unblocking-birmingham/" style="${link}">Downpipe Unblocking Birmingham | Fast Response</a></strong></li>

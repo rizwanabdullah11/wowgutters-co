@@ -30,9 +30,9 @@ export const gutterGuardsBirminghamBlogPost: BlogPost = {
   quickAnswer: 'Gutter guards reduce how often gutters block but do not eliminate the need for cleaning. The best type for a Birmingham home depends on your tree cover — mesh guards suit most properties, foam inserts work only on low-debris gutters and can harbour moss. No guard prevents fine debris, moss spores or seed pods from getting through. Plan to clean guarded gutters every 18–24 months rather than annually.',
 
   content: `
-<p>Gutter guards — also called leaf guards, gutter filters, gutter mesh or gutter protection — are a popular product for Birmingham homeowners who are tired of booking a clean every year. The pitch is appealing: fit a guard once and forget about gutters. The reality is more nuanced. This guide explains what the five main types actually do, what none of them can fully prevent, and when they are genuinely worth the investment for a home in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>. It is general guidance, not a recommendation for a specific product.</p>
+<p>Gutter guards — also called leaf guards, gutter filters, gutter mesh or gutter protection — are a popular product for Birmingham homeowners who are tired of booking a clean every year. The pitch is appealing: fit a guard once and forget about gutters. The reality is more nuanced. This guide explains what the five main types actually do, what none of them can fully prevent, and when they are genuinely worth the investment for a home in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>. It is general guidance, not a recommendation for a specific product.</p>
 
-<p>📞 <strong>WOW Gutters Ltd: <a href="tel:07421433910" style="${link}">07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a free quote</a></p>
+<p>📞 <strong>WOW Gutters Ltd: <a href="tel:07421433910" style="${link}">07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free quote</a></p>
 
 <blockquote style="border-left: 4px solid #19C58B; padding: 12px 16px; background: #f0fdf4; border-radius: 0 6px 6px 0; margin: 24px 0; color: #334155;">
   <strong>Quick verdict:</strong> Gutter guards work — but not as advertised. They reduce blockage frequency, not eliminate it. The best case is extending your cleaning interval from 12 months to 18–24 months. The worst case (wrong product for your tree type) is a guard that holds debris on top of the gutter while blocking access below. For heavy-canopy Birmingham gardens, they are a useful tool, not a solution.
@@ -164,7 +164,7 @@ export const gutterGuardsBirminghamBlogPost: BlogPost = {
 
 <p>For some Birmingham properties — particularly those with sycamore or lime over the rear gutters — the most cost-effective approach is not a guard but a second annual clean in October, before the main leaf fall peaks. Two targeted cleans a year (October and November/December) often costs less over five years than fitting a guard and still needing annual cleaning.</p>
 
-<p>See our guide to timing: <a href="https://wowgutters.co.uk/blog/autumn-leaf-fall-tree-type" style="${link}">How Tree Type Changes Your Autumn Gutter Schedule</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-2027-annual-plan" style="${link}">Gutter Cleaning 2027: Birmingham Homeowner's Complete Annual Plan</a></p>
+<p>See our guide to timing: <a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Type Changes Your Autumn Gutter Schedule</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-2027-annual-plan/" style="${link}">Gutter Cleaning 2027: Birmingham Homeowner's Complete Annual Plan</a></p>
 
 <h2>Frequently Asked Questions</h2>
 
@@ -187,18 +187,18 @@ export const gutterGuardsBirminghamBlogPost: BlogPost = {
 
   <div style="${hdr}"><strong style="color:#ffffff;">Can I fit gutter guards myself?</strong></div>
   <div style="${body}">
-    <p>Foam and brush inserts can be fitted from a ladder without specialist tools. Mesh systems require cutting to length and clipping or screwing to the gutter edge — feasible DIY but working at height is a risk. Solid cover and micro-mesh systems fitted along a full roofline are best left to a contractor with appropriate access equipment. Never work from an unsupported ladder on a first or second-floor gutter — use a ladder with a stabiliser or book a professional. See our safety note: <a href="https://wowgutters.co.uk/blog/gutters-before-christmas" style="${link}">December Gutter Safety: Why Not to Climb</a>.</p>
+    <p>Foam and brush inserts can be fitted from a ladder without specialist tools. Mesh systems require cutting to length and clipping or screwing to the gutter edge — feasible DIY but working at height is a risk. Solid cover and micro-mesh systems fitted along a full roofline are best left to a contractor with appropriate access equipment. Never work from an unsupported ladder on a first or second-floor gutter — use a ladder with a stabiliser or book a professional. See our safety note: <a href="https://wowgutters.co.uk/blog/gutters-before-christmas/" style="${link}">December Gutter Safety: Why Not to Climb</a>.</p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Should I clean gutters before fitting a guard?</strong></div>
   <div style="${body}">
     <p>Always. Fitting a guard over debris traps it in place and makes it harder to clear later. Book a professional clean first, confirm the gutter channels, brackets and downpipes are all in good condition, and then fit the guard. This also gives you a baseline — the contractor can tell you whether the guttering is worth protecting or whether replacement is a better investment.</p>
-    <p><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace" style="${link}">Gutter Repair or Replace: How to Decide</a> | <a href="https://wowgutters.co.uk/blog/professional-gutter-clean-walkthrough" style="${link}">What a Professional Gutter Clean Includes</a></p>
+    <p><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Replace: How to Decide</a> | <a href="https://wowgutters.co.uk/blog/professional-gutter-walkthrough/" style="${link}">What a Professional Gutter Clean Includes</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Does WOW Gutters Ltd fit gutter guards?</strong></div>
   <div style="${body}">
-    <p>We focus on cleaning, unblocking and repair across Birmingham and the West Midlands. If you are considering a guard, we can advise on whether your current guttering is in a suitable condition to protect, and what debris type is causing your blockages — which helps you choose the right guard product. <a href="tel:07421433910" style="${link}">Call 07421 433910</a> or <a href="https://wowgutters.co.uk/quote" style="${link}">request a quote</a>.</p>
+    <p>We focus on cleaning, unblocking and repair across Birmingham and the West Midlands. If you are considering a guard, we can advise on whether your current guttering is in a suitable condition to protect, and what debris type is causing your blockages — which helps you choose the right guard product. <a href="tel:07421433910" style="${link}">Call 07421 433910</a> or <a href="https://wowgutters.co.uk/quote/" style="${link}">request a quote</a>.</p>
   </div>
 
 </div>
@@ -216,8 +216,8 @@ export const gutterGuardsBirminghamBlogPost: BlogPost = {
   </div>
 </div>
 
-<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a free no-obligation quote</a> — Birmingham and the wider West Midlands.</p>
+<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free no-obligation quote</a> — Birmingham and the wider West Midlands.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide" style="${link}">Gutter Cleaning Cost Guide Birmingham</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage/" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide/" style="${link}">Gutter Cleaning Cost Guide Birmingham</a></p>
 `,
 };

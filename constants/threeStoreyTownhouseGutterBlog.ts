@@ -112,7 +112,7 @@ ${faq('How much does gutter cleaning cost for a 3-storey townhouse?', 'A 3-bed h
 <h2 style="${h2}">Related Gutter Cleaning Guides</h2>
 <ul>
   <li><a href="/blog/hidden-gutter-silt-outlet-blockages/" style="${link}">Why Gutters Still Overflow When They Look Empty: Hidden Silt &amp; Outlet Blockages</a></li>
-  <li><a href="/blog/high-reach-gutter-vacuum-cleaning/" style="${link}">High-Reach Gutter Vacuum Cleaning: How It Works Up to 4 Storeys</a></li>
+  <li><a href="/blog/high-reach-gutter-vacuum/" style="${link}">High-Reach Gutter Vacuum Cleaning Birmingham: How It Works</a></li>
   <li><a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">7 Clear Signs Your Downpipe Is Blocked on a Birmingham Home</a></li>
   <li><a href="/blog/gutter-sagging-standing-water/" style="${link}">Gutter Sagging &amp; Standing Water: Causes, Risks &amp; How to Fix It</a></li>
   <li><a href="/blog/gutter-cleaning-cost-guide/" style="${link}">UK Gutter Cleaning Cost Guide</a> · <a href="/contact/" style="${link}">Contact WOW Gutters Ltd</a></li>

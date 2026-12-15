@@ -68,7 +68,7 @@ export const fasciaSoffitCleaningGuideBlogPost: BlogPost = {
 
 <h1 style="font-size:2rem;font-weight:800;margin-bottom:1rem;">Fascia and Soffit Cleaning in Birmingham: What It Does, What It Doesn’t and When to Do It</h1>
 
-<p>Fascias and soffits frame the entire perimeter of your home, yet they are the architectural features most homeowners only notice once they have turned dull, grey, streaky, or bright green with algae. In <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a> and across the wider <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">West Midlands</a>, damp winters, humid summers, and heavy tree canopies combine to create ideal conditions for biological staining on exterior plastics and timber.</p>
+<p>Fascias and soffits frame the entire perimeter of your home, yet they are the architectural features most homeowners only notice once they have turned dull, grey, streaky, or bright green with algae. In <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and across the wider <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, damp winters, humid summers, and heavy tree canopies combine to create ideal conditions for biological staining on exterior plastics and timber.</p>
 
 <p>This guide explains why fascias and soffits discolour, what professional cleaning can realistically achieve, what it cannot repair, and why gutter clearing must always come first. It provides straightforward, objective guidance to help you protect your property and avoid wasted expenditure.</p>
 
@@ -158,7 +158,7 @@ ${ctaTop}
 
 </div>
 
-<p>Notice cause number two: dirty streaking on a fascia board is almost always a <strong>gutter maintenance symptom</strong> rather than simple cosmetic dirt. As explained in our guide to <a href="https://wowgutters.co.uk/blog/roofline-cleaning-birmingham" style="${link}">roofline cleaning in Birmingham</a>, gutters, fascias, and soffits form a single interconnected system that tends to fail together.</p>
+<p>Notice cause number two: dirty streaking on a fascia board is almost always a <strong>gutter maintenance symptom</strong> rather than simple cosmetic dirt. As explained in our guide to <a href="https://wowgutters.co.uk/blog/roofline-cleaning-birmingham/" style="${link}">roofline cleaning in Birmingham</a>, gutters, fascias, and soffits form a single interconnected system that tends to fail together.</p>
 
 <h2 id="what-cleaning-achieves" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">What Cleaning Achieves vs What It Cannot Fix</h2>
 
@@ -199,7 +199,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>Assess Any Defects:</strong> If timber is found to be soft or brackets broken, arrange repairs prior to any painting.</li>
 </ol>
 
-<p>At WOW Gutters Ltd, our ground-based equipment combines industrial vacuum extraction with high-reach cleaning poles reaching up to four storeys, allowing the gutters and roofline to be serviced safely in one visit. See our <a href="https://wowgutters.co.uk/fascia-soffit-cleaning" style="${link}">fascia and soffit cleaning service</a> for details.</p>
+<p>At WOW Gutters Ltd, our ground-based equipment combines industrial vacuum extraction with high-reach cleaning poles reaching up to four storeys, allowing the gutters and roofline to be serviced safely in one visit. See our <a href="https://wowgutters.co.uk/fascia-soffit-cleaning/" style="${link}">fascia and soffit cleaning service</a> for details.</p>
 
 <h2 id="ground-inspection" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Ten-Minute Ground-Level Roofline Checklist</h2>
 
@@ -213,7 +213,7 @@ ${ctaTop}
   <li style="margin-bottom: 10px;"><strong>Bird or Squirrel Activity:</strong> Chewed gaps or nesting materials protruding from the soffit corner signify structural timber degradation requiring immediate attention.</li>
 </ul>
 
-<p>Our companion guide on <a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs" style="${link}">soffit damage in West Midlands homes</a> details how to catch these early warnings before internal ceilings are affected. Always follow the Health and Safety Executive's <a href="https://www.hse.gov.uk/work-at-height/" target="_blank" rel="noopener noreferrer" style="${link}">guidance on working at height</a> and avoid ladder risks.</p>
+<p>Our companion guide on <a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs/" style="${link}">soffit damage in West Midlands homes</a> details how to catch these early warnings before internal ceilings are affected. Always follow the Health and Safety Executive's <a href="https://www.hse.gov.uk/work-at-height/" target="_blank" rel="noopener noreferrer" style="${link}">guidance on working at height</a> and avoid ladder risks.</p>
 
 <figure style="margin: 32px 0;">
   <img src="${IMG_AFTER}" alt="Brilliant clean uPVC fascia and soffits after specialist wash in Birmingham" style="width: 100%; border-radius: 12px; border: 1px solid #e2e8f0;" loading="lazy" />
@@ -312,7 +312,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #19C58B; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">WOW Gutters Ltd provides fascia, soffit, and gutter cleaning across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">all West Midlands areas</a>.</p>
+      <p style="margin: 16px 0 0;">WOW Gutters Ltd provides fascia, soffit, and gutter cleaning across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">all West Midlands areas</a>.</p>
     </div>
   </details>
 
@@ -320,15 +320,15 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Technical Guides &amp; Services</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham: How It Works and What It Can Reach</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs" style="${link}">Soffit Damage in West Midlands Homes: Early Signs You Shouldn't Ignore</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/roofline-cleaning-birmingham" style="${link}">Roofline Cleaning in Birmingham: Gutters, Fascias &amp; Soffits Explained</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
-  <li><a href="https://wowgutters.co.uk/fascia-soffit-cleaning" style="${link}">Our Birmingham Fascia and Soffit Cleaning Services</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum/" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham: How It Works and What It Can Reach</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs/" style="${link}">Soffit Damage in West Midlands Homes: Early Signs You Shouldn't Ignore</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning in Birmingham: Gutters, Fascias &amp; Soffits Explained</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
+  <li><a href="https://wowgutters.co.uk/fascia-soffit-cleaning/" style="${link}">Our Birmingham Fascia and Soffit Cleaning Services</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>
-📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
+📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
 `,
 };

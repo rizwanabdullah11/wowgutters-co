@@ -403,7 +403,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">All Birmingham postcodes and surrounding areas including Solihull, Sutton Coldfield, Wolverhampton, Walsall, Dudley, West Bromwich, Coventry, Redditch, Bromsgrove, Worcester, and Kidderminster. Call <a href="tel:07421433910" style="${link}">07421 433910</a> or visit <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">wowgutters.co.uk/areas-we-cover</a> for full coverage details.</p>
+      <p style="margin: 16px 0 0;">All Birmingham postcodes and surrounding areas including Solihull, Sutton Coldfield, Wolverhampton, Walsall, Dudley, West Bromwich, Coventry, Redditch, Bromsgrove, Worcester, and Kidderminster. Call <a href="tel:07421433910" style="${link}">07421 433910</a> or visit <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">wowgutters.co.uk/areas-we-cover</a> for full coverage details.</p>
     </div>
   </details>
 

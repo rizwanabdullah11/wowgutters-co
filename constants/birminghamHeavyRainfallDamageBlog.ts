@@ -258,7 +258,7 @@ ${ctaBox}
 
 <h3>West Midlands clay soils amplify Mechanism 3</h3>
 
-<p>The clay-rich soils underlying most of the Birmingham and West Midlands residential area are more reactive to moisture than gravel or sandy soils. Clay expands when wet and contracts when dry — creating more significant soil movement at the foundation zone of a property subject to persistent downpipe overflow than equivalent drainage failure on a property with more permeable underlying soil. This affects properties across <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, and <a href="/blog/gutter-cleaning-walsall/" style="${link}">Walsall</a> as well as inner Birmingham.</p>
+<p>The clay-rich soils underlying most of the Birmingham and West Midlands residential area are more reactive to moisture than gravel or sandy soils. Clay expands when wet and contracts when dry — creating more significant soil movement at the foundation zone of a property subject to persistent downpipe overflow than equivalent drainage failure on a property with more permeable underlying soil. This affects properties across <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, and <a href="/blog/gutter-cleaning-walsall/" style="${link}">Walsall</a> as well as inner Birmingham.</p>
 
 <h3>Aging UPVC systems amplify Mechanism 2</h3>
 
@@ -416,7 +416,7 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
   <li><a href="/blog/gutter-cleaning-yardley/" style="${link}">Gutter cleaning Yardley B25</a></li>
   <li><a href="/blog/gutter-cleaning-nechells/" style="${link}">Gutter cleaning Nechells B7</a></li>
-  <li><a href="/blog/gutter-cleaning-wolverhampton/" style="${link}">Gutter cleaning Wolverhampton</a></li>
+  <li><a href="/gutter-cleaning-wolverhampton/" style="${link}">Gutter cleaning Wolverhampton</a></li>
   <li><a href="/blog/gutter-cleaning-walsall/" style="${link}">Gutter cleaning Walsall</a></li>
   <li><a href="/blog/gutter-cleaning-coventry/" style="${link}">Gutter cleaning Coventry</a></li>
   <li><a href="/blog/gutter-cleaning-solihull/" style="${link}">Gutter cleaning Solihull</a></li>

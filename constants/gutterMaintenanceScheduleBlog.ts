@@ -68,7 +68,7 @@ export const gutterMaintenanceScheduleBlogPost: BlogPost = {
 
 <h1 style="font-size:2rem;font-weight:800;margin-bottom:1rem;">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</h1>
 
-<p>Most gutter problems come from a job that was never scheduled. This guide gives you a practical calendar for homes in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">West Midlands</a>: what to check, when to book a clean and what to keep. The timings are general. Your trees matter more than the calendar, so adjust to suit your house.</p>
+<p>Most gutter problems come from a job that was never scheduled. This guide gives you a practical calendar for homes in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>: what to check, when to book a clean and what to keep. The timings are general. Your trees matter more than the calendar, so adjust to suit your house.</p>
 
 ${ctaTop}
 
@@ -95,7 +95,7 @@ ${ctaTop}
 
 <p>Leaf fall decides when a clean is worth doing. Oak holds its leaves late into December, sycamore drops heavily from late September, birch drops fine twigs and seeds in early spring, and a property with no trees within thirty metres needs far less frequent attention. A clean done too early can leave a second wave of leaves sitting on a newly cleared gutter throughout winter.</p>
 
-<p>Our guide to <a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham" style="${link}">tree cover and gutter timing</a> explains how different tree species around Birmingham suburbs dictate your clearing window.</p>
+<p>Our guide to <a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">tree cover and gutter timing</a> explains how different tree species around Birmingham suburbs dictate your clearing window.</p>
 
 <h2 id="month-schedule" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">The Month-by-Month Schedule</h2>
 
@@ -132,7 +132,7 @@ ${ctaTop}
         <li style="margin-bottom: 8px;"><strong>Check roofline alignment:</strong> Look along the horizontal run from a distance. If any section dips noticeably, heavy winter silt may have bent the supporting brackets.</li>
         <li style="margin-bottom: 8px;"><strong>Look for germination:</strong> Look for grass or a green weed fringe at the gutter rim. Weeds only sprout when silt and organic matter have sat wet for months.</li>
         <li style="margin-bottom: 8px;"><strong>Inspect fascia paint:</strong> Check for flaking, blistering or peeling timber paint beneath the eaves, which indicates overflow moisture soaking into the wood from behind.</li>
-        <li><strong>Protect nesting birds:</strong> If you spot twigs, moss or birds actively building or using a nest in the gutter channel or soffit, do not disturb it. Under the Wildlife and Countryside Act 1981, active nests are legally protected. Check guidance from the <a href="https://www.rspb.org.uk/" target="_blank" rel="noopener noreferrer" style="${link}">RSPB</a> or consult our guide on <a href="https://wowgutters.co.uk/blog/birds-nest-in-gutter" style="${link}">birds' nests in gutters</a>.</li>
+        <li><strong>Protect nesting birds:</strong> If you spot twigs, moss or birds actively building or using a nest in the gutter channel or soffit, do not disturb it. Under the Wildlife and Countryside Act 1981, active nests are legally protected. Check guidance from the <a href="https://www.rspb.org.uk/" target="_blank" rel="noopener noreferrer" style="${link}">RSPB</a> or consult our guide on <a href="https://wowgutters.co.uk/blog/birds-nest-in-gutter/" style="${link}">birds' nests in gutters</a>.</li>
       </ul>
     </div>
   </div>
@@ -160,7 +160,7 @@ ${ctaTop}
       <strong style="font-size: 1.05rem; color: #ffffff;">Summer: Defect Check &amp; Autumn Pre-Booking</strong>
     </div>
     <div style="padding: 20px 24px; color: #334155; line-height: 1.8; background: #ffffff;">
-      <p style="margin: 0 0 12px 0; color: #334155;">Dry summer weather is the easiest time to inspect your roofline. Our guide to <a href="https://wowgutters.co.uk/blog/hidden-gutter-damage-easier-spot-summer" style="${link}">why dry summer weather makes inspections easier</a> details why this window is so effective:</p>
+      <p style="margin: 0 0 12px 0; color: #334155;">Dry summer weather is the easiest time to inspect your roofline. Our guide to <a href="https://wowgutters.co.uk/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">why dry summer weather makes inspections easier</a> details why this window is so effective:</p>
       <ul style="margin: 0; padding-left: 20px; color: #334155;">
         <li style="margin-bottom: 8px;"><strong>Assess channel fall angle:</strong> Dry channels immediately reveal standing pools of stagnant water where fall slope has flattened.</li>
         <li style="margin-bottom: 8px;"><strong>Inspect brackets and unions:</strong> Look for perished rubber union gaskets, cracked PVC brackets, or rust stains on cast iron fittings.</li>
@@ -180,7 +180,7 @@ ${ctaTop}
       <ul style="margin: 0; padding-left: 20px; color: #334155;">
         <li style="margin-bottom: 8px;"><strong>Clear early-dropping debris:</strong> If your gutters sit beneath large sycamores or beeches, an early bridge clean clears the channel before autumn deluges arrive.</li>
         <li style="margin-bottom: 8px;"><strong>Test downpipe drainage:</strong> Ensure water exits downpipe shoes into gullies freely, without bubbling up at the property base.</li>
-        <li><strong>Check after initial storms:</strong> Review the roofline following high winds to catch detached brackets early, as covered in <a href="https://wowgutters.co.uk/blog/after-storm-gutters" style="${link}">gutter cleaning after a storm</a>.</li>
+        <li><strong>Check after initial storms:</strong> Review the roofline following high winds to catch detached brackets early, as covered in <a href="https://wowgutters.co.uk/blog/after-storm-gutters/" style="${link}">gutter cleaning after a storm</a>.</li>
       </ul>
     </div>
   </div>
@@ -221,7 +221,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>A clear written summary:</strong> Providing a dated record of work completed, noting any identified defects or recommended repairs.</li>
 </ol>
 
-<p>At WOW Gutters Ltd, we work safely from the ground using high-powered industrial wet-and-dry vacuum machines and ultra-lightweight carbon-fibre telescopic poles reaching up to four storeys. See our full <a href="https://wowgutters.co.uk/gutter-cleaning" style="${link}">gutter cleaning service</a> details for how we operate.</p>
+<p>At WOW Gutters Ltd, we work safely from the ground using high-powered industrial wet-and-dry vacuum machines and ultra-lightweight carbon-fibre telescopic poles reaching up to four storeys. See our full <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">gutter cleaning service</a> details for how we operate.</p>
 
 <h2 id="adjusting-schedule" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Adjusting the Schedule for Your Property</h2>
 
@@ -229,10 +229,10 @@ ${ctaTop}
 
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li style="margin-bottom: 12px;"><strong>Heavy tree cover:</strong> Properties near mature woodland in Sutton Coldfield, Solihull or Harborne require two cleans annually: an early autumn clearing in October followed by a post-leaf-fall clean in December.</li>
-  <li style="margin-bottom: 12px;"><strong>Shared gutters and terraces:</strong> Victorian and Edwardian terraces in Kings Heath, Bournville or Bearwood share continuous gutter runs. Coordinate with neighbouring owners so blockages next door do not back up into your roofline, as detailed in our guide to <a href="https://wowgutters.co.uk/blog/terraced-house-gutters" style="${link}">terraced house gutters in Birmingham</a>.</li>
-  <li style="margin-bottom: 12px;"><strong>Rental properties:</strong> Landlords and letting agents should photograph and inspect the roofline at every tenancy changeover. See our <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist" style="${link}">landlord's gutter checklist</a> for tenancy transition planning.</li>
-  <li style="margin-bottom: 12px;"><strong>Newly purchased homes:</strong> Inherited gutters are an unknown quantity. Commission a full camera survey and baseline clean during your first six months, as outlined in <a href="https://wowgutters.co.uk/blog/new-homeowner-gutters" style="${link}">first year in a Birmingham home</a>.</li>
-  <li style="margin-bottom: 12px;"><strong>Following severe storms:</strong> High winds blow moss clumps and broken branches into gutters. Carry out a ground-level walk-round after named storms using our <a href="https://wowgutters.co.uk/blog/after-storm-gutters" style="${link}">after-storm gutter checklist</a>.</li>
+  <li style="margin-bottom: 12px;"><strong>Shared gutters and terraces:</strong> Victorian and Edwardian terraces in Kings Heath, Bournville or Bearwood share continuous gutter runs. Coordinate with neighbouring owners so blockages next door do not back up into your roofline, as detailed in our guide to <a href="https://wowgutters.co.uk/blog/terraced-house-gutters/" style="${link}">terraced house gutters in Birmingham</a>.</li>
+  <li style="margin-bottom: 12px;"><strong>Rental properties:</strong> Landlords and letting agents should photograph and inspect the roofline at every tenancy changeover. See our <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">landlord's gutter checklist</a> for tenancy transition planning.</li>
+  <li style="margin-bottom: 12px;"><strong>Newly purchased homes:</strong> Inherited gutters are an unknown quantity. Commission a full camera survey and baseline clean during your first six months, as outlined in <a href="https://wowgutters.co.uk/blog/new-homeowner-gutters/" style="${link}">first year in a Birmingham home</a>.</li>
+  <li style="margin-bottom: 12px;"><strong>Following severe storms:</strong> High winds blow moss clumps and broken branches into gutters. Carry out a ground-level walk-round after named storms using our <a href="https://wowgutters.co.uk/blog/after-storm-gutters/" style="${link}">after-storm gutter checklist</a>.</li>
 </ul>
 
 ${ctaBox}
@@ -325,7 +325,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #19C58B; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">WOW Gutters Ltd covers <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">all West Midlands areas</a>.</p>
+      <p style="margin: 16px 0 0;">WOW Gutters Ltd covers <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">all West Midlands areas</a>.</p>
     </div>
   </details>
 
@@ -333,15 +333,15 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Reading &amp; Checklists</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist" style="${link}">Landlord's Gutter Checklist: Protecting a Birmingham Rental Between Tenancies</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/terraced-house-gutters" style="${link}">Terraced House Gutter Cleaning in Birmingham: Shared Boundaries Guide</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/after-storm-gutters" style="${link}">Gutter Cleaning After a Storm: A Birmingham Homeowner's Aftermath Checklist</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/new-homeowner-gutters" style="${link}">First Year in a Birmingham Home: The New Owner's Gutter Checklist</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">Landlord's Gutter Checklist: Protecting a Birmingham Rental Between Tenancies</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/terraced-house-gutters/" style="${link}">Terraced House Gutter Cleaning in Birmingham: Shared Boundaries Guide</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/after-storm-gutters/" style="${link}">Gutter Cleaning After a Storm: A Birmingham Homeowner's Aftermath Checklist</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/new-homeowner-gutters/" style="${link}">First Year in a Birmingham Home: The New Owner's Gutter Checklist</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>
-📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
+📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
 `,
 };

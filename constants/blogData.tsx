@@ -247,7 +247,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Are your gutters overflowing every time it rains? Are your fascias turning green with algae, or your soffits stained beyond recognition? You're not alone — thousands of homeowners across the <strong>West Midlands</strong> deal with exactly these problems every year.</p>
 
-<p>The before photograph above shows a typical <strong>West Midlands roofline</strong> in need of professional attention: gutters blocked with compacted debris, fascias streaked with green algae, and soffits discoloured from years of moisture and organic growth. This is the condition we encounter regularly across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <strong>Walsall</strong>, <strong>Dudley</strong>, and <strong>Solihull</strong>.</p>
+<p>The before photograph above shows a typical <strong>West Midlands roofline</strong> in need of professional attention: gutters blocked with compacted debris, fascias streaked with green algae, and soffits discoloured from years of moisture and organic growth. This is the condition we encounter regularly across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <strong>Walsall</strong>, <strong>Dudley</strong>, and <strong>Solihull</strong>.</p>
 
 <figure style="margin: 20px 0;">
   <img
@@ -273,7 +273,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Blocked gutters</strong> are one of the most common — and most ignored — causes of property damage in the UK. Leaves, sycamore seeds, moss, silt, and compacted debris build up season after season until your gutters simply stop working.</p>
 
-<p>At <a href="https://wowgutters.co.uk/gutter-cleaning" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a>, we use a <strong>professional high-reach vacuum system</strong> operated entirely from the ground to clear:</p>
+<p>At <a href="https://wowgutters.co.uk/gutter-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a>, we use a <strong>professional high-reach vacuum system</strong> operated entirely from the ground to clear:</p>
 
 <ul>
   <li><strong>Wet and compacted leaves</strong></li>
@@ -380,7 +380,7 @@ export const blogPosts: BlogPost[] = [
 <p><a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>Birmingham</strong></a>, Erdington, Harborne, Selly Oak, <strong>Edgbaston</strong>, Moseley, Kings Heath, <strong>Sutton Coldfield</strong>, Great Barr, Perry Barr, Handsworth, Yardley, Stechford, Acocks Green, Hall Green, <strong>Solihull</strong>, Sheldon, Sparkhill, Castle Bromwich</p>
 
 <h3>Black Country</h3>
-<p><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>Wolverhampton</strong></a>, <strong>Dudley</strong>, <strong>Walsall</strong>, West Bromwich, Sandwell, Smethwick, Oldbury, Tipton, Wednesbury, Bilston, Willenhall, Wednesfield, Tettenhall, Sedgley, Coseley, Aldridge, Brownhills, Pelsall</p>
+<p><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>Wolverhampton</strong></a>, <strong>Dudley</strong>, <strong>Walsall</strong>, West Bromwich, Sandwell, Smethwick, Oldbury, Tipton, Wednesbury, Bilston, Willenhall, Wednesfield, Tettenhall, Sedgley, Coseley, Aldridge, Brownhills, Pelsall</p>
 
 <h3>Coventry &amp; Warwickshire</h3>
 <p><a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>Coventry</strong></a>, Leamington Spa, Warwick, Kenilworth, Rugby, Nuneaton, Stratford-upon-Avon, Bedworth, Atherstone</p>
@@ -408,7 +408,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Why Homeowners Across the West Midlands Choose WOW Gutters Ltd</h2>
 
-<p>With thousands of <strong>roofline cleans</strong> completed across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <strong>Walsall</strong>, <strong>Dudley</strong> and beyond, <a href="https://wowgutters.co.uk" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a> has built a reputation for honest, reliable, and high-quality work.</p>
+<p>With thousands of <strong>roofline cleans</strong> completed across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <strong>Walsall</strong>, <strong>Dudley</strong> and beyond, <a href="https://wowgutters.co.uk" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a> has built a reputation for honest, reliable, and high-quality work.</p>
 
 
 <h3>? What Makes Us Different</h3>
@@ -536,14 +536,14 @@ export const blogPosts: BlogPost[] = [
 
 <p>?? <strong>Call or WhatsApp:</strong> <a href="tel:07421433910" style="color: #047857; font-weight: 700; text-decoration: none;">07421 433910</a><br/>
 ?? <strong>Free online quote:</strong> <a href="/quote/" style="color: #047857; font-weight: 600; text-decoration: none;">wowgutters.co.uk/quote</a><br/>
-?? <strong>Serving:</strong> <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <strong>Walsall</strong>, <strong>Dudley</strong>, <strong>Solihull</strong>, <strong>Sandwell</strong> &amp; all West Midlands areas<br/>
+?? <strong>Serving:</strong> <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <strong>Walsall</strong>, <strong>Dudley</strong>, <strong>Solihull</strong>, <strong>Sandwell</strong> &amp; all West Midlands areas<br/>
 ?? <strong>Available:</strong> 24 hours a day | Same day booking available</p>
 
 <h2>Related Services</h2>
 
 <ul>
   <li><strong><a href="/blog/gutter-cleaning-coventry/" style="color: #047857; text-decoration: none;">Gutter Cleaning Coventry — Real Before &amp; After Job</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</a></strong></li>
   <li><strong><a href="/gutter-cleaning-prices/" style="color: #047857; text-decoration: none;">Gutter Cleaning Prices — Full 2026 Guide</a></strong></li>
   <li><strong><a href="/gutter-cleaning-calculator/" style="color: #047857; text-decoration: none;">Gutter Cleaning Cost Calculator</a></strong></li>
   <li><strong><a href="/help/repair/" style="color: #047857; text-decoration: none;">Gutter Repairs &amp; Fixing West Midlands</a></strong></li>
@@ -2377,7 +2377,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong><a href="/services/conservatory/" style="color: #047857; text-decoration: none;">Conservatory Gutter Cleaning Solihull</a></strong></li>
   <li><strong><a href="/services/commercial-gutter-cleaning/" style="color: #047857; text-decoration: none;">Commercial Gutter Cleaning West Midlands</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-coventry/" style="color: #047857; text-decoration: none;">Gutter Cleaning Coventry</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton</a></strong></li>
 </ul>
     `,
   },
@@ -2552,7 +2552,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, and across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> and the wider West Midlands. See our full <a href="/help/unblock/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter cleaning service page</a> for the complete coverage area.</p>
+<p>We also cover <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, and across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> and the wider West Midlands. See our full <a href="/help/unblock/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter cleaning service page</a> for the complete coverage area.</p>
 
 <h2>Why Walsall Homeowners Choose WOW Gutters Ltd</h2>
 
@@ -2642,7 +2642,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Related Articles</h2>
 
 <ul>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</a></strong></li>
   <li><strong><a href="/blog/before-after-gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Before &amp; After Gutter Cleaning Walsall — Real Results 2026</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds — What Happens If You Leave Them</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
@@ -2771,7 +2771,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Bloxwich — Aldridge — Willenhall — Brownhills — Pelsall — Streetly — Rushall — Great Wyrley — Cheslyn Hay — WS1—WS9</strong></p>
 
-<p>Also covering <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
+<p>Also covering <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
 
 <h2>Frequently Asked Questions — Gutter Cleaning Walsall</h2>
 
@@ -2833,7 +2833,7 @@ export const blogPosts: BlogPost[] = [
 
 <ul>
   <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall — Full Local Guide</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
   <li><strong><a href="/gutter-cleaning-prices/" style="color: #047857; text-decoration: none;">Gutter Cleaning Prices — Full 2026 Guide</a></strong></li>
@@ -3018,7 +3018,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a> and all surrounding West Midlands areas.</p>
+<p>We also cover <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a> and all surrounding West Midlands areas.</p>
 
 <h2>Signs Your Dudley Roof Needs Cleaning</h2>
 
@@ -3106,7 +3106,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Related Articles</h2>
 
 <ul>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>
@@ -3286,7 +3286,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover all <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> postcodes and the wider West Midlands including <a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
+<p>We also cover all <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> postcodes and the wider West Midlands including <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
 
 <h2>Why Bartley Green Homeowners Choose WOW Gutters Ltd</h2>
 
@@ -3376,7 +3376,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li><strong><a href="/gutter-cleaning-birmingham/" style="color: #047857; text-decoration: none;">Gutter Cleaning Birmingham — Full Local Guide</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-selly-oak/" style="color: #047857; text-decoration: none;">Gutter Cleaning Selly Oak B29 Birmingham</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>

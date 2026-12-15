@@ -338,7 +338,7 @@ export default function CoventryGutterCleaningBlogContent() {
 
       <ul className="related-articles">
         <li><Link href="/blog/blocked-gutters-sycamore-seeds/">Blocked Gutters Packed With Sycamore Seeds — What Happens If You Leave Them</Link></li>
-        <li><Link href="/blog/gutter-cleaning-wolverhampton/">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</Link></li>
+        <li><Link href="/gutter-cleaning-wolverhampton/">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</Link></li>
         <li><Link href="/help/repair/">Gutter Repairs: How to Spot Damage Early</Link></li>
         <li><Link href="/gutter-cleaning-prices/">Gutter Cleaning Prices — Full 2026 Guide</Link></li>
       </ul>

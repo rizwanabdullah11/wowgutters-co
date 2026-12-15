@@ -32,7 +32,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   content: `
 <p>Gutter problems almost always come down to one thing: the job wasn't scheduled. This guide gives Birmingham homeowners a practical 2027 plan — not just when to clean, but what to check in each season, how your specific trees change the timing, and how to keep a simple record that protects you if anything ever goes wrong. It is general guidance, not a survey of your property.</p>
 
-<p>📞 <strong>WOW Gutters Ltd: <a href="tel:07421433910" style="${link}">07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a free 2027 quote</a></p>
+<p>📞 <strong>WOW Gutters Ltd: <a href="tel:07421433910" style="${link}">07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free 2027 quote</a></p>
 
 <blockquote style="border-left: 4px solid #19C58B; padding: 12px 16px; background: #f0fdf4; border-radius: 0 6px 6px 0; margin: 24px 0; color: #334155;">
   <strong>Quick answer:</strong> Two cleans a year works for most Birmingham homes — late spring and late autumn. Add a third in October if you have oak, sycamore or lime trees nearby. Book spring before the end of February, and autumn before the end of September. Don't wait until you see overflow — by then, the damage has already started.
@@ -67,7 +67,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
     <div style="${row}"><span style="${icon}">Feb</span><span><strong>Ground-level winter check.</strong> Look for overflow staining that appeared during heavy December/January rain. Check downpipe outlets — slow flow after winter means a partial blockage that will get worse as spring moss starts growing.</span></div>
     <div style="${row}"><span style="${icon}">Mar</span><span><strong>Roof moss assessment.</strong> March is usually dry enough to see moss clearly on the roof slope. Moss washing into gutters is a spring problem distinct from leaf fall. If the roof is heavily mossy, book a combined roof and gutter clean before the summer.</span></div>
     <div style="${row}"><span style="${icon}">Apr–May</span><span><strong>Spring clean if needed.</strong> Properties with significant moss, or those that couldn't be cleaned before Christmas, should book a spring clean. This clears the winter accumulation before summer's growth phase begins. Book by end of February to get a good April slot.</span></div>
-    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/roof-moss-removal-birmingham" style="${link}">Roof Moss Removal in Birmingham: What Works and What Doesn't</a></p>
+    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/roof-moss-removal-birmingham/" style="${link}">Roof Moss Removal in Birmingham: What Works and What Doesn't</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">☀️ Summer 2027 — June to August</strong></div>
@@ -76,7 +76,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
     <div style="${row}"><span style="${icon}">Jun</span><span><strong>Dry-weather inspection.</strong> With no rain falling and debris dried out, summer is the easiest time to spot cracked channels, joint failures and sagging sections from the ground. Problems that overflow hides in autumn are visible now.</span></div>
     <div style="${row}"><span style="${icon}">Jul</span><span><strong>Check downpipe outlets during any summer storm.</strong> A short sharp summer downpour is a useful test — does water flow freely from every downpipe, or does one pipe trickle while another surges? A trickle during heavy rain means a partial blockage.</span></div>
     <div style="${row}"><span style="${icon}">Aug</span><span><strong>Confirm your autumn booking.</strong> If you booked in January, check the slot is still in the diary. If you haven't booked yet, do it now — September slots start filling fast once the first leaves drop.</span></div>
-    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/summer-gutter-inspections" style="${link}">How Dry Summer Weather Makes Gutter Inspections Easier</a></p>
+    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/summer-gutter-inspections/" style="${link}">How Dry Summer Weather Makes Gutter Inspections Easier</a></p>
   </div>
 
 </div>
@@ -92,7 +92,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
     <div style="${row}"><span style="${icon}">Oct</span><span><strong>First clean for heavy-canopy homes.</strong> If you have sycamore, lime or early-dropping species, October is when you need the first visit. Don't wait until all the leaves are down — a partly full gutter in October rain is already causing overflow.</span></div>
     <div style="${row}"><span style="${icon}">Nov</span><span><strong>Main annual clean for most homes.</strong> After the peak of leaf fall (Birmingham's main drop is typically late October to mid-November), this is the right window for most properties. Clears the system before winter frost and sustained December rain.</span></div>
     <div style="${row}"><span style="${warn}">⚠</span><span><strong>Don't book too early for oak.</strong> If your main tree is oak, a November clean done before the oak has finished dropping will leave you with a half-full gutter again by Christmas. Consider a December or January follow-up.</span></div>
-    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/autumn-leaf-fall-tree-type" style="${link}">How Tree Type Changes Your Autumn Gutter Schedule</a></p>
+    <p style="margin-top:12px;">Related: <a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Type Changes Your Autumn Gutter Schedule</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">❄️ Winter 2027 — December to January 2028</strong></div>
@@ -124,7 +124,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   </div>
 </div>
 
-<p>Learn how the system works: <a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham</a></p>
+<p>Learn how the system works: <a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum/" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham</a></p>
 
 <h2>2027 Booking Windows: When to Call</h2>
 
@@ -163,7 +163,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   <div style="${hdr}"><strong style="color:#ffffff;">Terraced house (Birmingham's most common type)</strong></div>
   <div style="${body}">
     <p>Party walls mean shared drainage in some older terraces — a neighbour's debris can back up into your downpipe. If you share a rear downpipe run, consider booking at the same time as your neighbour to clear the whole system together. Access is typically straightforward from the front. Rear access depends on a shared entry or gate.</p>
-    <p>Related: <a href="https://wowgutters.co.uk/blog/terraced-house-gutters" style="${link}">Terraced House Gutters in Birmingham: What's Different</a></p>
+    <p>Related: <a href="https://wowgutters.co.uk/blog/terraced-house-gutters/" style="${link}">Terraced House Gutters in Birmingham: What's Different</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Semi-detached</strong></div>
@@ -174,13 +174,13 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   <div style="${hdr}"><strong style="color:#ffffff;">Detached and larger homes</strong></div>
   <div style="${body}">
     <p>More linear metres of gutter, often multiple roof sections with different falls and downpipes. Extensions and conservatories add flat-roof drainage that needs separate consideration. Plan for a longer visit time and confirm all sections — including any rear and side returns — are covered when booking.</p>
-    <p>Related: <a href="https://wowgutters.co.uk/blog/flat-roof-gutters-birmingham-maintenance-guide" style="${link}">Flat Roof Gutters in Birmingham: The Maintenance Problem Most Guides Ignore</a></p>
+    <p>Related: <a href="https://wowgutters.co.uk/blog/flat-roof-gutters-birmingham-maintenance-guide/" style="${link}">Flat Roof Gutters in Birmingham: The Maintenance Problem Most Guides Ignore</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Bungalows</strong></div>
   <div style="${body}">
     <p>Lower gutterline means debris is easier to spot from the ground, but it also means more gutter length relative to footprint. Bungalows often have guttering on all four sides at the same height. Confirm all elevations are included when booking — some contractors price only the front by default.</p>
-    <p>Related: <a href="https://wowgutters.co.uk/blog/bungalow-gutter-cleaning" style="${link}">Bungalow Gutter Cleaning: What's Different About a Single-Storey Roofline</a></p>
+    <p>Related: <a href="https://wowgutters.co.uk/blog/bungalow-gutter-cleaning/" style="${link}">Bungalow Gutter Cleaning: What's Different About a Single-Storey Roofline</a></p>
   </div>
 
 </div>
@@ -206,7 +206,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
 
   <div style="${hdr}"><strong style="color:#ffffff;">What does a 2027 gutter clean cost in Birmingham?</strong></div>
   <div style="${body}">
-    <p>Price depends on the property: number of storeys, run length and access. The best starting point is a written quote — WOW Gutters Ltd quotes are free and without obligation. See our detailed <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide" style="${link}">gutter cleaning cost guide</a> for ranges by property type, or use our <a href="https://wowgutters.co.uk/gutter-cleaning-calculator" style="${link}">instant price calculator</a>.</p>
+    <p>Price depends on the property: number of storeys, run length and access. The best starting point is a written quote — WOW Gutters Ltd quotes are free and without obligation. See our detailed <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide/" style="${link}">gutter cleaning cost guide</a> for ranges by property type, or use our <a href="https://wowgutters.co.uk/gutter-cleaning-calculator/" style="${link}">instant price calculator</a>.</p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Can gutters be cleaned in January and February?</strong></div>
@@ -233,8 +233,8 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   </div>
 </div>
 
-<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a free 2027 quote</a> — no obligation, fully insured, serving <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a> and all of the West Midlands.</p>
+<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free 2027 quote</a> — no obligation, fully insured, serving <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and all of the West Midlands.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule" style="${link}">Month-by-Month Gutter Maintenance Schedule</a> | <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-2027-planning-guide" style="${link}">2027 Booking & Cost Planning Guide</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Month-by-Month Gutter Maintenance Schedule</a> | <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage/" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-2027-planning-guide/" style="${link}">2027 Booking & Cost Planning Guide</a></p>
 `,
 };
