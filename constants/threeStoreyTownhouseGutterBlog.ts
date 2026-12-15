@@ -132,7 +132,7 @@ export const threeStoreyTownhouseGutterBlogPost: BlogPost = {
   category: 'Gutter Cleaning Guides',
   author: 'Abid Nazir',
   authorRole: 'Founder & Lead Gutter Technician, WOW Gutters Ltd',
-  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland Street, B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning and inspections across the West Midlands.',
+  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland St, Birmingham B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning and inspections across the West Midlands.',
   breadcrumbName: 'Three-Storey Townhouse Gutter Cleaning',
   featured: true,
   content,

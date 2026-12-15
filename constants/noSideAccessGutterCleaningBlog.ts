@@ -142,7 +142,7 @@ export const noSideAccessGutterCleaningBlogPost: BlogPost = {
   category: 'Gutter Cleaning Guides',
   author: 'Abid Nazir',
   authorRole: 'Founder & Lead Gutter Technician, WOW Gutters Ltd',
-  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland Street, B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning, inspections, and repairs across the West Midlands.',
+  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland St, Birmingham B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning, inspections, and repairs across the West Midlands.',
   breadcrumbName: 'No Side Access Gutter Cleaning',
   featured: true,
   content,

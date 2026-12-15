@@ -245,6 +245,12 @@ AddDefaultCharset UTF-8
   <FilesMatch "^(robots\\.txt|sitemap.*\\.xml|llm.*\\.txt)$">
     Header set Cache-Control "public, max-age=3600, must-revalidate"
   </FilesMatch>
+
+  # Next.js page data keeps the same file name on every deploy, so never cache it long-term.
+  # (Dec 2026: the CDN kept serving the 12 Dec build's copies after the 14 Dec deploy.)
+  <FilesMatch "^(index|__next\\..+)\\.txt$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
 </IfModule>
 
 # Gzip fallback when Brotli is unavailable
