@@ -13,9 +13,9 @@ const HERO_VIDEO_MOBILE = '/gutter-final-video-mobile.mp4';
 // "gutter cleaning birmingham"; /gutter-cleaning-birmingham/ covers districts & postcodes (lib/birminghamFocus.ts).
 const HERO_HEADLINES = [
   {
-    prefix: 'Birmingham',
+    prefix: 'Trusted',
     service: 'Gutter Cleaning',
-    highlight: 'Specialists',
+    highlight: 'Specialists in the West Midlands',
     bottom: 'Fast • Fully Insured • Same Day Booking',
   },
   {
