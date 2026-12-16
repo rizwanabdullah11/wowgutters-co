@@ -244,7 +244,7 @@ export const kingsHeathBlogPost: BlogPost = {
 
 <p><strong>Within Kings Heath / B14:</strong> Kings Heath High Street corridor · York Road · Addison Road · Livingstone Road · Alcester Road South · Institute Road · Vicarage Road · Silver Street · Poplar Road · Howard Road · Brandwood Road · Billesley Lane · Warstock Road · Druids Heath · Highter's Heath</p>
 
-<p><strong>Surrounding postcodes covered regularly:</strong> <a href="/gutter-cleaning-moseley/" style="${link}">Moseley (B13)</a> · <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Acocks Green (B27)</a> · <a href="/gutter-cleaning-hall-green/" style="${link}">Hall Green (B28)</a> · Yardley Wood (B14) · <a href="/gutter-cleaning-stirchley/" style="${link}">Stirchley (B30)</a> · <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath (B12)</a> · <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak (B29)</a> · <a href="/gutter-cleaning-harborne/" style="${link}">Harborne (B17)</a> · Billesley (B13) · Kings Norton (B30/B38)</p>
+<p><strong>Surrounding postcodes covered regularly:</strong> <a href="/gutter-cleaning-moseley/" style="${link}">Moseley (B13)</a> · <a href="/gutter-cleaning-acocks-green/" style="${link}">Acocks Green (B27)</a> · <a href="/gutter-cleaning-hall-green/" style="${link}">Hall Green (B28)</a> · Yardley Wood (B14) · <a href="/gutter-cleaning-stirchley/" style="${link}">Stirchley (B30)</a> · <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath (B12)</a> · <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak (B29)</a> · <a href="/gutter-cleaning-harborne/" style="${link}">Harborne (B17)</a> · Billesley (B13) · Kings Norton (B30/B38)</p>
 
 <p>Not sure if we cover your street? Call <a href="tel:07421433910" style="color: #047857; font-weight: 700; text-decoration: none;">07421 433910</a> and we'll confirm immediately.</p>
 
@@ -307,7 +307,7 @@ ${ctaBox}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">What other services do you offer in Kings Heath beyond gutter cleaning?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">We offer <a href="/services/roof-cleaning/" style="${link}">roof cleaning and moss removal</a>, <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning</a>, downpipe unblocking, and conservatory roof cleaning across B14 and surrounding postcodes. These can be arranged as standalone services or combined with a gutter clean in a single visit — often the most efficient approach for properties that need both the channel and the roof surface addressed.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">We offer <a href="/roof-cleaning/" style="${link}">roof cleaning and moss removal</a>, <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning</a>, downpipe unblocking, and conservatory roof cleaning across B14 and surrounding postcodes. These can be arranged as standalone services or combined with a gutter clean in a single visit — often the most efficient approach for properties that need both the channel and the roof surface addressed.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">How quickly can you attend a Kings Heath property after I call?</summary>
@@ -342,11 +342,11 @@ Open 24 hours a day, 7 days a week</p>
 <ul>
   <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Birmingham</a></li>
   <li><a href="/gutter-cleaning-moseley/" style="${link}">Gutter cleaning Moseley B13</a></li>
-  <li><a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
-  <li><a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Gutter cleaning Balsall Heath B12</a></li>
+  <li><a href="/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
+  <li><a href="/gutter-cleaning-balsall-heath/" style="${link}">Gutter cleaning Balsall Heath B12</a></li>
   <li><a href="/blog/prevent-damp-winter/" style="${link}">Can blocked gutters cause damp</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning Birmingham</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning Birmingham</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a></li>
   <li><a href="/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath service page</a></li>
 </ul>

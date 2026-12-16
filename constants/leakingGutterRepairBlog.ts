@@ -81,7 +81,7 @@ ${ctaTop}
 
 <p>"My gutter is leaking" describes a symptom, not a cause, and the correct response genuinely depends entirely on which of several different underlying situations is actually producing that symptom. A single failed joint seal on an otherwise sound system is a straightforward repair. The same visible leak on a system where every joint has reached the same age and condition simultaneously is frequently a sign that repair is genuinely a short-term patch rather than a real fix.</p>
 
-<p>As explained extensively throughout our detailed guidance on <a href="/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">hidden gutter damage that's easier to spot in summer</a>, a visible leak is often just the first symptom to become obvious, while the underlying cause — moisture that's been tracking behind the fascia, a bracket that's been quietly failing, silt that's been reducing capacity — has typically been developing for considerably longer than the leak itself has been visible. Answering "fix or replace" properly means understanding this underlying cause, not just treating the point where water is currently escaping.</p>
+<p>As explained extensively throughout our detailed guidance on <a href="/blog/hidden-gutter-damage-summer/" style="${link}">hidden gutter damage that's easier to spot in summer</a>, a visible leak is often just the first symptom to become obvious, while the underlying cause — moisture that's been tracking behind the fascia, a bracket that's been quietly failing, silt that's been reducing capacity — has typically been developing for considerably longer than the leak itself has been visible. Answering "fix or replace" properly means understanding this underlying cause, not just treating the point where water is currently escaping.</p>
 
 <div style="margin: 32px 0;">
   <img src="${IMG_BEFORE}" alt="Leaking Gutter Before Repair Inspection" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
@@ -147,7 +147,7 @@ ${ctaTop}
 
 <h2 id="what-happens-if-you-delay" style="font-size: 1.6rem; font-weight: 900; color: #0f172a; margin-top: 40px;">What Happens If You Delay the Decision Either Way</h2>
 
-<p>A leak left unaddressed while you decide, or simply left unaddressed through inaction, genuinely progresses along the chain described throughout our comprehensive guidance on how professional gutter cleaning extends the life of a property's roofline — fascia moisture exposure, bracket weakening, and eventually the internal damp covered extensively throughout our guidance on <a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">whether blocked or leaking gutters can cause damp</a>.</p>
+<p>A leak left unaddressed while you decide, or simply left unaddressed through inaction, genuinely progresses along the chain described throughout our comprehensive guidance on how professional gutter cleaning extends the life of a property's roofline — fascia moisture exposure, bracket weakening, and eventually the internal damp covered extensively throughout our guidance on <a href="/blog/clean-gutters-prevent-damp/" style="${link}">whether blocked or leaking gutters can cause damp</a>.</p>
 
 <p>The genuine cost of delay isn't simply "the leak continues" — it's that a problem which might have been a straightforward repair at the point it was first noticed can progress, given enough time, into the kind of wider replacement need that a prompt assessment would have avoided.</p>
 
@@ -226,12 +226,12 @@ ${ctaBox}
 
 <h2 id="related-articles" style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Articles</h2>
 <ul>
-  <li><strong><a href="/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></strong></li>
+  <li><strong><a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></strong></li>
   <li><strong><a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a></strong></li>
   <li><strong><a href="/blog/victorian-gutter-cleaning-birmingham/" style="${link}">Why Victorian Homes in Birmingham Need a Different Gutter Cleaning Approach</a></strong></li>
   <li><strong><a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean?</a></strong></li>
   <li><strong><a href="/blog/stop-gutters-blocking/" style="${link}">How Do You Stop Gutters From Blocking Again?</a></strong></li>
-  <li><strong><a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></strong></li>
+  <li><strong><a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></strong></li>
   <li><strong><a href="/blog/ask-before-hiring-gutter-cleaner/" style="${link}">The One Question to Ask Before Hiring Any Gutter Cleaner in the West Midlands</a></strong></li>
   <li><strong><a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder?</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-semi-detached-shared-boundary-birmingham/" style="${link}">Gutter Cleaning for Semi-Detached Homes</a></strong></li>

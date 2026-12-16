@@ -402,7 +402,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Yes — and it is one of the most common causes of penetrating damp in Birmingham properties. Joint failures, hairline cracks, and inlet blockages all create pathways for water to reach external walls rather than draining through the downpipe. Repeated saturation of brickwork creates penetrating damp pathways that track through to internal wall surfaces. <a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Read the full guide: Can Blocked Gutters Cause Damp?</a></p>
+      <p style="margin: 16px 0 0;">Yes — and it is one of the most common causes of penetrating damp in Birmingham properties. Joint failures, hairline cracks, and inlet blockages all create pathways for water to reach external walls rather than draining through the downpipe. Repeated saturation of brickwork creates penetrating damp pathways that track through to internal wall surfaces. <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Read the full guide: Can Blocked Gutters Cause Damp?</a></p>
     </div>
   </details>
 
@@ -432,7 +432,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">All Birmingham postcodes including Edgbaston, Harborne, Selly Oak, Kings Heath, Moseley, Bournville, Northfield, Erdington, Sutton Coldfield, and Castle Bromwich. Plus Solihull, Wolverhampton, Walsall, Dudley, West Bromwich, Coventry, Redditch, Bromsgrove, Worcester, Kidderminster, and all West Midlands areas. <a href="/gutter-cleaning-service-areas/" style="${link}">Full coverage: wowgutters.co.uk/areas-we-cover</a>.</p>
+      <p style="margin: 16px 0 0;">All Birmingham postcodes including Edgbaston, Harborne, Selly Oak, Kings Heath, Moseley, Bournville, Northfield, Erdington, Sutton Coldfield, and Castle Bromwich. Plus Solihull, Wolverhampton, Walsall, Dudley, West Bromwich, Coventry, Redditch, Bromsgrove, Worcester, Kidderminster, and all West Midlands areas. <a href="/gutter-cleaning-birmingham/" style="${link}">Full coverage: wowgutters.co.uk/areas-we-cover</a>.</p>
     </div>
   </details>
 
@@ -475,11 +475,11 @@ ${ctaBox}
   <li><a href="/blog/summer-gutter-maintenance/" style="color: #047857; font-weight: 600; text-decoration: none;">Late Summer Gutter Maintenance: Prepare Your Home for Autumn</a></li>
   <li><a href="/blog/birmingham-autumn-gutter-guide/" style="color: #047857; font-weight: 600; text-decoration: none;">Get Your Gutters Ready Before Birmingham's Autumn Leaves Arrive</a></li>
   <li><a href="/blog/birmingham-seasonal-gutter-guide/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham Gutter Maintenance Calendar: What to Do Each Season</a></li>
-  <li><a href="/blog/can-blocked-gutters-cause-damp/" style="color: #047857; font-weight: 600; text-decoration: none;">Can Blocked Gutters Cause Damp?</a></li>
+  <li><a href="/blog/clean-gutters-prevent-damp/" style="color: #047857; font-weight: 600; text-decoration: none;">Can Blocked Gutters Cause Damp?</a></li>
   <li><a href="/blog/year-round-gutter-protection/" style="color: #047857; font-weight: 600; text-decoration: none;">How Clean Gutters Help Protect Your Home Throughout the Year</a></li>
   <li><a href="/blog/roof-moss-removal-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Roof Cleaning and Moss Removal Birmingham</a></li>
   <li><a href="/blog/downpipe-unblocking-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Downpipe Unblocking</a></li>
-  <li><a href="/gutter-cleaning-service-areas/" style="color: #047857; font-weight: 600; text-decoration: none;">Areas We Cover</a></li>
+  <li><a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Areas We Cover</a></li>
 </ul>
   `,
 };

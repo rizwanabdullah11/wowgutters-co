@@ -199,7 +199,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>Assess Any Defects:</strong> If timber is found to be soft or brackets broken, arrange repairs prior to any painting.</li>
 </ol>
 
-<p>At WOW Gutters Ltd, our ground-based equipment combines industrial vacuum extraction with high-reach cleaning poles reaching up to four storeys, allowing the gutters and roofline to be serviced safely in one visit. See our <a href="https://wowgutters.co.uk/fascia-soffit-cleaning/" style="${link}">fascia and soffit cleaning service</a> for details.</p>
+<p>At WOW Gutters Ltd, our ground-based equipment combines industrial vacuum extraction with high-reach cleaning poles reaching up to four storeys, allowing the gutters and roofline to be serviced safely in one visit. See our <a href="https://wowgutters.co.uk/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning service</a> for details.</p>
 
 <h2 id="ground-inspection" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Ten-Minute Ground-Level Roofline Checklist</h2>
 
@@ -213,7 +213,7 @@ ${ctaTop}
   <li style="margin-bottom: 10px;"><strong>Bird or Squirrel Activity:</strong> Chewed gaps or nesting materials protruding from the soffit corner signify structural timber degradation requiring immediate attention.</li>
 </ul>
 
-<p>Our companion guide on <a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs/" style="${link}">soffit damage in West Midlands homes</a> details how to catch these early warnings before internal ceilings are affected. Always follow the Health and Safety Executive's <a href="https://www.hse.gov.uk/work-at-height/" target="_blank" rel="noopener noreferrer" style="${link}">guidance on working at height</a> and avoid ladder risks.</p>
+<p>Our companion guide on <a href="https://wowgutters.co.uk/blog/soffit-damage-signs/" style="${link}">soffit damage in West Midlands homes</a> details how to catch these early warnings before internal ceilings are affected. Always follow the Health and Safety Executive's <a href="https://www.hse.gov.uk/work-at-height/" target="_blank" rel="noopener noreferrer" style="${link}">guidance on working at height</a> and avoid ladder risks.</p>
 
 <figure style="margin: 32px 0;">
   <img src="${IMG_AFTER}" alt="Brilliant clean uPVC fascia and soffits after specialist wash in Birmingham" style="width: 100%; border-radius: 12px; border: 1px solid #e2e8f0;" loading="lazy" />
@@ -321,11 +321,11 @@ ${ctaBox}
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Technical Guides &amp; Services</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li><a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum/" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham: How It Works and What It Can Reach</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/soffit-damage-west-midlands-homes-early-signs/" style="${link}">Soffit Damage in West Midlands Homes: Early Signs You Shouldn't Ignore</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/soffit-damage-signs/" style="${link}">Soffit Damage in West Midlands Homes: Early Signs You Shouldn't Ignore</a></li>
   <li><a href="https://wowgutters.co.uk/blog/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning in Birmingham: Gutters, Fascias &amp; Soffits Explained</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
   <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
-  <li><a href="https://wowgutters.co.uk/fascia-soffit-cleaning/" style="${link}">Our Birmingham Fascia and Soffit Cleaning Services</a></li>
+  <li><a href="https://wowgutters.co.uk/services/upvc-cleaning/" style="${link}">Our Birmingham Fascia and Soffit Cleaning Services</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>

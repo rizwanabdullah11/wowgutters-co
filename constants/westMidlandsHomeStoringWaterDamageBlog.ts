@@ -90,7 +90,7 @@ ${ctaTop}
 
 <p>This is what "storing" water damage actually means. It's not a single event you'd notice. It's a slow accumulation, rainfall event by rainfall event, in a component of your home that's designed to handle occasional dampness but not sustained, repeated saturation. And because each individual contribution is so small, there's no single moment where you'd notice anything happening — right up until the accumulated total finally exceeds what the material can handle, and the damage becomes visible all at once.</p>
 
-<p>Read more: <a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> · <a href="/blog/seasonal-home-maintenance/" style="${link}">The One Home Maintenance Task Birmingham Homeowners Consistently Miss Each Summer</a></p>
+<p>Read more: <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> · <a href="/blog/seasonal-home-maintenance/" style="${link}">The One Home Maintenance Task Birmingham Homeowners Consistently Miss Each Summer</a></p>
 
 <h2 id="five-places">2. The Five Places Damage Accumulates Without Being Seen</h2>
 
@@ -266,7 +266,7 @@ ${ctaBox}
   <li><a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a></li>
   <li><a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></li>
   <li><a href="/blog/summer-gutter-inspections/" style="${link}">How Dry Summer Weather Makes Gutter Inspections Easier</a></li>
-  <li><a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
+  <li><a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
   <li><a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a></li>
   <li><a href="/blog/clean-gutters-prevent-damp/" style="${link}">How Clean Gutters Help Protect Your Home Throughout the Year</a></li>
   <li><a href="/blog/birmingham-gutter-health-check-summer/" style="${link}">Why Every Birmingham Home Needs a Gutter Health Check This Summer</a></li>

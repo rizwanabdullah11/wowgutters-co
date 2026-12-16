@@ -96,7 +96,7 @@ export function getRoofSuburbLanding(slug: string): SuburbPageData | null {
       { href: areaPath(slug), label: `Gutter cleaning ${suburb.city}` },
       ...suburb.areaLinks.slice(0, 4),
       { href: '/services/roof-inspection/', label: 'Roof inspection' },
-      { href: '/help/clean/', label: 'Moss removal' },
+      { href: '/roof-cleaning/', label: 'Moss removal' },
     ],
     whatsappPrefix: `Hi WOW Gutters Ltd, I'm interested in roof cleaning in ${suburb.city}.`,
     faqs,

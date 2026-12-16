@@ -96,7 +96,7 @@ ${ctaTop}
 </figure>
 
 <h2 id="what-spring-brings" style="${h2}">2. What a Spring Clean Catches (April–May)</h2>
-<p>Even if your gutters were spotless in November, winter frosts loosen clumps of <a href="/services/roof-cleaning/" style="${link}">roof moss</a> from concrete interlocking tiles, and spring winds bring tree blossom, catkins and sycamore helicopter seeds.</p>
+<p>Even if your gutters were spotless in November, winter frosts loosen clumps of <a href="/roof-cleaning/" style="${link}">roof moss</a> from concrete interlocking tiles, and spring winds bring tree blossom, catkins and sycamore helicopter seeds.</p>
 
 <p>Without a spring clear, those seeds land on damp silt and germinate into <a href="/blog/gutters-full-of-weeds/" style="${link}">grass and seedlings inside the gutter</a> during warm summer showers. We regularly see this on tree-lined streets in <a href="/gutter-cleaning-kings-heath/" style="${link}">Kings Heath (B14)</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a> and <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>.</p>
 
@@ -146,7 +146,7 @@ ${ctaTop}
   <li>You have mature sycamore, oak, lime or horse chestnut trees overhanging the roof</li>
   <li>Concrete roof tiles are visibly shedding moss clumps onto patios and driveways</li>
   <li>Your home has a <a href="/blog/shared-downpipes-corner-hoppers/" style="${link}">shared downpipe or corner hopper</a> carrying runoff from two roofs</li>
-  <li>You have previously needed <a href="/services/gutter-repairs/" style="${link}">gutter repairs</a> for sagging brackets or leaking joints</li>
+  <li>You have previously needed <a href="/gutter-repairs/" style="${link}">gutter repairs</a> for sagging brackets or leaking joints</li>
 </ul>
 <p>Check our <a href="/gutter-cleaning-prices/" style="${link}">fixed gutter cleaning prices</a> or use the <a href="/gutter-cleaning-calculator/" style="${link}">instant price calculator</a> to budget for annual or twice-yearly visits.</p>
 

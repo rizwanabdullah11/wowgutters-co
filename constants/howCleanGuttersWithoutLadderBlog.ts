@@ -142,7 +142,7 @@ ${ctaTop}
 
 <p>Severe accumulation cases, of the kind documented in genuinely extreme form throughout our <a href="/blog/warehouse-gutter-case-study/" style="${link}">warehouse box gutter case study where compacted silt had progressed to the point of supporting actively rooted grass and wheat growth</a>, sometimes exceed what vacuum extraction alone can realistically achieve, requiring supplementary manual extraction specifically for rooted vegetation before the vacuum system can complete the remaining clearance — though this represents a genuinely rare exception encountered primarily on severely neglected commercial properties, rather than the norm for typical residential and standard commercial jobs across the region.</p>
 
-<p>Commercial and warehouse box gutters, as covered throughout our <a href="/blog/commercial-warehouse-gutter-clearing-birmingham/" style="${link}">commercial warehouse gutter clearing case studies</a>, often involve considerably longer, wider channels requiring a somewhat adapted operational approach, sometimes incorporating roof-level access to supplement ground-based equipment specifically for the very largest commercial-scale gutter runs where ground-based reach alone genuinely cannot cover the full extent efficiently.</p>
+<p>Commercial and warehouse box gutters, as covered throughout our <a href="/blog/warehouse-gutter-clearing/" style="${link}">commercial warehouse gutter clearing case studies</a>, often involve considerably longer, wider channels requiring a somewhat adapted operational approach, sometimes incorporating roof-level access to supplement ground-based equipment specifically for the very largest commercial-scale gutter runs where ground-based reach alone genuinely cannot cover the full extent efficiently.</p>
 
 <figure style="margin: 24px 0;">
   <img
@@ -250,11 +250,11 @@ ${ctaBox}
   <li><a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean?</a></li>
   <li><a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></li>
   <li><a href="/blog/summer-gutter-inspections/" style="${link}">How Dry Summer Weather Makes Gutter Inspections Easier</a></li>
-  <li><a href="/blog/early-gutter-signs-birmingham/" style="${link}">Early Signs of Blocked Gutters in Birmingham</a></li>
+  <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Early Signs of Blocked Gutters in Birmingham</a></li>
   <li><a href="/blog/wind-debris-gutters/" style="${link}">How Wind Direction Affects Debris Build-Up in Birmingham Gutters</a></li>
   <li><a href="/blog/gutter-cleaning-semi-detached-shared-boundary-birmingham/" style="${link}">Gutter Cleaning for Semi-Detached Homes: The Shared Boundary Issue</a></li>
   <li><a href="/blog/warehouse-gutter-case-study/" style="${link}">Warehouse Gutter Clearing: When Grass Is Growing in Your Box Gutter</a></li>
-  <li><a href="/blog/commercial-warehouse-gutter-clearing-birmingham/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a></li>
+  <li><a href="/blog/warehouse-gutter-clearing/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a></li>
   <li><a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham Gutter Maintenance Calendar</a></li>
 </ul>
 `,

@@ -141,7 +141,7 @@ export default function Footer() {
                   <ul className="footer-list">
                     {services.map((item, i) => (
                       <li key={i}>
-                        <Link href={`/services/${item.toLowerCase().replace(/\s+/g, '-')}`} className="footer-link">
+                        <Link href={({ 'Roof Cleaning': '/roof-cleaning/', 'Gutter Repairs': '/gutter-repairs/' } as Record<string, string>)[item] ?? `/services/${item.toLowerCase().replace(/\s+/g, '-')}/`} className="footer-link">
                           <ArrowRight className="w-3 h-3 link-arrow" /> {item}
                         </Link>
                       </li>

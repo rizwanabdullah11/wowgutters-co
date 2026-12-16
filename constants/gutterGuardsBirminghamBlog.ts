@@ -218,6 +218,6 @@ export const gutterGuardsBirminghamBlogPost: BlogPost = {
 
 <p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free no-obligation quote</a> — Birmingham and the wider West Midlands.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage/" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide/" style="${link}">Gutter Cleaning Cost Guide Birmingham</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/never-clean-gutters-damage/" style="${link}">What Happens If You Never Clean Your Gutters</a> | <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide/" style="${link}">Gutter Cleaning Cost Guide Birmingham</a></p>
 `,
 };

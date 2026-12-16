@@ -50,7 +50,7 @@ export const gutterInspectionSaveBirminghamBlogPost: BlogPost = {
 
 <p>The difference between those two categories, on a Birmingham residential property, is measured in thousands of pounds.</p>
 
-<p>This blog explains exactly what a professional gutter inspection involves, what it consistently finds on Birmingham properties, and why it is one of the most cost-effective single maintenance decisions available to any homeowner in the <a href="/west-midlands/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>.</p>
+<p>This blog explains exactly what a professional gutter inspection involves, what it consistently finds on Birmingham properties, and why it is one of the most cost-effective single maintenance decisions available to any homeowner in the <a href="/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>.</p>
 
 <blockquote style="border-left: 4px solid #19C58B; padding: 16px 20px; margin: 24px 0; background: #f0fdf4; border-radius: 0 8px 8px 0; color: #1e293b;">
   <strong>📞 Ready to find out what's above your head?</strong><br/>
@@ -79,7 +79,7 @@ export const gutterInspectionSaveBirminghamBlogPost: BlogPost = {
 
 <p>There is a meaningful difference between a gutter clean and a <a href="/services/gutter-inspection/" style="${link}">gutter inspection Birmingham</a> — and understanding that difference is the starting point for understanding the value the inspection provides.</p>
 
-<p>A gutter clean addresses what is in the channel. Debris is removed, downpipes are cleared, the system is flow-tested. The result is a functioning drainage system — which is the primary goal and an entirely valuable outcome. Our <a href="/help/unblock/" style="${link}">professional gutter cleaning service</a> delivers exactly that on every visit.</p>
+<p>A gutter clean addresses what is in the channel. Debris is removed, downpipes are cleared, the system is flow-tested. The result is a functioning drainage system — which is the primary goal and an entirely valuable outcome. Our <a href="/downpipe-unblocking/" style="${link}">professional gutter cleaning service</a> delivers exactly that on every visit.</p>
 
 <p>A gutter inspection does everything a clean does and adds a systematic assessment of every component in the drainage system — and every roofline component connected to it. The inspection produces not just a cleared channel but a documented condition report: every joint assessed, every bracket examined, every fascia board section observed, every roofline element within reach of the inspection equipment recorded.</p>
 
@@ -112,7 +112,7 @@ export const gutterInspectionSaveBirminghamBlogPost: BlogPost = {
 
 <p>A channel with a moderate debris load that is still partially draining produces intermittent overflow during the heaviest rainfall events. A channel with a blocked downpipe produces overflow during every rainfall event of any significance — because the full drainage volume from the roof area has no exit point and must overflow the channel front edge entirely.</p>
 
-<p><a href="/help/unblock/" style="${link}">Downpipe unblocking Birmingham</a> is included on every WOW Gutters inspection and cleaning visit as standard — not an additional service, not something requested separately. Every downpipe is tested and cleared where a blockage is found, because a clear channel draining into a blocked downpipe is a non-functioning system. See also our <a href="/blog/downpipe-shoe/" style="${link}">downpipe shoe guide</a> for how blockages at the base concentrate overflow.</p>
+<p><a href="/downpipe-unblocking/" style="${link}">Downpipe unblocking Birmingham</a> is included on every WOW Gutters inspection and cleaning visit as standard — not an additional service, not something requested separately. Every downpipe is tested and cleared where a blockage is found, because a clear channel draining into a blocked downpipe is a non-functioning system. See also our <a href="/blog/downpipe-shoe/" style="${link}">downpipe shoe guide</a> for how blockages at the base concentrate overflow.</p>
 
 <h3>Joint failures and sealant deterioration</h3>
 
@@ -120,7 +120,7 @@ export const gutterInspectionSaveBirminghamBlogPost: BlogPost = {
 
 <p>A failed joint produces a slow, persistent drip between the back of the gutter and the fascia board behind it — not the visible overflow that most homeowners associate with a gutter problem, but a hidden moisture delivery to the fascia surface that causes progressive deterioration without any ground-level warning sign.</p>
 
-<p><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a> include the paint failure on the fascia board surface that is the first visible evidence of this hidden joint failure. By the time the paint is visibly failing, the moisture has been contacting the fascia for long enough to have caused the preliminary stages of material deterioration behind it. Where joints have already failed, our <a href="/help/repair/" style="${link}">gutter repair service</a> addresses the issue before the next rainfall season.</p>
+<p><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a> include the paint failure on the fascia board surface that is the first visible evidence of this hidden joint failure. By the time the paint is visibly failing, the moisture has been contacting the fascia for long enough to have caused the preliminary stages of material deterioration behind it. Where joints have already failed, our <a href="/gutter-repairs/" style="${link}">gutter repair service</a> addresses the issue before the next rainfall season.</p>
 
 <h3>Bracket displacement and gutter sag</h3>
 
@@ -132,7 +132,7 @@ export const gutterInspectionSaveBirminghamBlogPost: BlogPost = {
 
 <h3>Moss coverage on roof tiles</h3>
 
-<p><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> is recommended on a significant proportion of Birmingham inspection visits because the moss coverage found on roof tiles — particularly on north-facing slopes — is the upstream source of the secondary debris input that replenishes the channel after every clean.</p>
+<p><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> is recommended on a significant proportion of Birmingham inspection visits because the moss coverage found on roof tiles — particularly on north-facing slopes — is the upstream source of the secondary debris input that replenishes the channel after every clean.</p>
 
 <p>Moss grows on Birmingham tiles through the damp autumn and winter months and loosens in the warmer summer temperatures, washing fragments into the gutter channel below with every summer rainfall event. A channel cleaned annually but whose roof has never been moss-treated will accumulate moss debris throughout the growing season regardless of the clean's thoroughness.</p>
 
@@ -174,7 +174,7 @@ ${ctaBox}
 
 <h3>4. The moss that is still a roof treatment</h3>
 
-<p>Roof moss identified on inspection at early-to-moderate coverage stage is addressable with a treatment visit. <a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> applies a treatment to the affected tile surfaces that inhibits further growth and begins the die-off of existing coverage. Cost: moderate.</p>
+<p>Roof moss identified on inspection at early-to-moderate coverage stage is addressable with a treatment visit. <a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> applies a treatment to the affected tile surfaces that inhibits further growth and begins the die-off of existing coverage. Cost: moderate.</p>
 
 <p>The same moss, another two or three growing seasons later, has spread to full coverage of the affected roof slope. Tile surfaces have been compromised at the edges by root penetration. Tile edge lifting has occurred at the most densely covered sections. The moss treatment has become a moss treatment plus tile assessment plus potential re-bedding of displaced tiles plus ongoing secondary debris management. Cost: higher.</p>
 
@@ -218,15 +218,15 @@ ${ctaBox}
 
 <h3>Properties near trees</h3>
 
-<p>Properties adjacent to mature trees — common throughout south Birmingham postcodes including <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, and <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a> — receive the highest leaf and organic debris volumes annually. These properties benefit from inspection twice yearly — late spring and late autumn — to manage the debris cycle that tree coverage produces.</p>
+<p>Properties adjacent to mature trees — common throughout south Birmingham postcodes including <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, and <a href="/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a> — receive the highest leaf and organic debris volumes annually. These properties benefit from inspection twice yearly — late spring and late autumn — to manage the debris cycle that tree coverage produces.</p>
 
 <h3>Victorian and Edwardian period properties</h3>
 
-<p>The solid-wall construction of Birmingham's Victorian and Edwardian housing stock — found across the inner-city postcodes and in the older residential streets of south Birmingham — provides no cavity buffer against moisture migration from gutter overflow. <a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a> covers the specific inspection challenges of Birmingham's period property stock, where the consequence of a missed drainage failure is faster and more expensive than on modern cavity-wall properties. Similar risks apply in <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a> and <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>.</p>
+<p>The solid-wall construction of Birmingham's Victorian and Edwardian housing stock — found across the inner-city postcodes and in the older residential streets of south Birmingham — provides no cavity buffer against moisture migration from gutter overflow. <a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a> covers the specific inspection challenges of Birmingham's period property stock, where the consequence of a missed drainage failure is faster and more expensive than on modern cavity-wall properties. Similar risks apply in <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a> and <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>.</p>
 
 <h3>Properties with aging UPVC replacement guttering</h3>
 
-<p>The UPVC replacement guttering fitted on Birmingham's interwar semi-detached stock between the 1980s and early 2000s is now at or past its designed service life for joint sealants. Properties in <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a> and surrounding east Birmingham postcodes with this property type benefit from inspection that specifically assesses joint integrity across the complete run.</p>
+<p>The UPVC replacement guttering fitted on Birmingham's interwar semi-detached stock between the 1980s and early 2000s is now at or past its designed service life for joint sealants. Properties in <a href="/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a> and surrounding east Birmingham postcodes with this property type benefit from inspection that specifically assesses joint integrity across the complete run.</p>
 
 <h3>Pre-sale properties</h3>
 
@@ -248,7 +248,7 @@ ${ctaBox}
 
 <h3>Urban particulate adds to debris profile</h3>
 
-<p>In inner-city Birmingham postcodes — <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a>, <a href="/blog/gutter-cleaning-nechells/" style="${link}">Nechells B7</a>, <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a> — the atmospheric particulate from traffic corridors contributes a continuous, non-seasonal debris source that compacts at the channel base more densely than organic debris alone. This urban silt layer requires vacuum extraction rather than hand-clearing to remove effectively.</p>
+<p>In inner-city Birmingham postcodes — <a href="/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a>, <a href="/gutter-cleaning-birmingham/" style="${link}">Nechells B7</a>, <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a> — the atmospheric particulate from traffic corridors contributes a continuous, non-seasonal debris source that compacts at the channel base more densely than organic debris alone. This urban silt layer requires vacuum extraction rather than hand-clearing to remove effectively.</p>
 
 <p><a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter preparation</a> — inspections arranged before Birmingham's heavy autumn rainfall season are the most effective preparation available, establishing the complete drainage system in a confirmed, documented condition before the highest-demand period of the year begins.</p>
 
@@ -266,7 +266,7 @@ ${ctaBox}
 
 <h3>Systematic downpipe testing and clearance</h3>
 
-<p>Every downpipe on the property is tested before and after the channel clearance. Where a blockage is found — at the entry point, at an intermediate position, or at the base shoe — it is cleared as part of the standard visit. <a href="/help/unblock/" style="${link}">Downpipe unblocking Birmingham</a> is included, not charged as an additional service.</p>
+<p>Every downpipe on the property is tested before and after the channel clearance. Where a blockage is found — at the entry point, at an intermediate position, or at the base shoe — it is cleared as part of the standard visit. <a href="/downpipe-unblocking/" style="${link}">Downpipe unblocking Birmingham</a> is included, not charged as an additional service.</p>
 
 <h3>Complete flow testing</h3>
 
@@ -316,7 +316,7 @@ ${ctaBox}
 
 <p>A professional gutter inspection carried out before marketing — with the written condition report and photographic documentation as evidence — demonstrates to a buyer's surveyor that the drainage system has been assessed and maintained to a professional standard. This changes the surveyor's starting point from "no evidence of maintenance" to "recent professional inspection with documented findings addressed."</p>
 
-<p>For sellers in premium Birmingham postcodes — <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a> — where properties carry higher values and where buyers commission more thorough surveys, the inspection documentation provides evidence of maintenance standard that supports the asking price rather than giving the buyer a negotiating position.</p>
+<p>For sellers in premium Birmingham postcodes — <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a> — where properties carry higher values and where buyers commission more thorough surveys, the inspection documentation provides evidence of maintenance standard that supports the asking price rather than giving the buyer a negotiating position.</p>
 
 <p>The condition report from a recent professional inspection is also valuable for the seller's solicitor when responding to buyer enquiries about maintenance history. A documented inspection with photographic evidence is more persuasive than a verbal assurance that "the gutters have always been fine."</p>
 
@@ -369,7 +369,7 @@ ${ctaBox}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Can you inspect gutters on period properties with cast iron guttering?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes. Our vacuum system operates entirely from ground level — no ladder contacts any part of the gutter system, including original cast iron guttering. On listed or characterised period properties in Edgbaston and Harborne where cast iron gutter components are heritage fabric, this non-contact method is the correct professional approach to both inspection and cleaning. <a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a> and <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> cover the specific inspection requirements of Birmingham's heritage property stock in detail.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes. Our vacuum system operates entirely from ground level — no ladder contacts any part of the gutter system, including original cast iron guttering. On listed or characterised period properties in Edgbaston and Harborne where cast iron gutter components are heritage fabric, this non-contact method is the correct professional approach to both inspection and cleaning. <a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a> and <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> cover the specific inspection requirements of Birmingham's heritage property stock in detail.</p></div>
   </details>
 </div>
 
@@ -401,9 +401,9 @@ Open 24 hours a day, 7 days a week</p>
 <h2>Related Guides</h2>
 <ul>
   <li><a href="/services/gutter-inspection/" style="${link}">Gutter inspection Birmingham</a></li>
-  <li><a href="/help/unblock/" style="${link}">Professional gutter cleaning service</a></li>
+  <li><a href="/downpipe-unblocking/" style="${link}">Professional gutter cleaning service</a></li>
   <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Birmingham</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a></li>
   <li><a href="/blog/prevent-damp-winter/" style="${link}">Can blocked gutters cause damp</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a></li>
@@ -411,16 +411,16 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/blog/birmingham-rain-gutter-damage/" style="${link}">How Birmingham rainfall damages homes</a></li>
   <li><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter cleaning results</a></li>
   <li><a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter preparation</a></li>
-  <li><a href="/blog/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a></li>
+  <li><a href="/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a></li>
   <li><a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a></li>
   <li><a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath B14</a></li>
-  <li><a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Gutter cleaning Selly Oak B29</a></li>
-  <li><a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
+  <li><a href="/gutter-cleaning-selly-oak/" style="${link}">Gutter cleaning Selly Oak B29</a></li>
+  <li><a href="/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
   <li><a href="/blog/gutter-cleaning-birmingham-summer/" style="${link}">Summer gutter cleaning Birmingham</a></li>
   <li><a href="/blog/gutter-repairs-guide/" style="${link}">Gutter repairs guide</a></li>
   <li><a href="/blog/ladder-free-gutter-cleaning/" style="${link}">Ladder-free gutter cleaning</a></li>
   <li><a href="/blog/downpipe-shoe/" style="${link}">Downpipe shoe blockages</a></li>
-  <li><a href="/help/repair/" style="${link}">Gutter repair service</a></li>
+  <li><a href="/gutter-repairs/" style="${link}">Gutter repair service</a></li>
   <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Birmingham</a></li>
   <li><a href="/quote/" style="${link}">Get a free quote</a></li>
 </ul>

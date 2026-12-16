@@ -102,7 +102,7 @@ export const sellyOakBlogPost: BlogPost = {
   <li><strong>Leaf and silt compaction</strong> — leaves from mature trees compact through winter rainfall into a dense mat across the gutter outlet.</li>
   <li><strong>Blocked downpipes</strong> — common on terraced housing along Bristol Road South, Tiverton Road, and streets off Oak Tree Lane where a single blocked downpipe backs up the entire run.</li>
   <li><strong>Gutter overflow onto shared walls</strong> — on tightly-packed B29 terraces, overflow from one property saturates shared brickwork.</li>
-  <li><strong>Moss transfer from roof to gutter</strong> — particularly near the Bournville border on north-facing slopes. See our <a href="/help/clean/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning and moss removal</a> service.</li>
+  <li><strong>Moss transfer from roof to gutter</strong> — particularly near the Bournville border on north-facing slopes. See our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning and moss removal</a> service.</li>
   <li><strong>Fascia board damage</strong> — repeated wetting from overflow causes paint failure and wet rot. Our <a href="/services/upvc-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">fascia and soffit cleaning</a> service restores stained UPVC and timber rooflines.</li>
 </ul>
 
@@ -124,7 +124,7 @@ export const sellyOakBlogPost: BlogPost = {
 <ol>
   <li><strong>Site assessment</strong> — gutter run inspected for visible damage before work begins.</li>
   <li><strong>Full channel vacuum</strong> — systematic end-to-end clearance; debris removed, not redistributed.</li>
-  <li><strong>Downpipe clearance and flush</strong> — every downpipe checked; see our <a href="/help/unblock/" style="color: #047857; font-weight: 600; text-decoration: none;">downpipe unblocking</a> service for severe blockages.</li>
+  <li><strong>Downpipe clearance and flush</strong> — every downpipe checked; see our <a href="/downpipe-unblocking/" style="color: #047857; font-weight: 600; text-decoration: none;">downpipe unblocking</a> service for severe blockages.</li>
   <li><strong>Flow test</strong> — water run through the full system before we leave.</li>
   <li><strong>Before and after photographs</strong> — same angles, sent the same day, every job.</li>
   <li><strong>Written job summary</strong> — honest reporting on gutter and fascia condition, no pressure for upsells.</li>
@@ -315,10 +315,10 @@ export const sellyOakBlogPost: BlogPost = {
 
 <ul>
   <li><strong><a href="/gutter-cleaning-birmingham/" style="color: #047857; text-decoration: none;">Gutter cleaning in Birmingham</a></strong></li>
-  <li><strong><a href="/help/clean/" style="color: #047857; text-decoration: none;">Roof cleaning and moss removal</a></strong></li>
+  <li><strong><a href="/roof-cleaning/" style="color: #047857; text-decoration: none;">Roof cleaning and moss removal</a></strong></li>
   <li><strong><a href="/services/upvc-cleaning/" style="color: #047857; text-decoration: none;">Fascia and soffit cleaning</a></strong></li>
-  <li><strong><a href="/help/unblock/" style="color: #047857; text-decoration: none;">Downpipe unblocking</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-harborne/" style="color: #047857; text-decoration: none;">Gutter cleaning Harborne B17</a></strong></li>
+  <li><strong><a href="/downpipe-unblocking/" style="color: #047857; text-decoration: none;">Downpipe unblocking</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-harborne/" style="color: #047857; text-decoration: none;">Gutter cleaning Harborne B17</a></strong></li>
   <li><strong><a href="/gutter-cleaning-bournville/" style="color: #047857; text-decoration: none;">Gutter cleaning Bournville</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">Signs your gutters need cleaning</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-bartley-green/" style="color: #047857; text-decoration: none;">Gutter cleaning Bartley Green B32</a></strong></li>

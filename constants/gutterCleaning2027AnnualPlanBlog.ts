@@ -174,7 +174,7 @@ export const gutterCleaning2027AnnualPlanBlogPost: BlogPost = {
   <div style="${hdr}"><strong style="color:#ffffff;">Detached and larger homes</strong></div>
   <div style="${body}">
     <p>More linear metres of gutter, often multiple roof sections with different falls and downpipes. Extensions and conservatories add flat-roof drainage that needs separate consideration. Plan for a longer visit time and confirm all sections — including any rear and side returns — are covered when booking.</p>
-    <p>Related: <a href="https://wowgutters.co.uk/blog/flat-roof-gutters-birmingham-maintenance-guide/" style="${link}">Flat Roof Gutters in Birmingham: The Maintenance Problem Most Guides Ignore</a></p>
+    <p>Related: <a href="https://wowgutters.co.uk/blog/flat-roof-gutters/" style="${link}">Flat Roof Gutters in Birmingham: The Maintenance Problem Most Guides Ignore</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Bungalows</strong></div>

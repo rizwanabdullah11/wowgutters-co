@@ -344,7 +344,7 @@ ${ctaBox}
   <li><a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a></li>
   <li><a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean?</a></li>
   <li><a href="/blog/west-midlands-water-damage/" style="${link}">Is Your West Midlands Home Quietly Storing Water Damage Right Now?</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Downpipe Unblocking</a></li>
   <li><a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham Gutter Maintenance Calendar</a></li>
   <li><a href="/blog/flat-roof-gutters/" style="${link}">Flat Roof Gutters in Birmingham</a></li>

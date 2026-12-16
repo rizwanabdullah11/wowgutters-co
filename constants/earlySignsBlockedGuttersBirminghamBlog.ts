@@ -147,7 +147,7 @@ ${ctaTop}
   </tbody>
 </table>
 
-<p><strong>Efflorescence</strong> — white, powdery mineral deposits alongside staining mean moisture has penetrated deep enough into brickwork to carry dissolved salts to the surface. <a href="/blog/prevent-damp-winter/" style="${link}">Penetrating damp from blocked gutters</a> — on Victorian solid-wall properties in <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> and <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, this progression is faster than on cavity-wall semis.</p>
+<p><strong>Efflorescence</strong> — white, powdery mineral deposits alongside staining mean moisture has penetrated deep enough into brickwork to carry dissolved salts to the surface. <a href="/blog/prevent-damp-winter/" style="${link}">Penetrating damp from blocked gutters</a> — on Victorian solid-wall properties in <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> and <a href="/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, this progression is faster than on cavity-wall semis.</p>
 
 <p><a href="/blog/silent-gutter-damage-birmingham/" style="${link}">Silently blocked gutter damage Birmingham</a> — the complete guide to reading this and all other silent damage indicators.</p>
 
@@ -178,7 +178,7 @@ ${ctaMid}
 <p>Press firmly on accessible timber fascia with your thumb. Timber that yields slightly under firm pressure has absorbed moisture to early wet rot stage — detectable before obvious visual surface change.</p>
 
 <h3>C3 — UPVC Surface Micro-Cracking</h3>
-<p>On interwar semis across <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, and <a href="/blog/gutter-cleaning-yardley/" style="${link}">gutter cleaning Yardley B25</a>, ageing UPVC fascia from the 1980s–90s shows fine surface fractures at the lower edge where moisture contact has been most consistent.</p>
+<p>On interwar semis across <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, and <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning Yardley B25</a>, ageing UPVC fascia from the 1980s–90s shows fine surface fractures at the lower edge where moisture contact has been most consistent.</p>
 
 <h2 id="category-d">6. Warning Sign Category D — The Downpipe Diagnostic</h2>
 
@@ -203,7 +203,7 @@ ${ctaMid}
 
 <p><a href="/services/gutter-cleaning/" style="${link}">Downpipe unblocking Birmingham</a> — included on every WOW Gutters visit as standard. <a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter preparation Birmingham</a> — a downpipe showing reduced flow in summer will fail completely in autumn's sustained downpours.</p>
 
-<p>Properties in <a href="/blog/gutter-cleaning-nechells/" style="${link}">gutter cleaning Nechells B7</a> and <a href="/blog/gutter-cleaning-ladywood/" style="${link}">gutter cleaning Ladywood B16</a> face the densest urban atmospheric particulate compression at downpipe entry points. Terraced rooflines in <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a> mean a single shared downpipe blockage can affect multiple adjacent properties.</p>
+<p>Properties in <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning Nechells B7</a> and <a href="/blog/gutter-cleaning-ladywood/" style="${link}">gutter cleaning Ladywood B16</a> face the densest urban atmospheric particulate compression at downpipe entry points. Terraced rooflines in <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a> mean a single shared downpipe blockage can affect multiple adjacent properties.</p>
 
 <h2 id="category-e">7. Warning Sign Category E — What the Inside of Your Home Reveals</h2>
 
@@ -255,13 +255,13 @@ ${ctaMid}
 <h2 id="birmingham-risk">10. Birmingham's Specific Risk Factors by Property Type and Postcode</h2>
 
 <h3>Victorian and Edwardian Terraces — Inner Birmingham</h3>
-<p>Solid-wall construction with no cavity buffer. Key areas: <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, <a href="/blog/gutter-cleaning-nechells/" style="${link}">Nechells B7</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a>. Priority: internal wall temperature test and ceiling junction paint check.</p>
+<p>Solid-wall construction with no cavity buffer. Key areas: <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, <a href="/gutter-cleaning-birmingham/" style="${link}">Nechells B7</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a>. Priority: internal wall temperature test and ceiling junction paint check.</p>
 
 <h3>Interwar Semi-Detached (1920s–1940s) — South and East Birmingham</h3>
-<p>Aging UPVC guttering with joint sealant failure as the primary early sign. Key areas: <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Kings Heath B14</a>, <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a>, <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, <a href="/blog/gutter-cleaning-yardley/" style="${link}">Yardley B25</a>. Priority: fascia paint at joints and rear extension gutter assessment.</p>
+<p>Aging UPVC guttering with joint sealant failure as the primary early sign. Key areas: <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Kings Heath B14</a>, <a href="/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a>, <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, <a href="/gutter-cleaning-birmingham/" style="${link}">Yardley B25</a>. Priority: fascia paint at joints and rear extension gutter assessment.</p>
 
 <h3>Large Period Detached — Edgbaston, Harborne, Sutton Coldfield</h3>
-<p>Complex roofline geometry with valley gutters invisible from the front. Key areas: <a href="/gutter-cleaning-edgbaston/" style="${link}">Edgbaston B15</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">Harborne B17</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>. Priority: valley overflow staining on side elevations and internal ceiling staining below valleys.</p>
+<p>Complex roofline geometry with valley gutters invisible from the front. Key areas: <a href="/gutter-cleaning-edgbaston/" style="${link}">Edgbaston B15</a>, <a href="/gutter-cleaning-harborne/" style="${link}">Harborne B17</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>. Priority: valley overflow staining on side elevations and internal ceiling staining below valleys.</p>
 
 <h3>Rental and Managed Properties — Inner City</h3>
 <p>Longest maintenance deferral gaps and densest urban silt at downpipe entry points. Priority: downpipe flow test during moderate rainfall.</p>
@@ -290,7 +290,7 @@ ${ctaMid}
   <li><strong>Written condition report:</strong> <a href="/blog/birmingham-gutter-inspection/" style="${link}">Gutter condition report Birmingham</a> — every WOW Gutters inspection documents joint conditions, bracket assessment, fascia moisture evidence, and roof moss coverage</li>
 </ul>
 
-<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter cleaning results</a> — inspection photographs across <a href="/blog/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="${link}">Coventry</a>, and all Birmingham postcodes show what ground-level assessment cannot reveal.</p>
+<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter cleaning results</a> — inspection photographs across <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/blog/gutter-cleaning-coventry/" style="${link}">Coventry</a>, and all Birmingham postcodes show what ground-level assessment cannot reveal.</p>
 
 <h2 id="five-minute-check">13. The Five-Minute Ground Check Every Birmingham Homeowner Should Do Monthly</h2>
 
@@ -329,7 +329,7 @@ ${ctaMid}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">How quickly do blocked gutters cause internal damp in Birmingham?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">On Victorian solid-wall terraces — common across <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and <a href="/blog/gutter-cleaning-harborne/" style="${link}">Harborne B17</a> — internal damp can appear within 2 to 4 months. On 1930s cavity-wall semis, the timeline extends to 4 to 8 months.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">On Victorian solid-wall terraces — common across <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and <a href="/gutter-cleaning-harborne/" style="${link}">Harborne B17</a> — internal damp can appear within 2 to 4 months. On 1930s cavity-wall semis, the timeline extends to 4 to 8 months.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Is a gutter that only overflows in very heavy rain considered blocked?</summary>
@@ -349,7 +349,7 @@ ${ctaMid}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">I live in a terraced house in Balsall Heath — am I at higher risk?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes. Victorian solid-wall terraces in <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> have no cavity buffer, porous original brickwork, and connected terrace rooflines where one neighbour's blocked downpipe can affect multiple properties. Act at the first overflow sign.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes. Victorian solid-wall terraces in <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> have no cavity buffer, porous original brickwork, and connected terrace rooflines where one neighbour's blocked downpipe can affect multiple properties. Act at the first overflow sign.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Can I tell from inside my house if the gutters are causing a problem?</summary>

@@ -166,7 +166,7 @@ export function transformCityGutterToRepair(data: CityGutterLandingData): CityGu
     internalLinks: [
       { label: `Gutter cleaning ${data.city}`, href: areaPath(data.slug) },
       { label: 'Gutter repairs Birmingham', href: repairAreaPath('birmingham') },
-      { label: 'Gutter repairs service', href: '/services/gutter-repairs/' },
+      { label: 'Gutter repairs service', href: '/gutter-repairs/' },
       { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
       { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
     ],
@@ -205,7 +205,7 @@ export function transformSuburbGutterToRepair(data: SuburbPageData, slug: string
         label: l.label.replace(/Gutter Cleaning/g, 'Gutter Repairs').replace(/gutter cleaning/g, 'gutter repairs'),
       })),
       { href: '/services/gutter-inspection/', label: 'Gutter inspection' },
-      { href: '/help/repair/', label: 'Gutter repairs' },
+      { href: '/gutter-repairs/', label: 'Gutter repairs' },
     ],
     faqs: repairFaqsForArea(data.city),
     postcodesTitle: transformTextToRepair(data.postcodesTitle),
@@ -278,7 +278,7 @@ function repairGeneratedInternalLinks(slug: string, name: string, nearbyAreas: s
   }
   links.push({ label: `Gutter cleaning ${name}`, href: areaPath(slug) });
   links.push({ label: 'Gutter inspection', href: '/services/gutter-inspection/' });
-  links.push({ label: 'Gutter repairs guide', href: '/help/repair/' });
+  links.push({ label: 'Gutter repairs guide', href: '/gutter-repairs/' });
   return links.slice(0, 6);
 }
 

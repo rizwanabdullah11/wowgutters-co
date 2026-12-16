@@ -102,7 +102,7 @@ export const LOCAL_GUTTER_CLEANING_NEAR_ME_LANDING: CityGutterLandingData = {
     { label: 'Gutter cleaning Wolverhampton', href: '/gutter-cleaning-wolverhampton/' },
     { label: 'Gutter cleaning Coventry', href: '/gutter-cleaning-coventry/' },
     { label: 'Gutter cleaning Solihull', href: '/gutter-cleaning-solihull/' },
-    { label: 'Residential gutter cleaning', href: '/residential-gutter-cleaning/' },
+    { label: 'Residential gutter cleaning', href: '/' },
     { label: 'Gutter cleaning services', href: '/services/' },
     { label: 'Gutter cleaning near me', href: '/gutter-cleaning-near-me/' },
   ],

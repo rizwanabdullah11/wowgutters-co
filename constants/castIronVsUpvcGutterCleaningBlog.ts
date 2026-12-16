@@ -32,7 +32,7 @@ export const castIronVsUpvcGutterCleaningBlogPost: BlogPost = {
   content: `
 <p>Across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, two completely different guttering materials sit side by side on the same streets. Victorian and Edwardian terraces in <a href="https://wowgutters.co.uk/gutter-cleaning-moseley/" style="${link}">Moseley</a> and <a href="https://wowgutters.co.uk/gutter-cleaning-bournville/" style="${link}">Bournville</a> frequently retain their original cast iron guttering, while post-war semis and modern homes across <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a> and the wider West Midlands mostly run uPVC plastic systems.</p>
 
-<p>Because both materials react very differently to standing water, frost, ladders and heavy moss, cleaning them requires different checks and care. This guide explains what separates cast iron from uPVC during a <a href="https://wowgutters.co.uk/residential-gutter-cleaning/" style="${link}">residential gutter clean</a>, and how to stop small blockages from turning into costly leaks.</p>
+<p>Because both materials react very differently to standing water, frost, ladders and heavy moss, cleaning them requires different checks and care. This guide explains what separates cast iron from uPVC during a <a href="https://wowgutters.co.uk/" style="${link}">residential gutter clean</a>, and how to stop small blockages from turning into costly leaks.</p>
 
 <p>📞 <strong>WOW Gutters Ltd: <a href="tel:07421433910" style="${link}">07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free gutter cleaning quote</a> | 🧮 <a href="https://wowgutters.co.uk/gutter-cleaning-calculator/" style="${link}">Instant price calculator</a></p>
 
@@ -94,7 +94,7 @@ export const castIronVsUpvcGutterCleaningBlogPost: BlogPost = {
 <img src="${IMG_BEFORE}" alt="Cast iron gutter filled with compacted wet leaves and rust-promoting silt before cleaning" style="width:100%;border-radius:8px;margin:24px 0;" loading="lazy" />
 <img src="${IMG_AFTER}" alt="Clean cast iron gutter channel restored to full drainage capacity" style="width:100%;border-radius:8px;margin:24px 0;" loading="lazy" />
 
-<p>Once compacted moss and leaves are removed from a cast iron channel, our <a href="https://wowgutters.co.uk/gutter-inspection/" style="${link}">camera gutter inspection</a> lets you see the exact condition of the iron interior, bolt heads and paintwork from ground level — helping you spot early surface rust years before a section rusts through.</p>
+<p>Once compacted moss and leaves are removed from a cast iron channel, our <a href="https://wowgutters.co.uk/services/gutter-inspection/" style="${link}">camera gutter inspection</a> lets you see the exact condition of the iron interior, bolt heads and paintwork from ground level — helping you spot early surface rust years before a section rusts through.</p>
 
 <h2>Should You Clean Cast Iron or Replace With uPVC?</h2>
 
@@ -109,7 +109,7 @@ export const castIronVsUpvcGutterCleaningBlogPost: BlogPost = {
   <div style="${body}">
     <div style="${row}"><span style="${ic}">✔</span><span><strong>Cast iron gutters:</strong> Clean at least once a year after autumn leaf fall (twice a year if under oak or sycamore trees) so wet organic matter never sits against the metal through winter.</span></div>
     <div style="${row}"><span style="${ic}">✔</span><span><strong>uPVC gutters:</strong> Clean annually in late autumn to prevent moss dams from weighing down plastic brackets or freezing inside rubber joints.</span></div>
-    <div style="${row}"><span style="${ic}">✔</span><span><strong>Ground-level checks:</strong> After heavy rain, look for overflow tide marks, trickling downpipes or dripping unions — check all <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 clogged gutter symptoms</a>.</span></div>
+    <div style="${row}"><span style="${ic}">✔</span><span><strong>Ground-level checks:</strong> After heavy rain, look for overflow tide marks, trickling downpipes or dripping unions — check all <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 clogged gutter symptoms</a>.</span></div>
     <div style="${row}"><span style="${ic}">✔</span><span><strong>Plan ahead:</strong> Follow our <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">month-by-month gutter maintenance schedule</a> or <a href="https://wowgutters.co.uk/blog/gutter-cleaning-2027-annual-plan/" style="${link}">2027 annual gutter cleaning plan</a>.</span></div>
   </div>
 </div>
@@ -125,7 +125,7 @@ export const castIronVsUpvcGutterCleaningBlogPost: BlogPost = {
 
   <div style="${hdr}"><strong style="color:#ffffff;">Do cast iron gutters cost more to clean than uPVC gutters?</strong></div>
   <div style="${body}">
-    <p>Standard clearing costs depend primarily on property size, height and access rather than material alone, though severely neglected cast iron systems with tight downpipe hoppers can take slightly longer to unblock. See our <a href="https://wowgutters.co.uk/pricing/" style="${link}">gutter cleaning pricing page</a> or get an instant estimate via our <a href="https://wowgutters.co.uk/gutter-cleaning-calculator/" style="${link}">gutter cleaning calculator</a>.</p>
+    <p>Standard clearing costs depend primarily on property size, height and access rather than material alone, though severely neglected cast iron systems with tight downpipe hoppers can take slightly longer to unblock. See our <a href="https://wowgutters.co.uk/gutter-cleaning-prices/" style="${link}">gutter cleaning pricing page</a> or get an instant estimate via our <a href="https://wowgutters.co.uk/gutter-cleaning-calculator/" style="${link}">gutter cleaning calculator</a>.</p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">What if my cast iron gutter is leaking at a bolted joint?</strong></div>
@@ -140,7 +140,7 @@ export const castIronVsUpvcGutterCleaningBlogPost: BlogPost = {
 
 </div>
 
-<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free gutter cleaning quote</a> | 🌐 <a href="https://wowgutters.co.uk/residential-gutter-cleaning/" style="${link}">Residential Gutter Cleaning</a></p>
+<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free gutter cleaning quote</a> | 🌐 <a href="https://wowgutters.co.uk/" style="${link}">Residential Gutter Cleaning</a></p>
 
 <p>Related gutter cleaning guides: <a href="https://wowgutters.co.uk/blog/cleaning-gutters-above-conservatory/" style="${link}">Cleaning Gutters Above a Conservatory</a> | <a href="https://wowgutters.co.uk/blog/gutter-guards-birmingham/" style="${link}">Do Gutter Guards Actually Work?</a> | <a href="https://wowgutters.co.uk/blog/terraced-house-gutters/" style="${link}">Terraced House Gutters in Birmingham</a></p>
 `,

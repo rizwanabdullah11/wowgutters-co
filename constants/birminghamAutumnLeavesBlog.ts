@@ -258,7 +258,7 @@ ${ctaBox}
   <li><a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham Gutter Maintenance Calendar: What to Do Each Season</a></li>
   <li><a href="/blog/prevent-damp-winter/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs Your Gutters Need Immediate Cleaning</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a></li>
 </ul>
   `,
 };

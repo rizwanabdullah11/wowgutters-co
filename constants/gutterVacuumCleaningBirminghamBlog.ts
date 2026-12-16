@@ -56,7 +56,7 @@ ${ctaTop}
 
 <h2 id="how-a-visit-works" style="font-size: 1.6rem; color: #1e293b; margin-top: 2.5rem;">How a WOW Gutters Vacuum Visit Works – Step by Step</h2>
 
-<p>Here is exactly what happens when WOW Gutters Ltd attends a <a href="/gutter-cleaning/" style="${link}">gutter cleaning</a> call using the vacuum system:</p>
+<p>Here is exactly what happens when WOW Gutters Ltd attends a <a href="/services/gutter-cleaning/" style="${link}">gutter cleaning</a> call using the vacuum system:</p>
 
 <ol style="line-height: 2.2; color: #374151;">
   <li><strong>Arrival &amp; walk-round.</strong> The operative walks the full perimeter of the property, noting gutter runs, downpipe positions, any visible overflow staining, and access constraints (fences, conservatories, extensions).</li>
@@ -195,7 +195,7 @@ ${ctaTop}
 
   <div style="background: #f0fdf8; border: 1px solid #19C58B; border-radius: 10px; padding: 1.25rem 1.4rem;">
     <h3 style="margin: 0 0 0.5rem; color: #0ea572; font-size: 1.05rem;">📸 Before &amp; After Photos Included as Standard</h3>
-    <p style="margin: 0; color: #374151; font-size: 0.95rem; line-height: 1.7;">Still photos captured from the camera feed are emailed to you after every job at no extra charge. These are invaluable for insurance records, landlord compliance, and planned <a href="/gutter-cleaning/" style="${link}">gutter maintenance</a> schedules. Traditional ladder cleans rarely offer this level of documented proof.</p>
+    <p style="margin: 0; color: #374151; font-size: 0.95rem; line-height: 1.7;">Still photos captured from the camera feed are emailed to you after every job at no extra charge. These are invaluable for insurance records, landlord compliance, and planned <a href="/services/gutter-cleaning/" style="${link}">gutter maintenance</a> schedules. Traditional ladder cleans rarely offer this level of documented proof.</p>
   </div>
 
   <div style="background: #f0fdf8; border: 1px solid #19C58B; border-radius: 10px; padding: 1.25rem 1.4rem;">
@@ -205,7 +205,7 @@ ${ctaTop}
 
   <div style="background: #f0fdf8; border: 1px solid #19C58B; border-radius: 10px; padding: 1.25rem 1.4rem;">
     <h3 style="margin: 0 0 0.5rem; color: #0ea572; font-size: 1.05rem;">🏗️ Four-Storey Reach Without Scaffolding</h3>
-    <p style="margin: 0; color: #374151; font-size: 0.95rem; line-height: 1.7;">The SkyVac Industrial system reaches up to 13 m (four storeys), covering blocks of flats, large detached houses, and light-commercial premises that would otherwise require a mobile elevated work platform or scaffold tower. This keeps costs down and scheduling simple. See our full <a href="/gutter-cleaning/" style="${link}">Birmingham gutter cleaning service</a> for details on property types we cover.</p>
+    <p style="margin: 0; color: #374151; font-size: 0.95rem; line-height: 1.7;">The SkyVac Industrial system reaches up to 13 m (four storeys), covering blocks of flats, large detached houses, and light-commercial premises that would otherwise require a mobile elevated work platform or scaffold tower. This keeps costs down and scheduling simple. See our full <a href="/services/gutter-cleaning/" style="${link}">Birmingham gutter cleaning service</a> for details on property types we cover.</p>
   </div>
 
 </div>
@@ -312,7 +312,7 @@ ${ctaBox}
 <details style="border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 0.75rem; overflow: hidden;">
   <summary style="padding: 1rem 1.25rem; background: #f8fafc; cursor: pointer; font-weight: 700; color: #1e293b; list-style: none;">How do I know if my gutters are blocked before calling?</summary>
   <div style="padding: 1rem 1.25rem; background: #fff; border-top: 1px solid #e2e8f0;">
-    <p>Common signs include water pouring over the front of the gutter during rainfall, dark staining on fascia boards or exterior walls, damp patches on interior ceilings near the roofline, and visible plant growth in the gutter channel. Our full <a href="/blog/gutters-blocked-checklist/" style="${link}">Birmingham homeowner's blocked gutter checklist</a> covers every ground-level sign to look for before booking.</p>
+    <p>Common signs include water pouring over the front of the gutter during rainfall, dark staining on fascia boards or exterior walls, damp patches on interior ceilings near the roofline, and visible plant growth in the gutter channel. Our full <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Birmingham homeowner's blocked gutter checklist</a> covers every ground-level sign to look for before booking.</p>
   </div>
 </details>
 
@@ -333,7 +333,7 @@ ${ctaBox}
 <h2 style="font-size: 1.4rem; color: #1e293b; margin-top: 2.5rem;">Related Reading</h2>
 
 <ul style="line-height: 2.4; color: #374151;">
-  <li><a href="/blog/gutters-blocked-checklist/" style="${link}">How Do You Know If Your Gutters Are Blocked? Birmingham Homeowner's Checklist</a></li>
+  <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">How Do You Know If Your Gutters Are Blocked? Birmingham Homeowner's Checklist</a></li>
   <li><a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How to Clean Gutters Without a Ladder in Birmingham</a></li>
   <li><a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">Signs Your Downpipe Is Blocked – What to Look For</a></li>
   <li><a href="/blog/ask-before-hiring-gutter-cleaner/" style="${link}">10 Questions to Ask Before Hiring a Gutter Cleaner in Birmingham</a></li>

@@ -66,12 +66,12 @@ export default function AreaServicesHub({
     },
     {
       label: 'Gutter Repairs',
-      href: '/services/gutter-repairs/',
+      href: '/gutter-repairs/',
       description: 'Leaking joints, sagging runs, and broken brackets repaired and resealed on-site.',
     },
     {
       label: 'Roof Cleaning',
-      href: '/services/roof-cleaning/',
+      href: '/roof-cleaning/',
       description: 'Soft-wash moss removal and biocide treatment to keep new debris from washing into your gutters.',
     },
     {

@@ -76,7 +76,7 @@ export const howOftenCleanGuttersBlogPost: BlogPost = {
 <p style="${p}">Trees are the biggest factor. Leaves drop in autumn, but trees also shed seeds, blossom, twigs and needles in spring and summer. Pine needles are especially troublesome because they knit together into a mat that traps silt. If branches overhang your roof, or a large tree sits in a neighbour's garden, plan for two cleans a year. Our guide on <a href="/blog/tree-gutter-cleaning/" style="${link}">how tree cover changes your gutter cleaning schedule</a> goes into more detail.</p>
 
 <h3 style="${h3}">Moss on the roof</h3>
-<p style="${p}">Concrete and clay roof tiles grow moss, especially on north-facing slopes. Rain washes moss and grit down into the gutters all year round, where it settles into a heavy sludge. If your roof is mossy, a <a href="/services/roof-cleaning/" style="${link}">roof moss treatment</a> alongside a gutter clean stops the problem coming straight back.</p>
+<p style="${p}">Concrete and clay roof tiles grow moss, especially on north-facing slopes. Rain washes moss and grit down into the gutters all year round, where it settles into a heavy sludge. If your roof is mossy, a <a href="/roof-cleaning/" style="${link}">roof moss treatment</a> alongside a gutter clean stops the problem coming straight back.</p>
 
 <h3 style="${h3}">Roof and gutter type</h3>
 <p style="${p}">Valley gutters (where two roof slopes meet), box gutters and flat-roof outlets collect debris faster and overflow more easily than standard half-round gutters. They benefit from more frequent checks.</p>
@@ -103,7 +103,7 @@ ${ctaBox}
   <li>Gutters sagging or pulling away from the fascia</li>
   <li>Damp or mould on ceilings or walls inside, near the roofline</li>
 </ul>
-<p style="${p}">More warning signs are in <a href="/blog/clogged-gutters-signs/" style="${link}">signs your gutters are clogged</a>.</p>
+<p style="${p}">More warning signs are in <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">signs your gutters are clogged</a>.</p>
 
 <h2 id="what-happens" style="${h2}">What happens if you don't clean your gutters?</h2>
 <p style="${p}">Blocked gutters rarely cause a problem overnight, but the damage builds up. Overflowing water soaks brickwork and can cause damp inside, rots timber fascias and soffits, stains render and can pool around foundations. The weight of wet debris also pulls gutters out of line, so joints start leaking. A yearly clean costs far less than fixing any of these. See <a href="/gutter-cleaning-prices/" style="${link}">our gutter cleaning prices</a>, or read <a href="/blog/gutter-cleaning-cost-guide/" style="${link}">how much gutter cleaning costs in the UK</a>.</p>

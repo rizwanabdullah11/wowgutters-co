@@ -340,7 +340,7 @@ ${ctaMid}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">What is the relationship between roof cleaning and gutter cleaning for property protection?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Roof cleaning addresses the upstream source of the secondary debris cycle that replenishes gutter channels throughout the growing season. Moss growing on roof tiles loosens in warm temperatures and washes fragments into the gutter channel with every summer rainfall event. <a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> combined with regular gutter cleaning provides the most complete protection.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Roof cleaning addresses the upstream source of the secondary debris cycle that replenishes gutter channels throughout the growing season. Moss growing on roof tiles loosens in warm temperatures and washes fragments into the gutter channel with every summer rainfall event. <a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> combined with regular gutter cleaning provides the most complete protection.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Does gutter cleaning protect against subsidence?</summary>
@@ -348,7 +348,7 @@ ${ctaMid}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">How do I know if my gutters are already failing to protect my walls?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Look at the external brickwork below the gutterline for vertical discolouration — darker tone on the brick face running from the gutter edge downward. Green algae on the staining confirms it has been happening long enough to establish biological growth. White mineral deposits (efflorescence) alongside staining means moisture has penetrated deep into the brickwork. See <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">signs your gutters need cleaning</a> and <a href="/blog/early-gutter-signs-birmingham/" style="${link}">early signs blocked gutters</a>.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Look at the external brickwork below the gutterline for vertical discolouration — darker tone on the brick face running from the gutter edge downward. Green algae on the staining confirms it has been happening long enough to establish biological growth. White mineral deposits (efflorescence) alongside staining means moisture has penetrated deep into the brickwork. See <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">signs your gutters need cleaning</a> and <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">early signs blocked gutters</a>.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">What does a gutter condition report include and how does it help protect my property?</summary>
@@ -404,9 +404,9 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter preparation</a></li>
   <li><a href="/blog/birmingham-gutter-inspection/" style="${link}">Gutter inspection saves thousands</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a></li>
-  <li><a href="/blog/early-gutter-signs-birmingham/" style="${link}">Early signs blocked gutters</a></li>
+  <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Early signs blocked gutters</a></li>
   <li><a href="/blog/gutter-cleaning-birmingham-summer/" style="${link}">Summer gutter cleaning Birmingham</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
   <li><a href="/services/gutter-inspection/" style="${link}">Gutter inspection Birmingham</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Professional gutter cleaning service</a></li>

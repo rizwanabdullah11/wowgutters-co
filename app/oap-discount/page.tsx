@@ -242,7 +242,7 @@ export default function OAPDiscount() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 hover:shadow-md transition-shadow">
               <h3 className="text-xl font-bold text-slate-900 mb-3">Downpipe Testing &amp; Repairs</h3>
               <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                Prevent rainwater overflows before winter freezes cause cracked pipes. If leaks are identified, our technicians carry replacement gaskets for quick <Link href="/services/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs</Link>.
+                Prevent rainwater overflows before winter freezes cause cracked pipes. If leaks are identified, our technicians carry replacement gaskets for quick <Link href="/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs</Link>.
               </p>
               <Link href="/the-gutter-gallery/" className="text-emerald-700 font-bold text-sm hover:underline">
                 View before &amp; after project gallery →

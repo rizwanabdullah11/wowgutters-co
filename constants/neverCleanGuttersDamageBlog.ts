@@ -162,7 +162,7 @@ export const neverCleanGuttersDamageBlogPost: BlogPost = {
     <div style="${row}"><span style="${icon}">2.</span><span>Look at the fascia behind the gutter for paint bubbling, dark damp patches or visible rot</span></div>
     <div style="${row}"><span style="${icon}">3.</span><span>During rain, check whether downpipes are flowing freely or producing only a trickle</span></div>
     <div style="${row}"><span style="${icon}">4.</span><span>Check top-floor ceilings and walls near external corners for damp patches</span></div>
-    <p style="margin-top:10px;">Our guide to doing this check safely: <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 Clogged Gutter Symptoms Birmingham Homeowners Miss</a></p>
+    <p style="margin-top:10px;">Our guide to doing this check safely: <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 Clogged Gutter Symptoms Birmingham Homeowners Miss</a></p>
   </div>
 
   <div style="${hdr}"><strong style="color:#ffffff;">Step 2: Book a professional clean and inspection</strong></div>
@@ -248,6 +248,6 @@ export const neverCleanGuttersDamageBlogPost: BlogPost = {
 
 <p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free no-obligation quote</a> — we serve <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and all areas of the West Midlands.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Replace: How to Decide</a> | <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">Landlord's Gutter Checklist for Birmingham Rentals</a> | <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Replace: How to Decide</a> | <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">Landlord's Gutter Checklist for Birmingham Rentals</a> | <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a></p>
 `,
 };

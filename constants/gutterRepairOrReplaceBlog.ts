@@ -87,7 +87,7 @@ export const gutterRepairOrReplaceBlogPost: BlogPost = {
   <li>The fascia has been replaced and the gutter is being refitted anyway</li>
 </ul>
 
-<p>Our guide to <a href="https://wowgutters.co.uk/blog/leaking-gutter-repair/" style="${link}">leaking gutter repair: fix or replace?</a> goes into how the material changes the decision. Older homes often need a different approach, as <a href="https://wowgutters.co.uk/blog/victorian-homes-birmingham-different-gutter-cleaning-approach/" style="${link}">Victorian properties</a> show.</p>
+<p>Our guide to <a href="https://wowgutters.co.uk/blog/leaking-gutter-repair/" style="${link}">leaking gutter repair: fix or replace?</a> goes into how the material changes the decision. Older homes often need a different approach, as <a href="https://wowgutters.co.uk/blog/victorian-gutter-cleaning-birmingham/" style="${link}">Victorian properties</a> show.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">Check the Cause Before Paying for Either</h2>
 
@@ -114,7 +114,7 @@ export const gutterRepairOrReplaceBlogPost: BlogPost = {
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">Where Our Camera Inspection Helps</h2>
 
-<p>A ground-based camera visit gives you dated before and after photographs and a written summary of what the channel and joints look like. We work with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are needed. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How the method works</a> is explained here. Handing those photographs to two or three repairers means they quote on the same facts, which makes the quotes comparable and often saves a site visit. See our <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">gutter cleaning service</a> for details.</p>
+<p>A ground-based camera visit gives you dated before and after photographs and a written summary of what the channel and joints look like. We work with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are needed. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How the method works</a> is explained here. Handing those photographs to two or three repairers means they quote on the same facts, which makes the quotes comparable and often saves a site visit. See our <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">gutter cleaning service</a> for details.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">What We Can’t Do</h2>
 

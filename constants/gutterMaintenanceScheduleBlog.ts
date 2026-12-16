@@ -95,7 +95,7 @@ ${ctaTop}
 
 <p>Leaf fall decides when a clean is worth doing. Oak holds its leaves late into December, sycamore drops heavily from late September, birch drops fine twigs and seeds in early spring, and a property with no trees within thirty metres needs far less frequent attention. A clean done too early can leave a second wave of leaves sitting on a newly cleared gutter throughout winter.</p>
 
-<p>Our guide to <a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">tree cover and gutter timing</a> explains how different tree species around Birmingham suburbs dictate your clearing window.</p>
+<p>Our guide to <a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">tree cover and gutter timing</a> explains how different tree species around Birmingham suburbs dictate your clearing window.</p>
 
 <h2 id="month-schedule" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">The Month-by-Month Schedule</h2>
 
@@ -160,7 +160,7 @@ ${ctaTop}
       <strong style="font-size: 1.05rem; color: #ffffff;">Summer: Defect Check &amp; Autumn Pre-Booking</strong>
     </div>
     <div style="padding: 20px 24px; color: #334155; line-height: 1.8; background: #ffffff;">
-      <p style="margin: 0 0 12px 0; color: #334155;">Dry summer weather is the easiest time to inspect your roofline. Our guide to <a href="https://wowgutters.co.uk/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">why dry summer weather makes inspections easier</a> details why this window is so effective:</p>
+      <p style="margin: 0 0 12px 0; color: #334155;">Dry summer weather is the easiest time to inspect your roofline. Our guide to <a href="https://wowgutters.co.uk/blog/hidden-gutter-damage-summer/" style="${link}">why dry summer weather makes inspections easier</a> details why this window is so effective:</p>
       <ul style="margin: 0; padding-left: 20px; color: #334155;">
         <li style="margin-bottom: 8px;"><strong>Assess channel fall angle:</strong> Dry channels immediately reveal standing pools of stagnant water where fall slope has flattened.</li>
         <li style="margin-bottom: 8px;"><strong>Inspect brackets and unions:</strong> Look for perished rubber union gaskets, cracked PVC brackets, or rust stains on cast iron fittings.</li>
@@ -221,7 +221,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>A clear written summary:</strong> Providing a dated record of work completed, noting any identified defects or recommended repairs.</li>
 </ol>
 
-<p>At WOW Gutters Ltd, we work safely from the ground using high-powered industrial wet-and-dry vacuum machines and ultra-lightweight carbon-fibre telescopic poles reaching up to four storeys. See our full <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">gutter cleaning service</a> details for how we operate.</p>
+<p>At WOW Gutters Ltd, we work safely from the ground using high-powered industrial wet-and-dry vacuum machines and ultra-lightweight carbon-fibre telescopic poles reaching up to four storeys. See our full <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">gutter cleaning service</a> details for how we operate.</p>
 
 <h2 id="adjusting-schedule" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Adjusting the Schedule for Your Property</h2>
 
@@ -333,8 +333,8 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Reading &amp; Checklists</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
   <li><a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">Landlord's Gutter Checklist: Protecting a Birmingham Rental Between Tenancies</a></li>
   <li><a href="https://wowgutters.co.uk/blog/terraced-house-gutters/" style="${link}">Terraced House Gutter Cleaning in Birmingham: Shared Boundaries Guide</a></li>
   <li><a href="https://wowgutters.co.uk/blog/after-storm-gutters/" style="${link}">Gutter Cleaning After a Storm: A Birmingham Homeowner's Aftermath Checklist</a></li>

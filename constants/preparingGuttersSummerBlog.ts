@@ -309,7 +309,7 @@ ${ctaBox}
   <h3 itemprop="name">How does summer preparation protect against winter damp?</h3>
   <div itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
     <div itemprop="text">
-      <p>Summer preparation ensures gutters are structurally sound and clear heading into Birmingham's autumn and winter peak rainfall. Blocked or structurally failing gutters overflow with every significant rainfall event — running water down external walls and into the building structure through pathways that cause penetrating damp, fascia deterioration, and eventually structural damage. Read more: <a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></p>
+      <p>Summer preparation ensures gutters are structurally sound and clear heading into Birmingham's autumn and winter peak rainfall. Blocked or structurally failing gutters overflow with every significant rainfall event — running water down external walls and into the building structure through pathways that cause penetrating damp, fascia deterioration, and eventually structural damage. Read more: <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a></p>
     </div>
   </div>
 </div>

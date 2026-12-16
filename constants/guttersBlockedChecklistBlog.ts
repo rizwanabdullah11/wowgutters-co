@@ -226,7 +226,7 @@ ${ctaTop}
     <span style="display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border: 2px solid #19C58B; border-radius: 6px; color: #047857; font-weight: 900; font-size: 1.1rem; flex-shrink: 0; margin-top: 2px;">☐</span>
     <div>
       <strong style="color: #0f172a; font-size: 1.02rem; display: block; margin-bottom: 4px;">Is there any visible moss coverage on your roof's tile or slate surface?</strong>
-      <span style="color: #475569; font-size: 0.95rem; line-height: 1.6; display: block;">As explained comprehensively throughout our detailed guidance on <a href="/blog/roof-moss-damage/" style="${link}">what roof moss is genuinely doing to your gutters right now</a>, moss sheds continuously throughout the year rather than in a single seasonal event, contributing to gutter accumulation on an ongoing basis regardless of season. For source treatment, explore our <a href="/services/roof-cleaning/" style="${link}">roof cleaning services</a>.</span>
+      <span style="color: #475569; font-size: 0.95rem; line-height: 1.6; display: block;">As explained comprehensively throughout our detailed guidance on <a href="/blog/roof-moss-damage/" style="${link}">what roof moss is genuinely doing to your gutters right now</a>, moss sheds continuously throughout the year rather than in a single seasonal event, contributing to gutter accumulation on an ongoing basis regardless of season. For source treatment, explore our <a href="/roof-cleaning/" style="${link}">roof cleaning services</a>.</span>
     </div>
   </div>
 

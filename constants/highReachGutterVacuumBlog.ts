@@ -134,7 +134,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>Documenting Fascia &amp; Soffit Condition:</strong> Timestamped before-and-after photographs provide verifiable records for property management audits, letting agents, and domestic home insurance files.</li>
 </ul>
 
-<p>For more details on identifying quiet gutter warnings, see our checklist of <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 clogged gutter symptoms Birmingham homeowners miss</a>.</p>
+<p>For more details on identifying quiet gutter warnings, see our checklist of <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 clogged gutter symptoms Birmingham homeowners miss</a>.</p>
 
 <h2 id="what-it-suits" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Property Types That Benefit Most</h2>
 
@@ -297,11 +297,11 @@ ${ctaBox}
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Technical Guides &amp; Resources</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
   <li><a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How to Clean Gutters Without a Ladder: The Ground-Based Method Explained</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
   <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>
-  <li><a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">Our Full Birmingham Gutter Cleaning Services</a></li>
+  <li><a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">Our Full Birmingham Gutter Cleaning Services</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>

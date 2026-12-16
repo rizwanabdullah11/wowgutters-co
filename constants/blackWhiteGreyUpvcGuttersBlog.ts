@@ -137,7 +137,7 @@ ${ctaTop}
 <h2 id="cleaning-inside-outside" style="${h2}">4. Cleaning Inside the Channel vs Washing the Outside</h2>
 <ol>
   <li><strong>Inside first (<a href="/services/gutter-cleaning/" style="${link}">gutter vacuum cleaning</a>):</strong> Removing leaves, moss and wet silt from ground level stops dirty overspill, which is the number-one cause of streaked white and grey fascias.</li>
-  <li><strong>Pole-camera check (<a href="/services/gutter-inspection/" style="${link}">gutter inspection</a>):</strong> Confirms every black, white or grey outlet is clear and spots any stretched union seals for <a href="/services/gutter-repairs/" style="${link}">gutter repair</a>.</li>
+  <li><strong>Pole-camera check (<a href="/services/gutter-inspection/" style="${link}">gutter inspection</a>):</strong> Confirms every black, white or grey outlet is clear and spots any stretched union seals for <a href="/gutter-repairs/" style="${link}">gutter repair</a>.</li>
   <li><strong>Outside wash (<a href="/services/upvc-cleaning/" style="${link}">uPVC &amp; fascia cleaning</a>):</strong> Soft brushes and purified water restore gloss without scratching dark or white finishes.</li>
 </ol>
 <p>Check our <a href="/gutter-cleaning-prices/" style="${link}">fixed gutter &amp; fascia cleaning prices</a> or use the <a href="/gutter-cleaning-calculator/" style="${link}">instant price calculator</a> to see the combined cost for your property.</p>

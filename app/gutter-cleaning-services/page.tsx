@@ -23,13 +23,13 @@ const services = [
     icon: Wrench,
     title: 'Gutter Repairs',
     description: 'Leaking joints, broken brackets, sagging sections, cracked downpipes — all repaired with complete water flow testing. Trained engineers with fully stocked vans.',
-    link: '/services/gutter-repairs/',
+    link: '/gutter-repairs/',
   },
   {
     icon: Home,
     title: 'Roof Cleaning & Moss Removal',
     description: 'Soft-wash roof cleaning that removes moss, algae and lichen without pressure damage. Biocide treatment prevents regrowth. Improves roof appearance and extends tile life.',
-    link: '/services/roof-cleaning/',
+    link: '/roof-cleaning/',
   },
   {
     icon: Shield,

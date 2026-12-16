@@ -118,11 +118,11 @@ export default function AreaCrawlFooter({
                 {archText}
               </p>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Whether your roofline features modern deep-flow uPVC or period cast profiles, maintaining proper fall and watertight joints is vital. If your channels are suffering from dripping seams, explore our fast on-site <Link href="/services/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs &amp; joint sealing</Link> or consider a complete <Link href="/services/gutter-installation/" className="text-emerald-700 font-semibold hover:underline">gutter replacement &amp; installation</Link>.
+                Whether your roofline features modern deep-flow uPVC or period cast profiles, maintaining proper fall and watertight joints is vital. If your channels are suffering from dripping seams, explore our fast on-site <Link href="/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs &amp; joint sealing</Link> or consider a complete <Link href="/services/gutter-installation/" className="text-emerald-700 font-semibold hover:underline">gutter replacement &amp; installation</Link>.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100">
-              <Link href="/services/gutter-repairs/" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline">
+              <Link href="/gutter-repairs/" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline">
                 Explore Gutter Repairs →
               </Link>
             </div>
@@ -141,11 +141,11 @@ export default function AreaCrawlFooter({
                 {weatherText}
               </p>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Read our detailed guide on <Link href="/why-is-my-gutter-overflowing/" className="text-emerald-700 font-semibold hover:underline">why gutters overflow and how to fix them</Link>. If moss from roof tiles is continuously filling your channels, pair your clean with our gentle <Link href="/services/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal &amp; biocide treatment</Link> to prevent recurring blockages.
+                Read our detailed guide on <Link href="/why-is-my-gutter-overflowing/" className="text-emerald-700 font-semibold hover:underline">why gutters overflow and how to fix them</Link>. If moss from roof tiles is continuously filling your channels, pair your clean with our gentle <Link href="/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal &amp; biocide treatment</Link> to prevent recurring blockages.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100">
-              <Link href="/services/roof-cleaning/" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline">
+              <Link href="/roof-cleaning/" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline">
                 Explore Roof Moss Removal →
               </Link>
             </div>
@@ -218,8 +218,8 @@ export default function AreaCrawlFooter({
           <span className="font-bold text-slate-900">Explore Essential Services &amp; Guides:</span>
           <div className="flex flex-wrap items-center gap-3 sm:gap-5">
             <Link href="/services/gutter-cleaning/" className="text-emerald-700 hover:underline font-semibold">Gutter Cleaning</Link>
-            <Link href="/services/gutter-repairs/" className="text-emerald-700 hover:underline font-semibold">Gutter Repairs</Link>
-            <Link href="/services/roof-cleaning/" className="text-emerald-700 hover:underline font-semibold">Roof Moss Removal</Link>
+            <Link href="/gutter-repairs/" className="text-emerald-700 hover:underline font-semibold">Gutter Repairs</Link>
+            <Link href="/roof-cleaning/" className="text-emerald-700 hover:underline font-semibold">Roof Moss Removal</Link>
             <Link href="/services/upvc-cleaning/" className="text-emerald-700 hover:underline font-semibold">uPVC Cleaning</Link>
             <Link href="/services/conservatory/" className="text-emerald-700 hover:underline font-semibold">Conservatories</Link>
             <Link href="/services/commercial-gutter-cleaning/" className="text-emerald-700 hover:underline font-semibold">Commercial</Link>

@@ -72,7 +72,7 @@ export const isGutterCleaningWorthItBlogPost: BlogPost = {
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">How Often Should Gutters Be Cleaned?</h2>
 
-<p>There is no single answer. Trees set the schedule: oak holds leaves late, sycamore drops heavily, and a house with no trees nearby needs far less. <a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a> explains the differences. As a rule of thumb, once a year suits many homes, and homes under heavy tree cover may need more. If you are unsure, the <a href="https://wowgutters.co.uk/blog/birmingham-gutter-maintenance-calendar-seasonal-guide/" style="${link}">Birmingham Gutter Maintenance Calendar</a> helps you plan.</p>
+<p>There is no single answer. Trees set the schedule: oak holds leaves late, sycamore drops heavily, and a house with no trees nearby needs far less. <a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a> explains the differences. As a rule of thumb, once a year suits many homes, and homes under heavy tree cover may need more. If you are unsure, the <a href="https://wowgutters.co.uk/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham Gutter Maintenance Calendar</a> helps you plan.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">What a Proper Visit Includes</h2>
 
@@ -87,13 +87,13 @@ export const isGutterCleaningWorthItBlogPost: BlogPost = {
   </ul>
 </div>
 
-<p>We work from the ground with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are needed. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder?</a> describes the method, and the <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">gutter cleaning</a> service page lists what we offer.</p>
+<p>We work from the ground with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are needed. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder?</a> describes the method, and the <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">gutter cleaning</a> service page lists what we offer.</p>
 
 <img src="/blog-images/elderly-gutter-cleaning/elderly-gutter-after.webp" alt="Cleaned gutter channel with clear flow line" style="width:100%;border-radius:12px;margin:1.5rem 0;" loading="lazy" />
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">Why Not Do It Yourself?</h2>
 
-<p>Working at height is where most DIY injuries happen, and scooping the top layer from a ladder leaves the silt behind. The HSE’s <a href="https://www.hse.gov.uk/work-at-height/" style="${link}" target="_blank" rel="noopener noreferrer">guidance on working at height</a> says to avoid it where you can, and <a href="https://wowgutters.co.uk/blog/can-you-clean-your-own-gutters-safely-birmingham-ladder-safety/" style="${link}">Can You Clean Your Own Gutters Safely?</a> sets out the risks.</p>
+<p>Working at height is where most DIY injuries happen, and scooping the top layer from a ladder leaves the silt behind. The HSE’s <a href="https://www.hse.gov.uk/work-at-height/" style="${link}" target="_blank" rel="noopener noreferrer">guidance on working at height</a> says to avoid it where you can, and <a href="https://wowgutters.co.uk/blog/gutter-ladder-safety/" style="${link}">Can You Clean Your Own Gutters Safely?</a> sets out the risks.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">What Cleaning Can’t Do</h2>
 
@@ -101,7 +101,7 @@ export const isGutterCleaningWorthItBlogPost: BlogPost = {
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">How to Choose a Contractor</h2>
 
-<p>Ask whether they clear to the channel floor, work from the ground, are fully insured (and can show the certificate), provide before and after photos and say what is outside their scope. <a href="https://wowgutters.co.uk/blog/one-question-before-hiring-gutter-cleaner-west-midlands/" style="${link}">The One Question to Ask Before Hiring Any Gutter Cleaner</a> goes into the first of those. You can also check our business details independently on <a href="https://www.fyple.co.uk/company/wow-gutters-ltd-texh084/" style="${link}" target="_blank" rel="noopener noreferrer">Fyple</a>, <a href="https://ratingsplus.co.uk/city/birmingham/gutter-cleaners/wow-gutters-ltd" style="${link}" target="_blank" rel="noopener noreferrer">RatingsPlus</a> and <a href="https://www.friday-ad.co.uk/business/-/wow-gutters-ltd/7124953" style="${link}" target="_blank" rel="noopener noreferrer">Friday-Ad</a>, and read our <a href="https://wowgutters.co.uk/reviews/" style="${link}">reviews</a>.</p>
+<p>Ask whether they clear to the channel floor, work from the ground, are fully insured (and can show the certificate), provide before and after photos and say what is outside their scope. <a href="https://wowgutters.co.uk/blog/ask-before-hiring-gutter-cleaner/" style="${link}">The One Question to Ask Before Hiring Any Gutter Cleaner</a> goes into the first of those. You can also check our business details independently on <a href="https://www.fyple.co.uk/company/wow-gutters-ltd-texh084/" style="${link}" target="_blank" rel="noopener noreferrer">Fyple</a>, <a href="https://ratingsplus.co.uk/city/birmingham/gutter-cleaners/wow-gutters-ltd" style="${link}" target="_blank" rel="noopener noreferrer">RatingsPlus</a> and <a href="https://www.friday-ad.co.uk/business/-/wow-gutters-ltd/7124953" style="${link}" target="_blank" rel="noopener noreferrer">Friday-Ad</a>, and read our <a href="https://wowgutters.co.uk/reviews/" style="${link}">reviews</a>.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">FAQ</h2>
 

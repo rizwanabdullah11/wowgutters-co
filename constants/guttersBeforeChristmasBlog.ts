@@ -239,6 +239,6 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
 
 <p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free quote</a> — no obligation, written quote, fully insured.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Month-by-Month Gutter Maintenance Schedule for Birmingham</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Month-by-Month Gutter Maintenance Schedule for Birmingham</a></p>
 `,
 };

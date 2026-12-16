@@ -316,7 +316,7 @@ ${ctaPhone}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Yes — and this combination is the most effective pre-autumn intervention available. A biocide applied in late August or September kills moss before the autumn growth season begins. The dead moss breaks down over four to six weeks — meaning it is largely cleared from the roof surface before November rain washes it into your freshly cleaned gutters. See our <a href="/services/roof-cleaning/" style="${link}">roof moss removal service</a> for details.</p>
+      <p style="margin: 16px 0 0;">Yes — and this combination is the most effective pre-autumn intervention available. A biocide applied in late August or September kills moss before the autumn growth season begins. The dead moss breaks down over four to six weeks — meaning it is largely cleared from the roof surface before November rain washes it into your freshly cleaned gutters. See our <a href="/roof-cleaning/" style="${link}">roof moss removal service</a> for details.</p>
     </div>
   </details>
 
@@ -416,7 +416,7 @@ ${ctaFinal}
   <li><a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a></li>
   <li><a href="/blog/year-round-gutter-protection/" style="${link}">How Clean Gutters Help Protect Your Home Throughout the Year</a></li>
   <li><a href="/blog/blocked-gutters-birmingham/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Downpipe Unblocking</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Commercial Gutter Cleaning Birmingham</a></li>
   <li><a href="https://wowgutters.co.uk" style="${link}">Areas We Cover</a></li>

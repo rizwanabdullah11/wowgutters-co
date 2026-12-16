@@ -95,7 +95,7 @@ ${ctaTop}
 
 <p>A gutter loses capacity slowly. Silt compacts at the channel base over several seasons, then leaves settle on top, then moss from the roof adds to the mass. Through all of this, the system still moves water in light rain, so there is no obvious alarm. By the time the gutter overflows in a downpour, it has usually been partially blocked for a year or more.</p>
 
-<p>The symptoms below appear before overflow does. They are visible from the garden with a little patience. Our <a href="https://wowgutters.co.uk/blog/gutters-blocked-checklist/" style="${link}">blocked gutters checklist</a> turns them into a ten-minute walk-round you can do today.</p>
+<p>The symptoms below appear before overflow does. They are visible from the garden with a little patience. Our <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a> turns them into a ten-minute walk-round you can do today.</p>
 
 <h2 id="nine-symptoms" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">The Nine Symptoms</h2>
 
@@ -226,7 +226,7 @@ ${ctaTop}
 
 <ol style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li style="margin-bottom: 12px;"><strong>Photograph the symptoms.</strong> Dated photos record where you are starting from and help the contractor understand what to look for.</li>
-  <li style="margin-bottom: 12px;"><strong>Book a full clear and camera inspection.</strong> A proper visit clears to the channel floor — not just the visible top layer — and uses a live camera to check joints, brackets and fall angle. See <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">our gutter cleaning service</a> for what that includes.</li>
+  <li style="margin-bottom: 12px;"><strong>Book a full clear and camera inspection.</strong> A proper visit clears to the channel floor — not just the visible top layer — and uses a live camera to check joints, brackets and fall angle. See <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">our gutter cleaning service</a> for what that includes.</li>
   <li style="margin-bottom: 12px;"><strong>Insist on downpipe flow-testing.</strong> A pipe that looks clear after debris is removed may still be partially obstructed at a bend. Flow-testing confirms the pipe is clear all the way through.</li>
   <li style="margin-bottom: 12px;"><strong>Repair before you redecorate.</strong> Clear the gutters, fix any leaks or bracket faults, then repaint the fascia. Reversing that order means moisture continues arriving behind fresh paint.</li>
 </ol>
@@ -334,7 +334,7 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Reading</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/gutters-blocked-checklist/" style="${link}">How Do You Know If Your Gutters Are Blocked? (10-Minute Checklist)</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">How Do You Know If Your Gutters Are Blocked? (10-Minute Checklist)</a></li>
   <li><a href="https://wowgutters.co.uk/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham: Causes and Quick Fixes</a></li>
   <li><a href="https://wowgutters.co.uk/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds: Birmingham Clearing Guide</a></li>
   <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>

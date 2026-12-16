@@ -31,7 +31,7 @@ const gutterServices = [
       price: 'From £500'
     },
     image: '/roof-cleaning-card.webp',
-    link: '/services/roof-cleaning/',
+    link: '/roof-cleaning/',
   },
   {
     title: 'Exterior uPVC Cleaning',
@@ -67,7 +67,7 @@ const gutterServices = [
       price: 'From £100'
     },
     image: '/gutter-repair-card.webp',
-    link: '/services/gutter-repairs/',
+    link: '/gutter-repairs/',
   },
   {
     title: 'Gutter Installation',

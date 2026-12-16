@@ -114,7 +114,7 @@ export function roofInternalLinks(
 
   links.push({ label: 'Gutter cleaning', href: `/gutter-cleaning-${slug}/` });
   links.push({ label: 'Roof inspection', href: '/services/roof-inspection/' });
-  links.push({ label: 'Moss removal', href: '/help/clean/' });
+  links.push({ label: 'Moss removal', href: '/roof-cleaning/' });
 
   return links.slice(0, 6);
 }

@@ -40,15 +40,15 @@ export default function GutterGuidesPage() {
         </p>
         <p className="text-slate-600 mb-10">
           Looking for your town?{' '}
-          <Link href="/gutter-cleaning-service-areas/" className="font-bold underline" style={{ color: colors.primaryText }}>
+          <Link href="/gutter-cleaning-birmingham/" className="font-bold underline" style={{ color: colors.primaryText }}>
             Gutter cleaning areas
           </Link>
           {' · '}
-          <Link href="/roof-cleaning-service-areas/" className="font-bold underline" style={{ color: colors.primaryText }}>
+          <Link href="/roof-cleaning/" className="font-bold underline" style={{ color: colors.primaryText }}>
             Roof cleaning areas
           </Link>
           {' · '}
-          <Link href="/gutter-repair-service-areas/" className="font-bold underline" style={{ color: colors.primaryText }}>
+          <Link href="/gutter-repairs/" className="font-bold underline" style={{ color: colors.primaryText }}>
             Gutter repair areas
           </Link>
         </p>

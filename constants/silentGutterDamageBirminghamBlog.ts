@@ -153,7 +153,7 @@ ${ctaMid}
 <p>The fascia board — the horizontal board running along the roof edge behind the gutter — is one of the surfaces most directly affected by gutter failure and one of the places where silent damage produces its earliest visible signs.</p>
 
 <h3>Paint failure on the fascia surface</h3>
-<p>Paint lifting, bubbling, or peeling on the fascia board surface is the first visible indicator that moisture is reaching the board material. On timber fascia boards — common on <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> period properties — paint failure exposes the underlying wood directly to moisture contact and initiates the wet rot sequence.</p>
+<p>Paint lifting, bubbling, or peeling on the fascia board surface is the first visible indicator that moisture is reaching the board material. On timber fascia boards — common on <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a> and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> period properties — paint failure exposes the underlying wood directly to moisture contact and initiates the wet rot sequence.</p>
 
 <p>On UPVC fascia boards — common on Birmingham's interwar and postwar housing stock — the surface discolours, becomes brittle, and develops micro-cracking. <a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a> addresses the surface condition of both timber and UPVC fascia components — maintaining the protective finish that prevents moisture from reaching the material beneath.</p>
 
@@ -198,7 +198,7 @@ ${ctaMid}
 <h3>The test that reveals it</h3>
 <p>The only reliable ground-level test for a blocked downpipe requires observation during rainfall — specifically, watching the base of the downpipe shoe during a rainfall event of any meaningful intensity. A functioning downpipe produces clear, consistent flow at its base. A completely blocked downpipe produces no flow.</p>
 
-<p>On properties throughout <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a>, <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, and <a href="/blog/gutter-cleaning-yardley/" style="${link}">gutter cleaning Yardley B25</a> — where connected terrace configurations mean one property's blocked downpipe affects adjacent drainage — the downpipe test is the most important single check available from ground level.</p>
+<p>On properties throughout <a href="/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a>, <a href="/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, <a href="/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, and <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning Yardley B25</a> — where connected terrace configurations mean one property's blocked downpipe affects adjacent drainage — the downpipe test is the most important single check available from ground level.</p>
 
 <p><a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter preparation Birmingham</a> — a downpipe that shows reduced or no flow during light to moderate rainfall will produce full overflow during the sustained heavy rainfall events that Birmingham delivers multiple times each autumn and winter.</p>
 
@@ -216,7 +216,7 @@ ${ctaMid}
 <p>A blockage at the mid-point of a downpipe run produces the same overflow consequence as a blockage at either end but gives no ground-level indication of its position.</p>
 
 <h3>The roofline above the channel</h3>
-<p><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> — the moss coverage on roof tiles above the gutter channel is the upstream source of the secondary debris cycle that replenishes the channel base throughout every spring and summer.</p>
+<p><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> — the moss coverage on roof tiles above the gutter channel is the upstream source of the secondary debris cycle that replenishes the channel base throughout every spring and summer.</p>
 
 <p><a href="/services/gutter-inspection/" style="${link}">Gutter inspection Birmingham</a> — these invisible conditions are what a professional inspection with the right equipment reveals. The before photographs from inside the channel, the downpipe clearance that addresses intermediate blockages, the roof slope assessment from the elevated inspection position, the joint condition assessment across the full gutter run.</p>
 
@@ -228,7 +228,7 @@ ${ctaMid}
 <p>Birmingham receives meaningful rainfall on approximately 150 days per year — distributed across the calendar without a genuinely dry season. <a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning West Midlands</a> — this frequency means that the wet-dry cycles through which brickwork saturation progresses occur more rapidly in Birmingham than in drier UK cities.</p>
 
 <h3>Victorian and Edwardian solid-wall stock removes the buffer</h3>
-<p>On the period properties found across <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, and the Victorian terraces of inner Birmingham — <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, <a href="/blog/gutter-cleaning-nechells/" style="${link}">gutter cleaning Nechells B7</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">gutter cleaning Ladywood B16</a> — the solid-wall construction provides no cavity buffer between the external overflow and the internal plaster face.</p>
+<p>On the period properties found across <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, and the Victorian terraces of inner Birmingham — <a href="/gutter-cleaning-balsall-heath/" style="${link}">gutter cleaning Balsall Heath B12</a>, <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning Nechells B7</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">gutter cleaning Ladywood B16</a> — the solid-wall construction provides no cavity buffer between the external overflow and the internal plaster face.</p>
 
 <h3>Urban atmospheric particulate accelerates silt formation</h3>
 <p>In inner-city Birmingham postcodes adjacent to major traffic corridors, atmospheric particulate from road traffic adds a continuous, non-seasonal debris contribution to gutter channels — compacting into the base layer more densely than organic debris alone.</p>
@@ -287,7 +287,7 @@ ${ctaMid}
   <li>✅ Price confirmed before arrival — no changes on the day</li>
 </ul>
 
-<p>We cover the full Birmingham city area and all West Midlands postcodes — <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a>, <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, <a href="/blog/gutter-cleaning-yardley/" style="${link}">gutter cleaning Yardley B25</a>, and all surrounding areas.</p>
+<p>We cover the full Birmingham city area and all West Midlands postcodes — <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a>, <a href="/gutter-cleaning-selly-oak/" style="${link}">gutter cleaning Selly Oak B29</a>, <a href="/gutter-cleaning-acocks-green/" style="${link}">gutter cleaning Acocks Green B27</a>, <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning Yardley B25</a>, and all surrounding areas.</p>
 
 ${ctaBox}
 
@@ -320,7 +320,7 @@ ${ctaBox}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Which Birmingham properties should be most concerned about silent gutter damage?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Properties that have not had professional gutter maintenance in the last twelve months — any Birmingham postcode. Properties on streets with significant tree coverage — <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, Sutton Coldfield, Solihull. Victorian and Edwardian solid-wall properties in inner Birmingham where cavity-free construction accelerates internal penetration. Properties where previous maintenance did not include downpipe clearance or before and after photographs.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Properties that have not had professional gutter maintenance in the last twelve months — any Birmingham postcode. Properties on streets with significant tree coverage — <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">gutter cleaning Kings Heath B14</a>, <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, Sutton Coldfield, Solihull. Victorian and Edwardian solid-wall properties in inner Birmingham where cavity-free construction accelerates internal penetration. Properties where previous maintenance did not include downpipe clearance or before and after photographs.</p></div>
   </details>
 </div>
 

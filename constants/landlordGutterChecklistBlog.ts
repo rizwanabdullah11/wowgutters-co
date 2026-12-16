@@ -58,7 +58,7 @@ export const landlordGutterChecklistBlogPost: BlogPost = {
 
 <p><strong>Once a year:</strong></p>
 <ol start="4" style="margin:0.5rem 0 1.5rem;padding-left:1.5rem;line-height:2;">
-  <li>Arrange a clean and camera inspection, timed to the trees nearby. Oak holds its leaves late, so the date matters, as <a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham/" style="${link}">tree cover and timing</a> explains.</li>
+  <li>Arrange a clean and camera inspection, timed to the trees nearby. Oak holds its leaves late, so the date matters, as <a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">tree cover and timing</a> explains.</li>
   <li>Keep the before and after photos and written summary.</li>
 </ol>
 
@@ -95,7 +95,7 @@ export const landlordGutterChecklistBlogPost: BlogPost = {
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">Choosing a Contractor</h2>
 
-<p>Ask whether they clear to the channel floor, work from the ground, can show an insurance certificate, give before and after photos per property and say what is outside their scope. We work with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are involved. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How the method works</a> is explained here, and our <a href="https://wowgutters.co.uk/gutter-cleaning/" style="${link}">gutter cleaning service</a> page lists what we offer. You can verify our business independently on <a href="https://www.fyple.co.uk/company/wow-gutters-ltd-texh084/" style="${link}" target="_blank" rel="noopener noreferrer">Fyple</a>, <a href="https://ratingsplus.co.uk/city/birmingham/gutter-cleaners/wow-gutters-ltd" style="${link}" target="_blank" rel="noopener noreferrer">RatingsPlus</a> and <a href="https://www.friday-ad.co.uk/business/-/wow-gutters-ltd/7124953" style="${link}" target="_blank" rel="noopener noreferrer">Friday-Ad</a>. Listings show a business exists, not that it is good, so ask the questions too.</p>
+<p>Ask whether they clear to the channel floor, work from the ground, can show an insurance certificate, give before and after photos per property and say what is outside their scope. We work with an industrial vacuum, a telescopic pole reaching up to four storeys and a live camera, so no ladders are involved. <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How the method works</a> is explained here, and our <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">gutter cleaning service</a> page lists what we offer. You can verify our business independently on <a href="https://www.fyple.co.uk/company/wow-gutters-ltd-texh084/" style="${link}" target="_blank" rel="noopener noreferrer">Fyple</a>, <a href="https://ratingsplus.co.uk/city/birmingham/gutter-cleaners/wow-gutters-ltd" style="${link}" target="_blank" rel="noopener noreferrer">RatingsPlus</a> and <a href="https://www.friday-ad.co.uk/business/-/wow-gutters-ltd/7124953" style="${link}" target="_blank" rel="noopener noreferrer">Friday-Ad</a>. Listings show a business exists, not that it is good, so ask the questions too.</p>
 
 <h2 style="font-size:1.5rem;font-weight:700;margin:2rem 0 1rem;">What a Visit Can’t Do</h2>
 

@@ -134,7 +134,7 @@ ${ctaTop}
   <li><strong>Check upstairs</strong> for a musty smell near an external wall.</li>
 </ul>
 
-<p>The <a href="/blog/gutters-blocked-checklist/" style="${link}">blocked gutters checklist</a>, <a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a> and <a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">How Do You Know If Your Downpipe Is Blocked? Signs Birmingham Homes Show</a> go through these in detail. <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> covers the sensory clues.</p>
+<p>The <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a>, <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a> and <a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">How Do You Know If Your Downpipe Is Blocked? Signs Birmingham Homes Show</a> go through these in detail. <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> covers the sensory clues.</p>
 
 ${ctaMid}
 <h2 id="pre-winter-visit">What a Pre-Winter Visit Covers</h2>
@@ -151,7 +151,7 @@ ${ctaMid}
   <li><strong>Photos and a written summary.</strong> Before and after images of every run.</li>
 </ol>
 
-<p>Our method is described in <a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder? The Method Birmingham Pros Use</a> and <a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a>. The full process is in <a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean? A Birmingham Homeowner's Walkthrough</a>, and the wider picture in <a href="/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning Birmingham: Gutters, Fascias & Soffits</a>. Our <a href="/downpipe-unblocking/" style="${link}">downpipe unblocking</a>, <a href="/fascia-soffit-cleaning/" style="${link}">fascia and soffit cleaning</a>, <a href="/gutter-cleaning/" style="${link}">gutter clearing</a> and <a href="/roof-cleaning/" style="${link}">roof cleaning services</a> cover the rest. Real examples are in our <a href="/the-gutter-gallery/" style="${link}">gallery</a>.</p>
+<p>Our method is described in <a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder? The Method Birmingham Pros Use</a> and <a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a>. The full process is in <a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean? A Birmingham Homeowner's Walkthrough</a>, and the wider picture in <a href="/services/upvc-cleaning/" style="${link}">Roofline Cleaning Birmingham: Gutters, Fascias & Soffits</a>. Our <a href="/downpipe-unblocking/" style="${link}">downpipe unblocking</a>, <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning</a>, <a href="/services/gutter-cleaning/" style="${link}">gutter clearing</a> and <a href="/roof-cleaning/" style="${link}">roof cleaning services</a> cover the rest. Real examples are in our <a href="/the-gutter-gallery/" style="${link}">gallery</a>.</p>
 
 <h2 id="when-to-book">When to Book</h2>
 
@@ -190,7 +190,7 @@ ${ctaBox}
 
 <h2 id="left-it-late">If You've Left It Late</h2>
 
-<p>If the gutters are already overflowing, don't panic and don't climb. Note where it spills from, photograph it, and book a visit. <a href="/emergency-gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> explains how to tell a real emergency, such as water entering the house or a section pulling away, from something that can wait a few days. Even summer carries storm risk, as <a href="/blog/blocked-gutters-birmingham/" style="${link}">Summer Storms and Blocked Gutters</a> shows, but winter makes late action costlier.</p>
+<p>If the gutters are already overflowing, don't panic and don't climb. Note where it spills from, photograph it, and book a visit. <a href="/gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> explains how to tell a real emergency, such as water entering the house or a section pulling away, from something that can wait a few days. Even summer carries storm risk, as <a href="/blog/blocked-gutters-birmingham/" style="${link}">Summer Storms and Blocked Gutters</a> shows, but winter makes late action costlier.</p>
 
 <p>Summer is the better time to inspect, because dry weather shows defects clearly. See <a href="/blog/summer-gutter-inspections/" style="${link}">How Dry Summer Weather Makes Gutter Inspections Easier</a>, <a href="/blog/birmingham-gutter-health-check-summer/" style="${link}">Why Every Birmingham Home Needs a Gutter Health Check This Summer</a>, <a href="/blog/summer-gutter-preparation/" style="${link}">Preparing Your Gutters During Summer for the Seasons Ahead</a> and <a href="/blog/summer-gutter-maintenance/" style="${link}">Late Summer Gutter Maintenance: Prepare Your Home for Autumn</a>. Put that in next year's diary.</p>
 
@@ -277,7 +277,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Photograph it and book a visit. See <a href="/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham?</a> and <a href="/emergency-gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a>.</p>
+      <p style="margin: 16px 0 0;">Photograph it and book a visit. See <a href="/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham?</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a>.</p>
     </div>
   </details>
 
@@ -300,6 +300,6 @@ ${ctaBox}
 
 <p>Serving Birmingham, Solihull, Sutton Coldfield, Wolverhampton, Dudley, Walsall, Coventry, Redditch, Worcester, Bromsgrove and all West Midlands areas.</p>
 
-<p><strong>Related reading:</strong> <a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Why Autumn Is the Most Dangerous Season for Birmingham Gutters</a> · <a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Get Your Gutters Ready Before Birmingham's Autumn Leaves Arrive</a> · <a href="/blog/autumn-leaf-buildup/" style="${link}">Autumn Leaf Fall by Tree Type</a> · <a href="/blog/gutter-water-damage-guide/" style="${link}">Water Damage From Gutters: Birmingham Homeowner Guide</a> · <a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Gutter Cleaning in Rainy Season: A West Midlands Prep List</a> · <a href="/emergency-gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> · <a href="/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning Birmingham</a> · <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance</a></p>
+<p><strong>Related reading:</strong> <a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Why Autumn Is the Most Dangerous Season for Birmingham Gutters</a> · <a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Get Your Gutters Ready Before Birmingham's Autumn Leaves Arrive</a> · <a href="/blog/autumn-leaf-buildup/" style="${link}">Autumn Leaf Fall by Tree Type</a> · <a href="/blog/gutter-water-damage-guide/" style="${link}">Water Damage From Gutters: Birmingham Homeowner Guide</a> · <a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Gutter Cleaning in Rainy Season: A West Midlands Prep List</a> · <a href="/gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> · <a href="/services/upvc-cleaning/" style="${link}">Roofline Cleaning Birmingham</a> · <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance</a></p>
 `
 };

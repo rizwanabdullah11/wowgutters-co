@@ -275,7 +275,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Blocked gutters</strong> are one of the most common — and most ignored — causes of property damage in the UK. Leaves, sycamore seeds, moss, silt, and compacted debris build up season after season until your gutters simply stop working.</p>
 
-<p>At <a href="https://wowgutters.co.uk/gutter-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a>, we use a <strong>professional high-reach vacuum system</strong> operated entirely from the ground to clear:</p>
+<p>At <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a>, we use a <strong>professional high-reach vacuum system</strong> operated entirely from the ground to clear:</p>
 
 <ul>
   <li><strong>Wet and compacted leaves</strong></li>
@@ -298,7 +298,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>A clean gutter that still leaks is half a job. That's why every visit includes a full assessment of your gutter system — and we fix problems on the spot wherever possible.</p>
 
-<p>Our <a href="/help/repair/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>gutter repair services</strong></a> across the West Midlands include:</p>
+<p>Our <a href="/gutter-repairs/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>gutter repair services</strong></a> across the West Midlands include:</p>
 
 <ul>
   <li><strong>Leaking joint resealing</strong> — stops water running down your walls</li>
@@ -347,7 +347,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Moss</strong> isn't just unsightly — it's damaging. On roof tiles, moss lifts the edges, holds moisture, and accelerates cracking. In gutters, it blocks outlets and adds weight that causes brackets to fail. Left on fascias and soffits, <strong>algae</strong> eats into the uPVC surface over time.</p>
 
-<p>Our <a href="/services/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>moss and algae treatment service</strong></a> includes:</p>
+<p>Our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>moss and algae treatment service</strong></a> includes:</p>
 
 <ol>
   <li><strong>Soft-wash moss removal</strong> from roof tiles — low-pressure, no tile damage</li>
@@ -525,7 +525,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Book Your Roofline Service Today</h2>
 
-<p>Whether you need a simple <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>gutter clean in Birmingham</strong></a>, a full <strong>fascia and soffit wash</strong> in <strong>Solihull</strong>, <a href="/services/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>moss removal</strong></a> in <strong>Wolverhampton</strong>, or a <a href="/help/repair/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>leaking joint repaired</strong></a> in <strong>Coventry</strong> — <a href="https://wowgutters.co.uk" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a> is your trusted local specialist across the <strong>West Midlands</strong>.</p>
+<p>Whether you need a simple <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>gutter clean in Birmingham</strong></a>, a full <strong>fascia and soffit wash</strong> in <strong>Solihull</strong>, <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>moss removal</strong></a> in <strong>Wolverhampton</strong>, or a <a href="/gutter-repairs/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>leaking joint repaired</strong></a> in <strong>Coventry</strong> — <a href="https://wowgutters.co.uk" style="color: #047857; font-weight: 600; text-decoration: none;">WOW Gutters Ltd</a> is your trusted local specialist across the <strong>West Midlands</strong>.</p>
 
 <ul>
   <li>? <strong>Same-day and next-day appointments</strong> across the West Midlands</li>
@@ -548,7 +548,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd — Local Specialists</a></strong></li>
   <li><strong><a href="/gutter-cleaning-prices/" style="color: #047857; text-decoration: none;">Gutter Cleaning Prices — Full 2026 Guide</a></strong></li>
   <li><strong><a href="/gutter-cleaning-calculator/" style="color: #047857; text-decoration: none;">Gutter Cleaning Cost Calculator</a></strong></li>
-  <li><strong><a href="/help/repair/" style="color: #047857; text-decoration: none;">Gutter Repairs &amp; Fixing West Midlands</a></strong></li>
+  <li><strong><a href="/gutter-repairs/" style="color: #047857; text-decoration: none;">Gutter Repairs &amp; Fixing West Midlands</a></strong></li>
   <li><strong><a href="/services/commercial-gutter-cleaning/" style="color: #047857; text-decoration: none;">Commercial Gutter Cleaning West Midlands</a></strong></li>
   <li><strong><a href="/services/conservatory/" style="color: #047857; text-decoration: none;">Conservatory Gutter Cleaning</a></strong></li>
 </ul>
@@ -634,7 +634,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>2. Weeds or Plants Growing From the Gutterline</h3>
 <p>As the before photograph from our March 2026 Coventry job shows clearly — if weeds are growing from your gutters, the blockage has been building for more than one season. The organic debris inside has decomposed into a growing medium deep enough to support root systems.</p>
-<p>Plant roots can crack and dislodge plastic gutter sections from the inside. The longer they are left, the more damage they cause to the channel itself. If you notice structural damage, check our <strong><a href="/help/repair/" style="color: #000000; text-decoration: none;">gutter repair services</a></strong>.</p>
+<p>Plant roots can crack and dislodge plastic gutter sections from the inside. The longer they are left, the more damage they cause to the channel itself. If you notice structural damage, check our <strong><a href="/gutter-repairs/" style="color: #000000; text-decoration: none;">gutter repair services</a></strong>.</p>
 <p><strong>Where to look:</strong> From street level or your garden, look along the gutterline. Any visible greenery — grass, weeds, or small plants — is a clear sign of a severe, long-standing blockage.</p>
 
 <h3>3. Moss Accumulation Inside the Gutter</h3>
@@ -789,7 +789,7 @@ export const blogPosts: BlogPost[] = [
 
   <div style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border-left: 4px solid #19C58B; padding: 24px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
     <h3 style="color: #0f172a; font-size: 1.25rem; font-weight: 700; margin: 0 0 12px 0;">Q: Do you also repair gutters in Coventry?</h3>
-    <p style="color: #475569; line-height: 1.7; margin: 0;"><strong style="color: #047857;">A:</strong> Yes. In addition to cleaning, we repair leaking joints, broken brackets, sagging sections, and cracked downpipes. All repair work comes with a complete water flow testing. <a href="/services/gutter-repairs/" style="color: #000000; text-decoration: none;">View our gutter repairs service</a>.</p>
+    <p style="color: #475569; line-height: 1.7; margin: 0;"><strong style="color: #047857;">A:</strong> Yes. In addition to cleaning, we repair leaking joints, broken brackets, sagging sections, and cracked downpipes. All repair work comes with a complete water flow testing. <a href="/gutter-repairs/" style="color: #000000; text-decoration: none;">View our gutter repairs service</a>.</p>
   </div>
 </div>
 
@@ -1093,7 +1093,7 @@ export const blogPosts: BlogPost[] = [
 
   <div style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border-left: 4px solid #19C58B; padding: 24px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
     <h3 style="color: #0f172a; font-size: 1.25rem; font-weight: 700; margin: 0 0 12px 0;">Q: Do you also repair gutters in Wolverhampton?</h3>
-    <p style="color: #475569; line-height: 1.7; margin: 0;"><strong style="color: #047857;">A:</strong> Yes. In addition to cleaning, we repair leaking joints, broken brackets, sagging sections, and cracked downpipes. All repair work comes with a complete water flow testing. <a href="/services/gutter-repairs/" style="color: #000000; text-decoration: none;">View our gutter repairs service</a>.</p>
+    <p style="color: #475569; line-height: 1.7; margin: 0;"><strong style="color: #047857;">A:</strong> Yes. In addition to cleaning, we repair leaking joints, broken brackets, sagging sections, and cracked downpipes. All repair work comes with a complete water flow testing. <a href="/gutter-repairs/" style="color: #000000; text-decoration: none;">View our gutter repairs service</a>.</p>
   </div>
 </div>
 
@@ -2172,7 +2172,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Properties across Solihull, Knowle, Dorridge and Balsall Common are particularly prone to moss growth — especially on north-facing roofs and properties sheltered by mature trees.</p>
 
-<p>Our <a href="/services/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>professional moss and algae treatment service</strong></a> goes beyond a simple brush-off:</p>
+<p>Our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;"><strong>professional moss and algae treatment service</strong></a> goes beyond a simple brush-off:</p>
 <ol>
   <li><strong>Soft-wash roof cleaning</strong> — low-pressure removal of moss from tiles without dislodging or cracking them</li>
   <li><strong>Biocide treatment</strong> — applied after cleaning to kill remaining spores and inhibit regrowth for 12–24 months</li>
@@ -2374,8 +2374,8 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li><strong><a href="/gutter-cleaning-birmingham/" style="color: #047857; text-decoration: none;">Gutter Cleaning Birmingham</a></strong></li>
   <li><strong><a href="/blog/fascias-soffits-west-midlands/" style="color: #047857; text-decoration: none;">Fascia &amp; Soffit Cleaning West Midlands</a></strong></li>
-  <li><strong><a href="/services/roof-cleaning/" style="color: #047857; text-decoration: none;">Roof Moss Removal Solihull</a></strong></li>
-  <li><strong><a href="/help/repair/" style="color: #047857; text-decoration: none;">Gutter Repairs Solihull</a></strong></li>
+  <li><strong><a href="/roof-cleaning/" style="color: #047857; text-decoration: none;">Roof Moss Removal Solihull</a></strong></li>
+  <li><strong><a href="/gutter-repairs/" style="color: #047857; text-decoration: none;">Gutter Repairs Solihull</a></strong></li>
   <li><strong><a href="/services/conservatory/" style="color: #047857; text-decoration: none;">Conservatory Gutter Cleaning Solihull</a></strong></li>
   <li><strong><a href="/services/commercial-gutter-cleaning/" style="color: #047857; text-decoration: none;">Commercial Gutter Cleaning West Midlands</a></strong></li>
   <li><strong><a href="/blog/gutter-cleaning-coventry/" style="color: #047857; text-decoration: none;">Gutter Cleaning Coventry</a></strong></li>
@@ -2455,7 +2455,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Moss From Roof Tiles</h3>
 
-<p>Walsall's older housing stock — particularly the Victorian and Edwardian terraces of the town centre and the 1930s semis of Bloxwich — tends to have significant moss growth on roof tiles. Moss fragments wash off during every rainfall and accumulate inside gutters, compounding seasonal debris blockages. If your gutters keep blocking despite regular cleaning, a mossy roof is often the underlying cause. Our <a href="/help/clean/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> addresses this at the source.</p>
+<p>Walsall's older housing stock — particularly the Victorian and Edwardian terraces of the town centre and the 1930s semis of Bloxwich — tends to have significant moss growth on roof tiles. Moss fragments wash off during every rainfall and accumulate inside gutters, compounding seasonal debris blockages. If your gutters keep blocking despite regular cleaning, a mossy roof is often the underlying cause. Our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> addresses this at the source.</p>
 
 <h2>How Often Should Walsall Homeowners Clean Their Gutters?</h2>
 
@@ -2554,7 +2554,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, and across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> and the wider West Midlands. See our full <a href="/help/unblock/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter cleaning service page</a> for the complete coverage area.</p>
+<p>We also cover <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>, and across <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> and the wider West Midlands. See our full <a href="/downpipe-unblocking/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter cleaning service page</a> for the complete coverage area.</p>
 
 <h2>Why Walsall Homeowners Choose WOW Gutters Ltd</h2>
 
@@ -2568,7 +2568,7 @@ export const blogPosts: BlogPost[] = [
   <li>?? <strong>Local West Midlands team.</strong> We're not a national call centre — we know the area, the housing stock, and the seasonal patterns specific to Walsall</li>
 </ul>
 
-<p>We also carry out <a href="/help/repair/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter repairs</a> for leaking joints, loose brackets, and sagging sections. And if your roof moss is contributing to repeat gutter blockages, our <a href="/help/clean/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning and moss removal service</a> removes the problem at the source.</p>
+<p>We also carry out <a href="/gutter-repairs/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter repairs</a> for leaking joints, loose brackets, and sagging sections. And if your roof moss is contributing to repeat gutter blockages, our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning and moss removal service</a> removes the problem at the source.</p>
 
 <h2>Frequently Asked Questions — Gutter Cleaning Walsall</h2>
 
@@ -2737,7 +2737,7 @@ export const blogPosts: BlogPost[] = [
 <p>Walsall has extensive sycamore coverage. The winged seeds interlock inside gutters forming dense mats that do not break down quickly. Read more about <a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; font-weight: 600; text-decoration: none;">how sycamore seeds block gutters</a>.</p>
 
 <h3>Moss From Roof Tiles</h3>
-<p>Older housing stock in Bloxwich and Walsall town centre carries significant roof moss. Fragments wash into gutters during every rainfall. Our <a href="/help/clean/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> treats the problem at source.</p>
+<p>Older housing stock in Bloxwich and Walsall town centre carries significant roof moss. Fragments wash into gutters during every rainfall. Our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> treats the problem at source.</p>
 
 <h3>Cannock Chase Wind Debris</h3>
 <p>Properties in Brownhills, Great Wyrley, and Cheslyn Hay receive wind-blown debris from Cannock Chase during autumn storms on top of what garden trees produce.</p>
@@ -2773,7 +2773,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Bloxwich — Aldridge — Willenhall — Brownhills — Pelsall — Streetly — Rushall — Great Wyrley — Cheslyn Hay — WS1—WS9</strong></p>
 
-<p>Also covering <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
+<p>Also covering <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
 
 <h2>Frequently Asked Questions — Gutter Cleaning Walsall</h2>
 
@@ -2834,7 +2834,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Related Articles</h2>
 
 <ul>
-  <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall — Full Local Guide</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall — Full Local Guide</a></strong></li>
   <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
@@ -2960,7 +2960,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>When a Dudley roof has significant moss coverage, fragments wash off the tiles during every rainfall and flow directly into the gutters below. Inside the gutter channel, those fragments combine with leaf debris and silt to form blockages. The heavier the roof moss, the faster the gutters fill.</p>
 
-<p>This is why some Dudley properties need their <a href="/help/unblock/" style="color: #047857; font-weight: 600; text-decoration: none;">gutters cleaned</a> three or four times a year despite regular maintenance — the roof is constantly resupplying the gutters with fresh organic debris. Treating the roof removes this source, and most homeowners find their gutters stay clear significantly longer after a roof treatment.</p>
+<p>This is why some Dudley properties need their <a href="/downpipe-unblocking/" style="color: #047857; font-weight: 600; text-decoration: none;">gutters cleaned</a> three or four times a year despite regular maintenance — the roof is constantly resupplying the gutters with fresh organic debris. Treating the roof removes this source, and most homeowners find their gutters stay clear significantly longer after a roof treatment.</p>
 
 <h2>Areas We Cover in Dudley</h2>
 
@@ -3020,7 +3020,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a> and all surrounding West Midlands areas.</p>
+<p>We also cover <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a>, <a href="/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a> and all surrounding West Midlands areas.</p>
 
 <h2>Signs Your Dudley Roof Needs Cleaning</h2>
 
@@ -3109,7 +3109,7 @@ export const blogPosts: BlogPost[] = [
 
 <ul>
   <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>
   <li><strong><a href="/gutter-cleaning-prices/" style="color: #047857; text-decoration: none;">Gutter Cleaning Prices — Full 2026 Guide</a></strong></li>
@@ -3223,7 +3223,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Bartley Green's post-war concrete tile properties develop moss on their roof surfaces — particularly on north-facing slopes. Every rainfall washes moss fragments from the roof tiles directly into the gutter channel below. The more moss on the roof, the faster the gutters fill.</p>
 
-<p>If your gutters are blocking within a few months of being cleaned, a mossy roof is almost always a contributing factor. Our <a href="/help/clean/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> uses a professional soft wash treatment to remove moss, algae, and lichen at the root — reducing the volume of debris entering your gutters and extending the time between cleans.</p>
+<p>If your gutters are blocking within a few months of being cleaned, a mossy roof is almost always a contributing factor. Our <a href="/roof-cleaning/" style="color: #047857; font-weight: 600; text-decoration: none;">roof cleaning service</a> uses a professional soft wash treatment to remove moss, algae, and lichen at the root — reducing the volume of debris entering your gutters and extending the time between cleans.</p>
 
 <p>You can read more about the connection between roof moss and gutter blockages in our guide to <a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">what causes gutters to block repeatedly</a>.</p>
 
@@ -3288,7 +3288,7 @@ export const blogPosts: BlogPost[] = [
   </table>
 </div>
 
-<p>We also cover all <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> postcodes and the wider West Midlands including <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/blog/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/blog/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
+<p>We also cover all <a href="/gutter-cleaning-birmingham/" style="color: #047857; font-weight: 600; text-decoration: none;">Birmingham</a> postcodes and the wider West Midlands including <a href="/gutter-cleaning-wolverhampton/" style="color: #047857; font-weight: 600; text-decoration: none;">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="color: #047857; font-weight: 600; text-decoration: none;">Walsall</a>, <a href="/gutter-cleaning-solihull/" style="color: #047857; font-weight: 600; text-decoration: none;">Solihull</a>, and <a href="/blog/gutter-cleaning-coventry/" style="color: #047857; font-weight: 600; text-decoration: none;">Coventry</a>.</p>
 
 <h2>Why Bartley Green Homeowners Choose WOW Gutters Ltd</h2>
 
@@ -3300,7 +3300,7 @@ export const blogPosts: BlogPost[] = [
   <li>?? <strong>Local team</strong> — we know the B32 area, the housing stock, and the seasonal debris patterns specific to Bartley Green</li>
 </ul>
 
-<p>We also carry out <a href="/help/repair/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter repairs</a> for leaking joints, sagging sections, and loose brackets — so if your gutters need more than a clean, we can handle both in a single visit.</p>
+<p>We also carry out <a href="/gutter-repairs/" style="color: #047857; font-weight: 600; text-decoration: none;">gutter repairs</a> for leaking joints, sagging sections, and loose brackets — so if your gutters need more than a clean, we can handle both in a single visit.</p>
 
 <h2>Frequently Asked Questions — Gutter Cleaning Bartley Green</h2>
 
@@ -3377,9 +3377,9 @@ export const blogPosts: BlogPost[] = [
 
 <ul>
   <li><strong><a href="/gutter-cleaning-birmingham/" style="color: #047857; text-decoration: none;">Gutter Cleaning Birmingham — Full Local Guide</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-selly-oak/" style="color: #047857; text-decoration: none;">Gutter Cleaning Selly Oak B29 Birmingham</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-selly-oak/" style="color: #047857; text-decoration: none;">Gutter Cleaning Selly Oak B29 Birmingham</a></strong></li>
   <li><strong><a href="/gutter-cleaning-wolverhampton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Wolverhampton | WOW Gutters Ltd</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-walsall/" style="color: #047857; text-decoration: none;">Gutter Cleaning Walsall | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
   <li><strong><a href="/blog/blocked-gutters-sycamore-seeds/" style="color: #047857; text-decoration: none;">Blocked Gutters Packed With Sycamore Seeds</a></strong></li>
 </ul>
@@ -3664,7 +3664,7 @@ export const blogPosts: BlogPost[] = [
 
 <ul>
   <li><strong><a href="/gutter-cleaning-birmingham/" style="color: #047857; text-decoration: none;">Gutter Cleaning Birmingham — Full Local Guide</a></strong></li>
-  <li><strong><a href="/blog/gutter-cleaning-selly-oak/" style="color: #047857; text-decoration: none;">Gutter Cleaning Selly Oak B29 Birmingham</a></strong></li>
+  <li><strong><a href="/gutter-cleaning-selly-oak/" style="color: #047857; text-decoration: none;">Gutter Cleaning Selly Oak B29 Birmingham</a></strong></li>
   <li><strong><a href="/gutter-cleaning-kings-norton/" style="color: #047857; text-decoration: none;">Gutter Cleaning Kings Norton B30 | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/gutter-cleaning-stirchley/" style="color: #047857; text-decoration: none;">Gutter Cleaning Stirchley | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/gutter-cleaning-northfield/" style="color: #047857; text-decoration: none;">Gutter Cleaning Northfield B31 | WOW Gutters Ltd</a></strong></li>

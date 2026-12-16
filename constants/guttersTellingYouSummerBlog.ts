@@ -260,7 +260,7 @@ ${ctaBox}
   <li><a href="/blog/year-round-gutter-protection/" style="${link}">How Clean Gutters Help Protect Your Home Throughout the Year</a></li>
   <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Downpipe Unblocking</a></li>
-  <li><a href="/gutter-cleaning-service-areas/" style="${link}">Areas We Cover</a></li>
+  <li><a href="/gutter-cleaning-birmingham/" style="${link}">Areas We Cover</a></li>
 </ul>
   `,
 };

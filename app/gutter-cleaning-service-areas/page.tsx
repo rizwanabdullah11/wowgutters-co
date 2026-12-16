@@ -35,7 +35,7 @@ export default function GutterCleaningServiceAreasPage() {
         </p>
         <p className="text-slate-600 mb-4">
           Need roof cleaning instead?{' '}
-          <Link href="/roof-cleaning-service-areas/" className="font-bold underline" style={{ color: colors.primary }}>
+          <Link href="/roof-cleaning/" className="font-bold underline" style={{ color: colors.primary }}>
             View roof cleaning service areas
           </Link>
           .

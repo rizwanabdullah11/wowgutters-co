@@ -289,7 +289,7 @@ ${ctaAutumn}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Can gutter cleaning be combined with roof moss removal?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes — and this combination is highly effective for year-round roofline protection. Roof moss treatment eliminates the continuous debris source that deposits fragments into gutters throughout spring and summer. Treating in summer means the dead moss has largely broken down and washed clear before autumn arrives. Read more: <a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a>.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes — and this combination is highly effective for year-round roofline protection. Roof moss treatment eliminates the continuous debris source that deposits fragments into gutters throughout spring and summer. Treating in summer means the dead moss has largely broken down and washed clear before autumn arrives. Read more: <a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a>.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">Do you provide evidence of the gutter clean?</summary>
@@ -332,7 +332,7 @@ ${ctaFinal}
   <li><a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Get Your Gutters Ready Before Birmingham's Autumn Leaves Arrive</a></li>
   <li><a href="/blog/blocked-gutters-birmingham/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs Your Gutters Need Immediate Cleaning</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and Soffit Cleaning</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Commercial Gutter Cleaning Birmingham</a></li>
 </ul>

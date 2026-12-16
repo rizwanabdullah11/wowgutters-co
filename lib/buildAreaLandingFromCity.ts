@@ -120,7 +120,7 @@ function internalLinksFor(input: AreaInput): { label: string; href: string }[] {
       links.push({ label: `Gutter cleaning ${area}`, href: areaPath(nearbySlug) });
     }
   }
-  links.push({ label: 'Gutter repairs', href: '/help/repair/' });
+  links.push({ label: 'Gutter repairs', href: '/gutter-repairs/' });
   return links.slice(0, 6);
 }
 

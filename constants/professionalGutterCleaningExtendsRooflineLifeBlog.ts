@@ -373,7 +373,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Yes — and this combination is particularly effective for roofline protection. Roof moss removal eliminates the continuous debris source that fills gutters between cleans. Treating moss in summer means it has broken down before autumn rain arrives, significantly reducing accumulation through the critical window. Read more: <a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a>.</p>
+      <p style="margin: 16px 0 0;">Yes — and this combination is particularly effective for roofline protection. Roof moss removal eliminates the continuous debris source that fills gutters between cleans. Treating moss in summer means it has broken down before autumn rain arrives, significantly reducing accumulation through the critical window. Read more: <a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal Birmingham</a>.</p>
     </div>
   </details>
 
@@ -431,7 +431,7 @@ ${ctaBox}
   <li><a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">Birmingham Gutter Maintenance Calendar: What to Do Each Season</a></li>
   <li><a href="/blog/birmingham-autumn-gutter-guide/" style="${link}">Get Your Gutters Ready Before Birmingham's Autumn Leaves Arrive</a></li>
   <li><a href="/blog/blocked-gutters-birmingham/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and Soffit Cleaning</a></li>
 </ul>
 `,
