@@ -163,7 +163,7 @@ ${ctaBox}
   <li>Damp patches on inside walls or ceilings near the roofline</li>
 </ul>
 
-<p>If you spot any of these, book a clean or a <a href="/gutter-inspection/" style="${link}">gutter inspection</a> before the problem grows.</p>
+<p>If you spot any of these, book a clean or a <a href="/services/gutter-inspection/" style="${link}">gutter inspection</a> before the problem grows.</p>
 
 <h2 id="how-often" style="${h2}">How Often Should Gutters Be Cleaned in Birmingham?</h2>
 

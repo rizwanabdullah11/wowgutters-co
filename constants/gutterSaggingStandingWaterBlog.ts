@@ -24,7 +24,7 @@ const faq = (q: string, a: string) => `
 const ctaTop = `
 <blockquote style="border-left: 4px solid #19C58B; padding: 16px 20px; margin: 24px 0; background: #f0fdf4; border-radius: 0 8px 8px 0; color: #1e293b;">
   <strong>📞 Spotted a dip or standing water in your gutters?</strong><br/>
-  WOW Gutters Ltd provides ladder-free <a href="/services/gutter-cleaning/" style="${link}">gutter cleaning</a> and <a href="/services/gutter-repairs/" style="${link}">bracket &amp; fall realignment</a> across Birmingham and the West Midlands.<br/>
+  WOW Gutters Ltd provides ladder-free <a href="/services/gutter-cleaning/" style="${link}">gutter cleaning</a> and <a href="/gutter-repairs/" style="${link}">bracket &amp; fall realignment</a> across Birmingham and the West Midlands.<br/>
   <a href="tel:07421433910" style="color: #0f172a; font-weight: 700; text-decoration: none;">Call 07421 433910</a> · <a href="/quote/" style="${link}">Get a free online quote</a>
 </blockquote>`;
 
@@ -93,7 +93,7 @@ ${ctaTop}
 
 <h2 id="why-gutters-sag" style="${h2}">2. Four Reasons Gutters Start Sagging and Holding Water</h2>
 <ul>
-  <li><strong>Waterlogged silt and roof moss:</strong> Dry autumn leaves are light, but once they decompose into wet silt alongside <a href="/services/roof-cleaning/" style="${link}">roof moss</a>, a single 4-metre gutter length can hold tens of kilograms of dead weight. That sustained load bows uPVC lengths between brackets.</li>
+  <li><strong>Waterlogged silt and roof moss:</strong> Dry autumn leaves are light, but once they decompose into wet silt alongside <a href="/roof-cleaning/" style="${link}">roof moss</a>, a single 4-metre gutter length can hold tens of kilograms of dead weight. That sustained load bows uPVC lengths between brackets.</li>
   <li><strong>Brackets spaced too far apart:</strong> Older installations often have fascia brackets spaced over a metre apart (rather than the recommended 800mm–1,000mm maximum, or closer near angles and outlets). Under winter rain or snow load, wide spans flex downward.</li>
   <li><strong>Soft or rotting timber fascias:</strong> If overflowing water has been tracking behind the gutter onto an older wooden fascia, the screws holding the brackets lose their bite and slowly pull forward. Regular <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning</a> helps spot timber decay early.</li>
   <li><strong>Thermal expansion and slipped unions:</strong> Dark uPVC gutters expand in summer sun and contract in winter frost. Over several years, this movement can nudge a union joint out of alignment or snap a brittle clip.</li>
@@ -116,7 +116,7 @@ ${ctaTop}
 <h2 id="cleaning-before-repair" style="${h2}">4. Why You Must Clean Before Re-Aligning Brackets</h2>
 <p>A common mistake homeowners make is pushing a sagging gutter back up from a ladder while it is still full of wet debris. Forcing a heavy, waterlogged channel upward stresses the remaining clips and often cracks aged uPVC or bends the bracket arm.</p>
 
-<p>In many cases, once a professional <a href="/services/gutter-cleaning/" style="${link}">gutter vacuum clean</a> removes the trapped silt and standing water, a slightly bowed uPVC section springs back toward its original line on its own. Only after the channel is completely empty can you accurately check the fall with a spirit level or water test and decide whether any brackets or unions need <a href="/services/gutter-repairs/" style="${link}">gutter repair</a>.</p>
+<p>In many cases, once a professional <a href="/services/gutter-cleaning/" style="${link}">gutter vacuum clean</a> removes the trapped silt and standing water, a slightly bowed uPVC section springs back toward its original line on its own. Only after the channel is completely empty can you accurately check the fall with a spirit level or water test and decide whether any brackets or unions need <a href="/gutter-repairs/" style="${link}">gutter repair</a>.</p>
 
 <figure style="${figure}">
   <img src="${IMG_AFTER}" alt="Clean empty gutter channel after ground-based vacuum cleaning by WOW Gutters Ltd" style="${imgStyle}" />
@@ -129,7 +129,7 @@ ${ctaTop}
   <li><strong>High-reach camera survey:</strong> Using a wireless pole camera, our <a href="/services/gutter-inspection/" style="${link}">gutter inspection</a> checks the full roofline for pooled water, slipped seals, missing clips, and blocked downpipe bends.</li>
   <li><strong>Ground-based vacuum extraction:</strong> Our industrial gutter vacuum clears wet silt, moss, and standing water up to three storeys high without resting heavy ladders against bowed guttering.</li>
   <li><strong>Downpipe &amp; flow check:</strong> We verify that outlets and downpipes clear freely so water cannot back up into the run.</li>
-  <li><strong>Targeted bracket &amp; joint repairs:</strong> Where a bracket has pulled loose or a joint seal has perished, we carry out straightforward <a href="/services/gutter-repairs/" style="${link}">gutter repairs</a> to restore the correct drainage fall.</li>
+  <li><strong>Targeted bracket &amp; joint repairs:</strong> Where a bracket has pulled loose or a joint seal has perished, we carry out straightforward <a href="/gutter-repairs/" style="${link}">gutter repairs</a> to restore the correct drainage fall.</li>
   <li><strong>Before &amp; after photo proof:</strong> You receive clear camera photos showing the cleared channel and repaired sections.</li>
 </ol>
 
@@ -138,7 +138,7 @@ ${ctaTop}
 <ul>
   <li>Book an annual <a href="/services/gutter-cleaning/" style="${link}">gutter clean</a> (or twice yearly if you have overhanging trees in leaf-heavy suburbs like <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a> or <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>).</li>
   <li>Check the <a href="/gutter-cleaning-prices/" style="${link}">gutter cleaning prices</a> guide so you know how affordable preventative clearing is compared to fascia replacement.</li>
-  <li>Follow our <a href="/blog/stop-gutters-blocking/" style="${link}">guide to stopping gutters from blocking again</a> and address heavy <a href="/services/roof-cleaning/" style="${link}">roof moss</a> if tiles are shedding into the channel every week.</li>
+  <li>Follow our <a href="/blog/stop-gutters-blocking/" style="${link}">guide to stopping gutters from blocking again</a> and address heavy <a href="/roof-cleaning/" style="${link}">roof moss</a> if tiles are shedding into the channel every week.</li>
 </ul>
 
 ${ctaBox}
@@ -147,7 +147,7 @@ ${ctaBox}
 <div style="margin-top: 20px;">
   ${faq(
     'Will cleaning a sagging gutter fix it, or does it need new brackets?',
-    'If the gutter has only bowed slightly under the weight of wet silt and moss, removing the debris often allows uPVC to recover its shape. If brackets have snapped, pulled out of the fascia, or slipped down, we can re-secure or replace them during a <a href="/services/gutter-repairs/" style="' + link + '">gutter repair</a> visit.'
+    'If the gutter has only bowed slightly under the weight of wet silt and moss, removing the debris often allows uPVC to recover its shape. If brackets have snapped, pulled out of the fascia, or slipped down, we can re-secure or replace them during a <a href="/gutter-repairs/" style="' + link + '">gutter repair</a> visit.'
   )}
   ${faq(
     'Is standing water in a gutter normal after heavy rain?',

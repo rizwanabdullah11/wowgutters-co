@@ -102,7 +102,7 @@ ${ctaTop}
   <li>Plants at the edge, covered in <a href="/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds? Birmingham Clearing Guide</a></li>
 </ul>
 
-<p><a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>, <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> and the <a href="/blog/gutters-blocked-checklist/" style="${link}">blocked gutters checklist</a> cover more. Heavily neglected systems fall under our <a href="/gutter-cleaning/" style="${link}">gutter clearing service</a>.</p>
+<p><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>, <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> and the <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a> cover more. Heavily neglected systems fall under our <a href="/services/gutter-cleaning/" style="${link}">gutter clearing service</a>.</p>
 
 <h2 id="stage-two-fascia">Stage Two: Fascia Boards and Brackets</h2>
 
@@ -115,7 +115,7 @@ ${ctaTop}
   <figcaption style="font-size: 14px; color: #666; margin-top: 10px;">Fascia damage: peeling paint and staining from water spilling behind blocked gutters.</figcaption>
 </figure>
 
-<p>If a leaking joint is the source, <a href="/blog/leaking-gutter-repair/" style="${link}">Leaking Gutter Repair Birmingham: Fix or Replace?</a> explains how to judge repair against replacement. Our <a href="/fascia-soffit-cleaning/" style="${link}">fascia and soffit cleaning service</a> covers the outside surfaces.</p>
+<p>If a leaking joint is the source, <a href="/blog/leaking-gutter-repair/" style="${link}">Leaking Gutter Repair Birmingham: Fix or Replace?</a> explains how to judge repair against replacement. Our <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning service</a> covers the outside surfaces.</p>
 <h2 id="stage-three-soffits">Stage Three: Soffits and the Roof Void</h2>
 
 <p>Soffits face downwards, so they're nearly invisible from the street. Water that tracks past the fascia can stain and soften them. Damage here can also open gaps for birds and insects, and, on most houses, the soffit is part of the loft's ventilation.</p>
@@ -198,7 +198,7 @@ ${ctaMid}
   <li><strong>Repair, then redecorate.</strong> Painting is the finish, not the fix.</li>
 </ol>
 
-<p>If water is coming through a ceiling, a gutter section is pulling off the wall, or new cracks have appeared, treat it as urgent. <a href="/emergency-gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> explains how to tell a real emergency from something that can wait a few days.</p>
+<p>If water is coming through a ceiling, a gutter section is pulling off the wall, or new cracks have appeared, treat it as urgent. <a href="/gutter-cleaning-birmingham/" style="${link}">Emergency Gutter Cleaning Birmingham After Heavy Rain</a> explains how to tell a real emergency from something that can wait a few days.</p>
 
 ${ctaBox}
 
@@ -220,7 +220,7 @@ ${ctaBox}
   <li>Assess structural movement</li>
 </ul>
 
-<p>The method is described in <a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder? The Method Birmingham Pros Use</a> and <a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a>, and the full process is in <a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean? A Birmingham Homeowner's Walkthrough</a>. For a broader roofline view, see <a href="/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning Birmingham: Gutters, Fascias & Soffits</a>. Real examples are in our <a href="/the-gutter-gallery/" style="${link}">gallery</a>.</p>
+<p>The method is described in <a href="/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How Do You Clean Gutters Without a Ladder? The Method Birmingham Pros Use</a> and <a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a>, and the full process is in <a href="/blog/professional-gutter-walkthrough/" style="${link}">What Happens During a Professional Gutter Clean? A Birmingham Homeowner's Walkthrough</a>. For a broader roofline view, see <a href="/services/upvc-cleaning/" style="${link}">Roofline Cleaning Birmingham: Gutters, Fascias & Soffits</a>. Real examples are in our <a href="/the-gutter-gallery/" style="${link}">gallery</a>.</p>
 
 <p>Please don't investigate by ladder. Working at height is where most DIY injuries happen. <a href="/blog/gutter-ladder-safety/" style="${link}">Can You Clean Your Own Gutters Safely? A Birmingham Ladder Safety Reality Check</a> sets out the risks, and <a href="/blog/clean-gutters-two-storey-house-birmingham-safely/" style="${link}">How Do You Clean Gutters on a Two-Storey House in Birmingham Safely?</a> covers standard houses. The HSE's guidance on working at height says avoid it where you can.</p>
 
@@ -270,7 +270,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 24px 20px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Often a faint vertical stain on the wall or peeling paint on the fascia. See <a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>.</p>
+      <p style="margin: 16px 0 0;">Often a faint vertical stain on the wall or peeling paint on the fascia. See <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>.</p>
     </div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
@@ -361,6 +361,6 @@ ${ctaBox}
 
 <p>Serving Birmingham, Solihull, Sutton Coldfield, Wolverhampton, Dudley, Walsall, Coventry, Redditch, Worcester, Bromsgrove and all West Midlands areas.</p>
 
-<p><strong>Related reading:</strong> <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> · <a href="/blog/west-midlands-water-damage/" style="${link}">Is Your West Midlands Home Quietly Storing Water Damage Right Now?</a> · <a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a> · <a href="/roofline-cleaning-birmingham/" style="${link}">Roofline Cleaning Birmingham</a> · <a href="/blog/soffit-damage-signs/" style="${link}">Soffit Damage in West Midlands Homes</a> · <a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a> · <a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a> · <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance</a></p>
+<p><strong>Related reading:</strong> <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> · <a href="/blog/west-midlands-water-damage/" style="${link}">Is Your West Midlands Home Quietly Storing Water Damage Right Now?</a> · <a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a> · <a href="/services/upvc-cleaning/" style="${link}">Roofline Cleaning Birmingham</a> · <a href="/blog/soffit-damage-signs/" style="${link}">Soffit Damage in West Midlands Homes</a> · <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a> · <a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a> · <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance</a></p>
 `
 };

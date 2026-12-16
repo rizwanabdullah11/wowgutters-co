@@ -175,7 +175,7 @@ ${ctaPhone}
 
 <p><strong>Fascia and soffit assessment.</strong> Every visit includes an observation of fascia and soffit condition, in line with the roofline protection principles covered in <a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a>. Our dedicated <a href="/services/gutter-cleaning/" style="${link}">fascia and soffit cleaning service</a> is available where more focused attention is needed.</p>
 
-<p><strong>Roof moss treatment where appropriate.</strong> Our <a href="/services/roof-cleaning/" style="${link}">moss removal service</a> pairs naturally with a summer gutter clean, killing roof moss before the autumn growth season begins and reducing the debris load heading into the wet season.</p>
+<p><strong>Roof moss treatment where appropriate.</strong> Our <a href="/roof-cleaning/" style="${link}">moss removal service</a> pairs naturally with a summer gutter clean, killing roof moss before the autumn growth season begins and reducing the debris load heading into the wet season.</p>
 
 <p><strong>Conservatory roof cleaning.</strong> For properties with a conservatory, our <a href="/services/gutter-cleaning/" style="${link}">conservatory roof cleaning service</a> can be booked alongside your gutter clean in the same visit for efficiency.</p>
 

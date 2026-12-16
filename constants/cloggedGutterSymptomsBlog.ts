@@ -68,7 +68,7 @@ export const cloggedGutterSymptomsBlogPost: BlogPost = {
 
 <h1 style="font-size:2rem;font-weight:800;margin-bottom:1rem;">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</h1>
 
-<p>Most clogged gutters don't announce themselves. A partly blocked gutter still works in light rain, so the first symptoms are quiet ones. This guide lists nine, what each usually points to and what to do about it. It is general guidance for homeowners in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">West Midlands</a>, not a diagnosis of your house.</p>
+<p>Most clogged gutters don't announce themselves. A partly blocked gutter still works in light rain, so the first symptoms are quiet ones. This guide lists nine, what each usually points to and what to do about it. It is general guidance for homeowners in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, not a diagnosis of your house.</p>
 
 ${ctaTop}
 
@@ -95,7 +95,7 @@ ${ctaTop}
 
 <p>A gutter loses capacity slowly. Silt compacts at the channel base over several seasons, then leaves settle on top, then moss from the roof adds to the mass. Through all of this, the system still moves water in light rain, so there is no obvious alarm. By the time the gutter overflows in a downpour, it has usually been partially blocked for a year or more.</p>
 
-<p>The symptoms below appear before overflow does. They are visible from the garden with a little patience. Our <a href="https://wowgutters.co.uk/blog/gutters-blocked-checklist" style="${link}">blocked gutters checklist</a> turns them into a ten-minute walk-round you can do today.</p>
+<p>The symptoms below appear before overflow does. They are visible from the garden with a little patience. Our <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a> turns them into a ten-minute walk-round you can do today.</p>
 
 <h2 id="nine-symptoms" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">The Nine Symptoms</h2>
 
@@ -110,7 +110,7 @@ ${ctaTop}
     </div>
     <div style="padding: 18px 20px; color: #334155; line-height: 1.75; background: #ffffff;">
       <p style="margin: 0 0 10px 0; color: #334155;">The classic sign — but usually the last to appear, not the first. When overflow is <em>localised</em> to one spot, the cause is typically a dropped bracket or a pile of debris directly behind that point. When water overflows along the whole run, a blocked downpipe is more likely, because the channel fills from one end.</p>
-      <p style="margin: 0; color: #334155;">See <a href="https://wowgutters.co.uk/blog/overflowing-gutters-fix" style="${link}">Overflowing Gutters in Birmingham: Causes and Quick Fixes</a> for how to tell them apart.</p>
+      <p style="margin: 0; color: #334155;">See <a href="https://wowgutters.co.uk/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham: Causes and Quick Fixes</a> for how to tell them apart.</p>
     </div>
   </div>
 
@@ -120,7 +120,7 @@ ${ctaTop}
       <strong style="font-size: 1.05rem; color: #ffffff;">Water running down the wall behind the gutter</strong>
     </div>
     <div style="padding: 18px 20px; color: #334155; line-height: 1.75; background: #ffffff;">
-      <p style="margin: 0 0 10px 0; color: #334155;">Harder to see than front-lip overflow, and more damaging. Water reaching the fascia board from behind soaks into timber slowly, then spreads to the soffit. The fascia starts to soften, brackets work loose, and the gutter sags — which then holds even more water. The cycle is covered in our guide to <a href="https://wowgutters.co.uk/blog/leaking-gutter-repair" style="${link}">leaking gutter repair</a>.</p>
+      <p style="margin: 0 0 10px 0; color: #334155;">Harder to see than front-lip overflow, and more damaging. Water reaching the fascia board from behind soaks into timber slowly, then spreads to the soffit. The fascia starts to soften, brackets work loose, and the gutter sags — which then holds even more water. The cycle is covered in our guide to <a href="https://wowgutters.co.uk/blog/leaking-gutter-repair/" style="${link}">leaking gutter repair</a>.</p>
       <p style="margin: 0; color: #334155;">Look for a tide-mark or dark stain on the section of fascia directly above the overflow point.</p>
     </div>
   </div>
@@ -132,7 +132,7 @@ ${ctaTop}
     </div>
     <div style="padding: 18px 20px; color: #334155; line-height: 1.75; background: #ffffff;">
       <p style="margin: 0 0 10px 0; color: #334155;">A healthy downpipe is nearly silent. A gurgle means air is being pulled past a partial blockage, usually at an offset bend where debris collects first. The noise gets louder as the blockage grows. This is one of the earliest signs you will hear rather than see.</p>
-      <p style="margin: 0; color: #334155;">Stand near the downpipe during light rain. If it gurgles or makes a sucking sound, something is narrowing the bore. Our <a href="https://wowgutters.co.uk/downpipe-unblocking" style="${link}">downpipe unblocking service</a> clears the full length.</p>
+      <p style="margin: 0; color: #334155;">Stand near the downpipe during light rain. If it gurgles or makes a sucking sound, something is narrowing the bore. Our <a href="https://wowgutters.co.uk/downpipe-unblocking/" style="${link}">downpipe unblocking service</a> clears the full length.</p>
     </div>
   </div>
 
@@ -165,7 +165,7 @@ ${ctaTop}
     </div>
     <div style="padding: 18px 20px; color: #334155; line-height: 1.75; background: #ffffff;">
       <p style="margin: 0 0 10px 0; color: #334155;">Seeds blown onto a gutter can only germinate when there is enough silt to root in and enough moisture to sustain them. A green fringe, grass or small weeds at the channel edge means debris has been sitting long enough for a micro-habitat to form. A joint with plant growth is almost always blocked.</p>
-      <p style="margin: 0; color: #334155;">Our guide to <a href="https://wowgutters.co.uk/blog/gutters-full-of-weeds" style="${link}">gutters full of weeds</a> explains why removing the plant without clearing the silt underneath is only a temporary fix.</p>
+      <p style="margin: 0; color: #334155;">Our guide to <a href="https://wowgutters.co.uk/blog/gutters-full-of-weeds/" style="${link}">gutters full of weeds</a> explains why removing the plant without clearing the silt underneath is only a temporary fix.</p>
     </div>
   </div>
 
@@ -220,13 +220,13 @@ ${ctaTop}
   <li style="margin-bottom: 10px;"><strong>Don't climb.</strong> Working at height is where most DIY roofline injuries happen. The HSE's <a href="https://www.hse.gov.uk/work-at-height/" target="_blank" rel="noopener noreferrer" style="${link}">guidance on working at height</a> is to avoid it wherever a safer method exists. Ground-level checking is both safer and usually sufficient.</li>
 </ul>
 
-<p>Our guide on <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method" style="${link}">how to clean gutters without a ladder</a> explains why the professional method works from the ground up to four storeys without compromising on what gets cleared.</p>
+<p>Our guide on <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">how to clean gutters without a ladder</a> explains why the professional method works from the ground up to four storeys without compromising on what gets cleared.</p>
 
 <h2 id="what-next" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">What to Do Next</h2>
 
 <ol style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li style="margin-bottom: 12px;"><strong>Photograph the symptoms.</strong> Dated photos record where you are starting from and help the contractor understand what to look for.</li>
-  <li style="margin-bottom: 12px;"><strong>Book a full clear and camera inspection.</strong> A proper visit clears to the channel floor — not just the visible top layer — and uses a live camera to check joints, brackets and fall angle. See <a href="https://wowgutters.co.uk/gutter-cleaning" style="${link}">our gutter cleaning service</a> for what that includes.</li>
+  <li style="margin-bottom: 12px;"><strong>Book a full clear and camera inspection.</strong> A proper visit clears to the channel floor — not just the visible top layer — and uses a live camera to check joints, brackets and fall angle. See <a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">our gutter cleaning service</a> for what that includes.</li>
   <li style="margin-bottom: 12px;"><strong>Insist on downpipe flow-testing.</strong> A pipe that looks clear after debris is removed may still be partially obstructed at a bend. Flow-testing confirms the pipe is clear all the way through.</li>
   <li style="margin-bottom: 12px;"><strong>Repair before you redecorate.</strong> Clear the gutters, fix any leaks or bracket faults, then repaint the fascia. Reversing that order means moisture continues arriving behind fresh paint.</li>
 </ol>
@@ -247,7 +247,7 @@ ${ctaBox}
   <li style="margin-bottom: 10px;"><strong>A section pulling away from the wall</strong> — a bracket has failed, the section is at risk of falling, and the gap will direct water straight onto the fascia.</li>
 </ul>
 
-<p>Everything else — staining, dripping, plants, puddles — can wait for a scheduled visit. See <a href="https://wowgutters.co.uk/blog/emergency-gutter-cleaning" style="${link}">emergency gutter cleaning after heavy rain</a> for a fuller guide to where the line sits.</p>
+<p>Everything else — staining, dripping, plants, puddles — can wait for a scheduled visit. See <a href="https://wowgutters.co.uk/blog/emergency-gutter-cleaning/" style="${link}">emergency gutter cleaning after heavy rain</a> for a fuller guide to where the line sits.</p>
 
 <h2 id="what-visit-cant-do" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">What a Gutter Visit Can't Do</h2>
 
@@ -260,7 +260,7 @@ ${ctaBox}
   <li style="margin-bottom: 10px;"><strong>Structural movement</strong> needs a structural engineer.</li>
 </ul>
 
-<p>A good contractor tells you what is outside their scope and doesn't guess. If a visit reveals a repair need, our guide to <a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace" style="${link}">gutter repair or full replacement</a> explains how to assess what is worth fixing versus what should be replaced.</p>
+<p>A good contractor tells you what is outside their scope and doesn't guess. If a visit reveals a repair need, our guide to <a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">gutter repair or full replacement</a> explains how to assess what is worth fixing versus what should be replaced.</p>
 
 <h2 id="choose-contractor" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Choosing a Contractor</h2>
 
@@ -306,7 +306,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #19C58B; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Once a year suits most homes. Heavy tree cover nearby — particularly oak, sycamore or pine — often needs two clears a year: once in late autumn after leaf fall and once in spring. See our guide on <a href="https://wowgutters.co.uk/blog/how-often-clean-gutters" style="${link}">how often to clean gutters</a>.</p>
+      <p style="margin: 16px 0 0;">Once a year suits most homes. Heavy tree cover nearby — particularly oak, sycamore or pine — often needs two clears a year: once in late autumn after leaf fall and once in spring. See our guide on <a href="https://wowgutters.co.uk/blog/how-often-should-gutters-be-cleaned/" style="${link}">how often to clean gutters</a>.</p>
     </div>
   </details>
 
@@ -326,7 +326,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #19C58B; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;"><a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">all West Midlands areas</a>.</p>
+      <p style="margin: 16px 0 0;"><a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">all West Midlands areas</a>.</p>
     </div>
   </details>
 
@@ -334,15 +334,15 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Reading</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/gutters-blocked-checklist" style="${link}">How Do You Know If Your Gutters Are Blocked? (10-Minute Checklist)</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/overflowing-gutters-fix" style="${link}">Overflowing Gutters in Birmingham: Causes and Quick Fixes</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/gutters-full-of-weeds" style="${link}">Gutters Full of Weeds or Seeds: Birmingham Clearing Guide</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/emergency-gutter-cleaning" style="${link}">Emergency Gutter Cleaning After Heavy Rain</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/how-often-clean-gutters" style="${link}">How Often Should You Clean Gutters?</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">How Do You Know If Your Gutters Are Blocked? (10-Minute Checklist)</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham: Causes and Quick Fixes</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds: Birmingham Clearing Guide</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/emergency-gutter-cleaning/" style="${link}">Emergency Gutter Cleaning After Heavy Rain</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/how-often-should-gutters-be-cleaned/" style="${link}">How Often Should You Clean Gutters?</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>
-📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
+📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
 `,
 };

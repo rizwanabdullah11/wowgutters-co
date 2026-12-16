@@ -282,7 +282,7 @@ ${ctaBox}
   <li><a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a></li>
   <li><a href="/blog/summer-gutter-maintenance/" style="${link}">Late Summer Gutter Maintenance: Prepare Your Home for Autumn</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Gutter Clearing</a></li>
-  <li><a href="/gutter-cleaning-service-areas/" style="${link}">Areas We Cover</a></li>
+  <li><a href="/gutter-cleaning-birmingham/" style="${link}">Areas We Cover</a></li>
   <li><a href="/blog/warehouse-gutter-clearing/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a></li>
 </ul>
   `,

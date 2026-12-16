@@ -90,6 +90,18 @@ const REQUIRED_INDEXABLE_PATHS = [
   '/quote/',
   '/windows-cleaning/',
   '/contact/',
+  '/leicestershire/',
+  '/roof-cleaning/',
+  '/gutter-and-fascia/',
+  '/gutter-cleaning-leicester/',
+  '/gutter-cleaning-loughborough/',
+  '/gutter-cleaning-hinckley/',
+  '/gutter-cleaning-coalville/',
+  '/gutter-cleaning-syston/',
+  '/roof-cleaning-leicester/',
+  '/roof-cleaning-loughborough/',
+  '/roof-cleaning-hinckley/',
+  '/roof-cleaning-coalville/',
 ];
 
 function readAreaSlugsFromRepo() {

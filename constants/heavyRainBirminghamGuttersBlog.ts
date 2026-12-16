@@ -263,7 +263,7 @@ export const heavyRainBirminghamGuttersBlogPost: BlogPost = {
 
 <p>Not sure if we cover your specific street? Call <a href="tel:07421433910" style="${link}">07421 433910</a> to confirm.</p>
 
-<p>Book professional <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning in Birmingham</a> or explore our <a href="/west-midlands/gutter-cleaning-birmingham/" style="${link}">West Midlands Birmingham service page</a>.</p>
+<p>Book professional <a href="/gutter-cleaning-birmingham/" style="${link}">gutter cleaning in Birmingham</a> or explore our <a href="/gutter-cleaning-birmingham/" style="${link}">West Midlands Birmingham service page</a>.</p>
 
 ${ctaBox}
 
@@ -351,9 +351,9 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a></li>
   <li><a href="/blog/prevent-damp-winter/" style="${link}">Can blocked gutters cause damp</a></li>
   <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Birmingham</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
   <li><a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath</a></li>
-  <li><a href="/blog/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne</a></li>
+  <li><a href="/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a></li>
 </ul>
 `,

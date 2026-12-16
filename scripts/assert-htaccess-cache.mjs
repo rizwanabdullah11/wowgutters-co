@@ -19,6 +19,7 @@ const required = [
   '<LocationMatch "^/_next/static/">',
   'max-age=31536000, immutable',
   'mod_expires.c',
+  '<FilesMatch "^(index|__next\\..+)\\.txt$">',
 ];
 
 const missing = required.filter((snippet) => !content.includes(snippet));

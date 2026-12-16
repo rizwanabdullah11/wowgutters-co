@@ -94,7 +94,7 @@ ${ctaTop}
 <h2 style="${h2}">What About Locked Rear Gates or Shared Alleyways?</h2>
 <p>If your home is a mid-terrace with a rear alley gate or a shared entry, simply let us know when you request a <a href="/quote/" style="${link}">free quote</a>. In most cases, we only need someone home for five minutes to unlock the rear gate — or if you have a key-safe or side-entry code, we can work while you are at work and send your before-and-after photos by WhatsApp or email.</p>
 
-<p>If a section of guttering needs a physical bracket or seal repair rather than vacuum clearing, let us know the height and access details upfront. Our <a href="/services/gutter-repairs/" style="${link}">gutter repair service</a> starts from £30 for accessible joints and brackets, and we always assess safe access before starting work.</p>
+<p>If a section of guttering needs a physical bracket or seal repair rather than vacuum clearing, let us know the height and access details upfront. Our <a href="/gutter-repairs/" style="${link}">gutter repair service</a> starts from £30 for accessible joints and brackets, and we always assess safe access before starting work.</p>
 
 <figure style="${figure}">
   <img src="${IMG_AFTER}" alt="Clean black uPVC gutter channel and clear outlet after vacuum cleaning" style="${imgStyle}" />
@@ -125,7 +125,7 @@ ${faq('How do I know the rear gutters are actually clear if I cannot see them?',
   <li><a href="/blog/shared-downpipes-corner-hoppers/" style="${link}">Shared Downpipes &amp; Corner Hoppers on Semi-Detached &amp; Terraced Homes</a></li>
   <li><a href="/blog/gutter-sagging-standing-water/" style="${link}">Gutter Sagging &amp; Standing Water: Causes, Risks &amp; How to Fix It</a></li>
   <li><a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">7 Clear Signs Your Downpipe Is Blocked on a Birmingham Home</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Moss Removal &amp; Cleaning</a> · <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham Districts &amp; Postcodes</a> · <a href="/contact/" style="${link}">Contact WOW Gutters Ltd</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Moss Removal &amp; Cleaning</a> · <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham Districts &amp; Postcodes</a> · <a href="/contact/" style="${link}">Contact WOW Gutters Ltd</a></li>
 </ul>
 `;
 
@@ -142,7 +142,7 @@ export const noSideAccessGutterCleaningBlogPost: BlogPost = {
   category: 'Gutter Cleaning Guides',
   author: 'Abid Nazir',
   authorRole: 'Founder & Lead Gutter Technician, WOW Gutters Ltd',
-  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland Street, B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning, inspections, and repairs across the West Midlands.',
+  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland St, Birmingham B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning, inspections, and repairs across the West Midlands.',
   breadcrumbName: 'No Side Access Gutter Cleaning',
   featured: true,
   content,

@@ -69,7 +69,7 @@ export const highReachGutterVacuumBlogPost: BlogPost = {
 
 <h1 style="font-size:2rem;font-weight:800;margin-bottom:1rem;">High-Reach Gutter Vacuum Cleaning in Birmingham: How It Works and What It Can Reach</h1>
 
-<p>A high-reach gutter vacuum lets an operator clean gutters thoroughly from ground level, with zero ladders resting against the building. Across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">West Midlands</a>, properties range from tall Victorian and Edwardian three-storey villas to modern three- and four-storey townhouses, terraced homes with ground-floor conservatories, and commercial blocks. For decades, accessing these rooflines required awkward extension ladders, costly scaffolding, or dangerous climbing.</p>
+<p>A high-reach gutter vacuum lets an operator clean gutters thoroughly from ground level, with zero ladders resting against the building. Across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, properties range from tall Victorian and Edwardian three-storey villas to modern three- and four-storey townhouses, terraced homes with ground-floor conservatories, and commercial blocks. For decades, accessing these rooflines required awkward extension ladders, costly scaffolding, or dangerous climbing.</p>
 
 <p>This guide explains exactly how high-reach vacuum systems work, how high they can safely reach, what the live camera reveals, which properties they suit best, and—crucially—where the physical limits of ground-based vacuuming sit. It is honest, practical guidance from experienced technicians.</p>
 
@@ -103,7 +103,7 @@ ${ctaTop}
   <li style="margin-bottom: 14px;"><strong>Live Wireless Optical Camera &amp; Monitor:</strong> A weatherproof high-definition camera mounted directly beside the suction nozzle. It broadcasts a crystal-clear live video stream to a digital screen clamped to the base pole, allowing the operator and homeowner to see the channel floor in real time.</li>
 </ol>
 
-<p>Unlike traditional hand-clearing—where an operative on a ladder scoops muck out and drops it onto flower beds, conservatory glass, or patios below—the vacuum pulls every gram of debris through the sealed pipework straight into the collection drum. There is zero mess left behind on walls, pathways, or neighbouring gardens. Our guide to <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method" style="${link}">the Birmingham ground-based method</a> explains this visit workflow in detail.</p>
+<p>Unlike traditional hand-clearing—where an operative on a ladder scoops muck out and drops it onto flower beds, conservatory glass, or patios below—the vacuum pulls every gram of debris through the sealed pipework straight into the collection drum. There is zero mess left behind on walls, pathways, or neighbouring gardens. Our guide to <a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">the Birmingham ground-based method</a> explains this visit workflow in detail.</p>
 
 <h2 id="why-reach-matters" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Why Reach Matters: Safety &amp; Height Regulations</h2>
 
@@ -134,7 +134,7 @@ ${ctaTop}
   <li style="margin-bottom: 12px;"><strong>Documenting Fascia &amp; Soffit Condition:</strong> Timestamped before-and-after photographs provide verifiable records for property management audits, letting agents, and domestic home insurance files.</li>
 </ul>
 
-<p>For more details on identifying quiet gutter warnings, see our checklist of <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">9 clogged gutter symptoms Birmingham homeowners miss</a>.</p>
+<p>For more details on identifying quiet gutter warnings, see our checklist of <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 clogged gutter symptoms Birmingham homeowners miss</a>.</p>
 
 <h2 id="what-it-suits" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Property Types That Benefit Most</h2>
 
@@ -218,7 +218,7 @@ ${ctaTop}
 
 <ol style="padding-left: 20px; line-height: 1.9; color: #334155;">
   <li style="margin-bottom: 10px;"><strong>What is your maximum reach, and which sides of my property can you access?</strong></li>
-  <li style="margin-bottom: 10px;"><strong>Do you clear to the channel floor and share the live camera feed?</strong> (See our guide on <a href="https://wowgutters.co.uk/blog/ask-before-hiring-gutter-cleaner" style="${link}">the one question to ask before hiring a gutter cleaner</a>).</li>
+  <li style="margin-bottom: 10px;"><strong>Do you clear to the channel floor and share the live camera feed?</strong> (See our guide on <a href="https://wowgutters.co.uk/blog/ask-before-hiring-gutter-cleaner/" style="${link}">the one question to ask before hiring a gutter cleaner</a>).</li>
   <li style="margin-bottom: 10px;"><strong>Are you fully insured with active public liability documentation?</strong></li>
   <li style="margin-bottom: 10px;"><strong>Do you provide timestamped before-and-after photographic evidence?</strong></li>
   <li style="margin-bottom: 10px;"><strong>Is your pricing fixed and transparent with zero hidden disposal or callout fees?</strong></li>
@@ -288,7 +288,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #19C58B; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">WOW Gutters Ltd provides ground-based gutter vacuum services across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/areas-we-cover" style="${link}">all surrounding West Midlands areas</a>.</p>
+      <p style="margin: 16px 0 0;">WOW Gutters Ltd provides ground-based gutter vacuum services across <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="https://wowgutters.co.uk/gutter-cleaning-dudley/" style="${link}">Dudley</a> and <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">all surrounding West Midlands areas</a>.</p>
     </div>
   </details>
 
@@ -296,15 +296,15 @@ ${ctaBox}
 
 <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Related Technical Guides &amp; Resources</h2>
 <ul style="padding-left: 20px; line-height: 1.9; color: #334155;">
-  <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method" style="${link}">How to Clean Gutters Without a Ladder: The Ground-Based Method Explained</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/tree-cover-gutter-cleaning-schedule-birmingham" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
-  <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>
-  <li><a href="https://wowgutters.co.uk/gutter-cleaning" style="${link}">Our Full Birmingham Gutter Cleaning Services</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Gutter Maintenance Schedule: A Month-by-Month Guide for Birmingham Homes</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutter Symptoms: 9 Warning Signs Birmingham Homeowners Miss</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/how-clean-gutters-without-ladder-birmingham-method/" style="${link}">How to Clean Gutters Without a Ladder: The Ground-Based Method Explained</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/tree-gutter-cleaning/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/blog/gutter-repair-or-replace/" style="${link}">Gutter Repair or Full Replacement: What Drives the Cost in Birmingham</a></li>
+  <li><a href="https://wowgutters.co.uk/services/gutter-cleaning/" style="${link}">Our Full Birmingham Gutter Cleaning Services</a></li>
 </ul>
 
 <p style="margin-top: 32px; padding: 20px; background: #f8fafc; border-radius: 10px; color: #334155; line-height: 1.75;">WOW Gutters Ltd provides fully insured, ground-based gutter cleaning and camera inspection across Birmingham and the West Midlands, with before and after photographs on every job.<br/><br/>
-📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
+📞 <a href="tel:07421433910" style="${link}">07421 433910</a> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote</a> | 📧 <a href="mailto:support@wowgutters.co.uk" style="${link}">support@wowgutters.co.uk</a></p>
 `,
 };

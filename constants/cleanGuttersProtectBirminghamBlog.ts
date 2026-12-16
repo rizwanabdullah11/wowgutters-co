@@ -129,7 +129,7 @@ export const cleanGuttersProtectBirminghamBlogPost: BlogPost = {
 
 <p>Birmingham's residential character is defined by two dominant property types, both of which carry specific vulnerability to gutter-related damp.</p>
 
-<p>The Victorian and Edwardian terraces of inner Birmingham — across postcodes such as <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and the older streets throughout south and east Birmingham — are solid-wall construction. No cavity. No membrane. No break in the moisture pathway between the external brickwork face and the internal plaster surface. On these properties, overflow from a blocked gutter reaches the internal plaster face faster than on any other property type. The wet-dry cycles that accumulate moisture inward are uninterrupted.</p>
+<p>The Victorian and Edwardian terraces of inner Birmingham — across postcodes such as <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a> and the older streets throughout south and east Birmingham — are solid-wall construction. No cavity. No membrane. No break in the moisture pathway between the external brickwork face and the internal plaster surface. On these properties, overflow from a blocked gutter reaches the internal plaster face faster than on any other property type. The wet-dry cycles that accumulate moisture inward are uninterrupted.</p>
 
 <p>The interwar semi-detached houses that dominate south Birmingham — Kings Heath, Acocks Green, Selly Oak, Yardley, Harborne — carry cavity-wall construction that provides a buffer. But cavity walls have limits. Sustained overflow saturation of the outer leaf eventually bridges the cavity at wall tie positions, delivering moisture to the inner blockwork despite the designed protection gap.</p>
 
@@ -197,7 +197,7 @@ export const cleanGuttersProtectBirminghamBlogPost: BlogPost = {
 
 <h3>Victorian and Edwardian Terraces — Highest Risk Category</h3>
 
-<p><strong>Locations:</strong> Inner Birmingham, Moseley borders, <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, Sparkbrook, Handsworth, inner Wolverhampton, central Coventry</p>
+<p><strong>Locations:</strong> Inner Birmingham, Moseley borders, <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, Sparkbrook, Handsworth, inner Wolverhampton, central Coventry</p>
 
 <p><strong>Why the risk is highest:</strong> Solid-wall construction means no cavity buffer exists between external wall saturation and internal plaster penetration. The moisture journey from blocked gutter to visible internal damp is the shortest of any Birmingham property type. Original lime mortar in older sections of these walls is more permeable than modern mortar, accelerating moisture ingress under sustained overflow exposure.</p>
 
@@ -217,7 +217,7 @@ export const cleanGuttersProtectBirminghamBlogPost: BlogPost = {
 
 <h3>Large Period Detached — Complex Risk Profile</h3>
 
-<p><strong>Locations:</strong> <a href="/blog/blocked-gutters-birmingham/" style="${link}">Edgbaston B15</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">Harborne B17</a>, Sutton Coldfield, Solihull premium areas, Warwick, Worcester</p>
+<p><strong>Locations:</strong> <a href="/blog/blocked-gutters-birmingham/" style="${link}">Edgbaston B15</a>, <a href="/gutter-cleaning-harborne/" style="${link}">Harborne B17</a>, Sutton Coldfield, Solihull premium areas, Warwick, Worcester</p>
 
 <p><strong>Why the risk is complex:</strong> Hipped rooflines with valley gutters, extended runs, and higher gutter positions create multiple potential failure points simultaneously. Valley gutter overflow is particularly problematic — directing moisture toward the roof structure and eave position rather than down the external wall, producing ceiling-level damp that is frequently misattributed to roof covering failure.</p>
 
@@ -227,7 +227,7 @@ export const cleanGuttersProtectBirminghamBlogPost: BlogPost = {
 
 <h3>Rental and Managed Properties — Highest Consequence Risk</h3>
 
-<p><strong>Locations:</strong> Throughout Birmingham and West Midlands — rental stock concentrated in <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, Ladywood, Nechells, and urban postcodes</p>
+<p><strong>Locations:</strong> Throughout Birmingham and West Midlands — rental stock concentrated in <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, Ladywood, Nechells, and urban postcodes</p>
 
 <p><strong>Why the consequence is highest:</strong> Tenants report damp symptoms — mould, musty smell, cold walls — to landlords who arrange damp treatment without identifying the drainage source. Multiple rounds of ineffective internal treatment occur while the blocked gutter continues to overflow and re-saturate the treated wall. HHSRS compliance risk increases with each unresolved damp report.</p>
 

@@ -29,9 +29,9 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
   quickAnswer: 'Check your gutters from the ground after the last big leaf fall, ideally in November or early December. Look for overflow stains, sagging sections and visible debris at downpipe heads. Book a clean if you see any of these — Christmas week slots fill fast.',
 
   content: `
-<p>December is when gutters get tested hardest and noticed least. Leaves are still coming down, frost is arriving, rain is steady, and everyone is busy with something else. If you have visitors coming, or a house that looks its best from the road, ten minutes now can save a nasty surprise in January. This checklist is for homes in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham" style="${link}">Birmingham</a>. It is general guidance, not a diagnosis of your house.</p>
+<p>December is when gutters get tested hardest and noticed least. Leaves are still coming down, frost is arriving, rain is steady, and everyone is busy with something else. If you have visitors coming, or a house that looks its best from the road, ten minutes now can save a nasty surprise in January. This checklist is for homes in <a href="https://wowgutters.co.uk/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>. It is general guidance, not a diagnosis of your house.</p>
 
-<p>📞 <strong>WOW Gutters Ltd: 07421 433910</strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote</a></p>
+<p>📞 <strong>WOW Gutters Ltd: 07421 433910</strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote</a></p>
 
 <blockquote style="border-left: 4px solid #19C58B; padding: 12px 16px; background: #f0fdf4; border-radius: 0 6px 6px 0; margin: 24px 0; color: #334155;">
   <strong>Quick answer:</strong> Check your gutters from the ground after the last big leaf fall. If you see overflow stains on brickwork, sagging channels or debris piled at downpipe heads, book a clean before Christmas week — slots fill up fast and a blocked gutter that freezes overnight can pull a bracket off the fascia.
@@ -131,7 +131,7 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
   <li>Access notes — shared drive, parked cars along the front, side gate locked</li>
 </ul>
 
-<p>📞 <strong><a href="tel:07421433910" style="${link}">Call WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a quote online</a></p>
+<p>📞 <strong><a href="tel:07421433910" style="${link}">Call WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a quote online</a></p>
 
 <h2>What a Pre-Christmas Gutter Clean Includes</h2>
 
@@ -151,7 +151,7 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
 
 <p>We use a high-reach vacuum system for most properties, which means no ladder against the building. The debris goes into a sealed unit on the van, not onto your driveway. For properties where the system cannot reach — unusual roof profiles, valleys, internal gutters — we will advise on the right method before we start.</p>
 
-<p>Learn more about how the system works: <a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham</a>.</p>
+<p>Learn more about how the system works: <a href="https://wowgutters.co.uk/blog/high-reach-gutter-vacuum/" style="${link}">High-Reach Gutter Vacuum Cleaning in Birmingham</a>.</p>
 
 <h2>The Safety Point: Please Do Not Climb</h2>
 
@@ -160,7 +160,7 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
   <p style="margin: 8px 0 0;">Wet leaves, damp decking and frost-slicked paving are the conditions behind most domestic ladder accidents in winter. If you spotted something in the ground check, the right step is to book a contractor who carries their own access equipment and insurance — not to climb up with a household ladder on a December morning. The job takes thirty minutes; a fall can take months to recover from.</p>
 </div>
 
-<p>If you are a landlord with a rented property in Birmingham, your obligations around gutter maintenance are covered in our separate guide: <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist" style="${link}">Landlord's Gutter Checklist: Protecting a Birmingham Rental</a>.</p>
+<p>If you are a landlord with a rented property in Birmingham, your obligations around gutter maintenance are covered in our separate guide: <a href="https://wowgutters.co.uk/blog/landlord-gutter-checklist/" style="${link}">Landlord's Gutter Checklist: Protecting a Birmingham Rental</a>.</p>
 
 <h2>Keeping a Record</h2>
 
@@ -211,12 +211,12 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
 
   <div style="${cardHeader}"><strong style="color:#ffffff;">How much does a pre-Christmas gutter clean cost in Birmingham?</strong></div>
   <div style="${cardBody}">
-    <p>Price depends on the property: number of storeys, run length and access. A mid-terrace in Birmingham is typically towards the lower end; a large detached with complex rooflines will be higher. The best approach is to request a written quote — WOW Gutters Ltd quotes are free and without obligation. See our <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide" style="${link}">gutter cleaning cost guide</a> for more detail.</p>
+    <p>Price depends on the property: number of storeys, run length and access. A mid-terrace in Birmingham is typically towards the lower end; a large detached with complex rooflines will be higher. The best approach is to request a written quote — WOW Gutters Ltd quotes are free and without obligation. See our <a href="https://wowgutters.co.uk/blog/gutter-cleaning-cost-guide/" style="${link}">gutter cleaning cost guide</a> for more detail.</p>
   </div>
 
   <div style="${cardHeader}"><strong style="color:#ffffff;">What if I find damage after Christmas?</strong></div>
   <div style="${cardBody}">
-    <p>January and February are good months for repairs — contractors are less busy and damage from the Christmas freeze-thaw is fresh and easy to assess. If you hear a dripping or scraping sound from the gutterline in January, do not ignore it. Early repair is cheaper than waiting until spring when the damage has had all winter to develop. See our guide to <a href="https://wowgutters.co.uk/blog/dripping-gutter-joints" style="${link}">dripping gutter joints</a> for what to look for.</p>
+    <p>January and February are good months for repairs — contractors are less busy and damage from the Christmas freeze-thaw is fresh and easy to assess. If you hear a dripping or scraping sound from the gutterline in January, do not ignore it. Early repair is cheaper than waiting until spring when the damage has had all winter to develop. See our guide to <a href="https://wowgutters.co.uk/blog/dripping-gutter-joints/" style="${link}">dripping gutter joints</a> for what to look for.</p>
   </div>
 </div>
 
@@ -237,8 +237,8 @@ export const guttersBeforeChristmasBlogPost: BlogPost = {
   </div>
 </div>
 
-<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote" style="${link}">Request a free quote</a> — no obligation, written quote, fully insured.</p>
+<p>📞 <strong><a href="tel:07421433910" style="${link}">WOW Gutters Ltd: 07421 433910</a></strong> | 📋 <a href="https://wowgutters.co.uk/quote/" style="${link}">Request a free quote</a> — no obligation, written quote, fully insured.</p>
 
-<p>Related reading: <a href="https://wowgutters.co.uk/blog/clogged-gutter-symptoms" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule" style="${link}">Month-by-Month Gutter Maintenance Schedule for Birmingham</a></p>
+<p>Related reading: <a href="https://wowgutters.co.uk/blog/signs-of-blocked-gutters-birmingham/" style="${link}">9 Clogged Gutter Symptoms to Check From the Ground</a> | <a href="https://wowgutters.co.uk/blog/gutter-maintenance-schedule/" style="${link}">Month-by-Month Gutter Maintenance Schedule for Birmingham</a></p>
 `,
 };

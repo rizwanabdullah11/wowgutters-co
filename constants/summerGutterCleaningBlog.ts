@@ -146,7 +146,7 @@ export const summerGutterCleaningBlogPost: BlogPost = {
 
 <p>For properties throughout Birmingham and the West Midlands where roof moss has never been treated — common on older housing stock from Harborne to Yardley to Edgbaston — the summer months see a consistent transfer of moss material from roof surface to gutter channel. A gutter cleaned in November but never cleaned in June will be carrying months of this moss-derived debris into the autumn leaf fall season.</p>
 
-<p>More significantly: a summer visit allows us to identify and report on roof moss that has reached the stage where it is beginning to damage tile surfaces, lift tile edges, or contribute meaningfully to gutter blockage. This is actionable information — a professional <a href="/services/roof-cleaning/" style="${link}">roof cleaning treatment</a> carried out in late summer or early autumn is considerably more effective than one attempted in winter conditions.</p>
+<p>More significantly: a summer visit allows us to identify and report on roof moss that has reached the stage where it is beginning to damage tile surfaces, lift tile edges, or contribute meaningfully to gutter blockage. This is actionable information — a professional <a href="/roof-cleaning/" style="${link}">roof cleaning treatment</a> carried out in late summer or early autumn is considerably more effective than one attempted in winter conditions.</p>
 
 <p>The summer window is the right time to assess and address roof moss before it causes further structural and drainage damage. Waiting until November to discover that your roof has significant moss coverage — and that your gutters are half-filled with material washed from it — is a more expensive and less effective starting point.</p>
 
@@ -292,7 +292,7 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Birmingham</a></li>
   <li><a href="/blog/prevent-damp-winter/" style="${link}">Can blocked gutters cause damp</a></li>
   <li><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Signs your gutters need cleaning</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning &amp; moss removal Birmingham</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning &amp; moss removal Birmingham</a></li>
   <li><a href="/roof-cleaning-birmingham/" style="${link}">Roof cleaning Birmingham area page</a></li>
   <li><a href="/gutter-cleaning-prices/" style="${link}">Gutter cleaning prices Birmingham</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Downpipe unblocking</a></li>

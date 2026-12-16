@@ -345,6 +345,28 @@ export const REAL_AREA_GUTTER_JOBS: Record<string, RealGutterJob[]> = {
       ],
     },
   ],
+  // Dec 15 2026: owner-supplied before/after photos (job date not given, so none is shown).
+  redditch: [
+    {
+      id: 'redditch-b98-debris-blocked-gutter-dec-2026',
+      title: 'Debris-filled gutter cleared on a Redditch B98 home',
+      summary:
+        'This white uPVC gutter beside a grey ribbed roof was packed with dark soil-like debris along its length. We cleared the run from the ground with our high-reach vacuum: the after photo shows the channel emptied, with only light staining left on the gutter surface.',
+      area: 'Redditch B98',
+      photos: [
+        {
+          src: '/area-pages/redditch-page/redditch-gutter-cleaning-before-B98.jpeg',
+          alt: 'Before gutter cleaning in Redditch B98 – white uPVC gutter packed with dark debris beside a grey ribbed roof',
+          label: 'Before',
+        },
+        {
+          src: '/area-pages/redditch-page/redditch-gutter-cleaning-after-B98.jpeg',
+          alt: 'After gutter cleaning in Redditch B98 – the same white gutter run cleared of debris',
+          label: 'After',
+        },
+      ],
+    },
+  ],
   // Dec 12 2026: owner-supplied pole-camera photos; date and time are stamped on each photo.
   malvern: [
     {

@@ -86,7 +86,7 @@ ${ctaTop}
 
 <h2 id="why-lower-gutters-block" style="${h2}">1. Why Bay, Porch and Lean-To Gutters Block Faster</h2>
 <ul>
-  <li><strong>Debris drops from two levels:</strong> If the upper main gutter overflows or if <a href="/services/roof-cleaning/" style="${link}">roof moss</a> slides down the upper pitch, it lands straight onto the porch or bay roof below and washes into the lower channel.</li>
+  <li><strong>Debris drops from two levels:</strong> If the upper main gutter overflows or if <a href="/roof-cleaning/" style="${link}">roof moss</a> slides down the upper pitch, it lands straight onto the porch or bay roof below and washes into the lower channel.</li>
   <li><strong>Tight 90° and 135° corners:</strong> Bay windows turn through sharp external angles where leaves, twigs and silt snag much more easily than along a straight run.</li>
   <li><strong>Shallow gradients &amp; narrow outlets:</strong> Short porch and canopy runs are often fitted nearly level with a small-bore downpipe, creating <a href="/blog/gutter-sagging-standing-water/" style="${link}">standing water</a> that traps fine grit.</li>
   <li><strong>Shared or tucked-away outlets:</strong> Side lean-to roofs frequently discharge into a <a href="/blog/shared-downpipes-corner-hoppers/" style="${link}">corner hopper or narrow side-alley downpipe</a> that is out of sight from the front garden.</li>
@@ -119,7 +119,7 @@ ${ctaTop}
 <ol>
   <li><strong>Pole-camera check:</strong> Our <a href="/services/gutter-inspection/" style="${link}">pole-camera inspection</a> looks inside every bay angle, porch run and lean-to outlet before we start.</li>
   <li><strong>Vacuum extraction:</strong> We clear wet leaves, moss and silt from ground level so nothing is dropped onto your windowsills or front path.</li>
-  <li><strong>Angle &amp; joint check:</strong> If a bay corner seal has perished or a bracket has slipped, we can flag it or fix it via our <a href="/services/gutter-repairs/" style="${link}">gutter repairs service</a>.</li>
+  <li><strong>Angle &amp; joint check:</strong> If a bay corner seal has perished or a bracket has slipped, we can flag it or fix it via our <a href="/gutter-repairs/" style="${link}">gutter repairs service</a>.</li>
   <li><strong>Before &amp; after photos:</strong> You get clear photo proof of both the main roofline and every lower porch, bay or extension gutter.</li>
 </ol>
 <p>To see what a full visit costs for your property, check our <a href="/gutter-cleaning-prices/" style="${link}">gutter cleaning prices</a> or try the <a href="/gutter-cleaning-calculator/" style="${link}">instant price calculator</a>.</p>

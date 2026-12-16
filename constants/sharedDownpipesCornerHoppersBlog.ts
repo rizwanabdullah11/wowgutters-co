@@ -86,7 +86,7 @@ ${ctaTop}
 </nav>
 
 <h2 id="why-hopppers-block-first" style="${h2}">1. Why Shared Downpipes and Hoppers Block Twice as Fast</h2>
-<p>A standard semi-detached front or rear gutter only carries rainwater from one roof pitch into its downpipe. When two neighbours share an outlet — as explained in our <a href="/blog/gutter-cleaning-semi-detached-shared-boundary-birmingham/" style="${link}">semi-detached shared boundary guide</a> — that single 68mm pipe handles twice the roof area and twice the <a href="/services/roof-cleaning/" style="${link}">roof moss</a>.</p>
+<p>A standard semi-detached front or rear gutter only carries rainwater from one roof pitch into its downpipe. When two neighbours share an outlet — as explained in our <a href="/blog/gutter-cleaning-semi-detached-shared-boundary-birmingham/" style="${link}">semi-detached shared boundary guide</a> — that single 68mm pipe handles twice the roof area and twice the <a href="/roof-cleaning/" style="${link}">roof moss</a>.</p>
 
 <ul>
   <li><strong>Double sediment load:</strong> Silt from concrete interlocking tiles washes from both roofs into one outlet, settling into a thick plug.</li>
@@ -112,7 +112,7 @@ ${ctaTop}
 <h2 id="boundary-damp-risk" style="${h2}">3. Why Boundary Overflows Cause Damp Faster Than Mid-Wall Leaks</h2>
 <p>Because shared downpipes sit right on the party-wall line or inside a narrow side alley, overflowing water hits the same patch of brickwork repeatedly. Over time this saturates mortar joints, stains <a href="/services/upvc-cleaning/" style="${link}">fascias and soffits</a>, and weighs down brackets — leading to <a href="/blog/gutter-sagging-standing-water/" style="${link}">gutter sagging and standing water</a> or <a href="/blog/dripping-gutter-joints/" style="${link}">dripping gutter joints</a>.</p>
 
-<p>If a joint or bracket on the shared run has already pulled loose, a quick <a href="/services/gutter-repairs/" style="${link}">gutter repair</a> after cleaning restores the fall so water drains cleanly down the pipe instead of backing up toward next door.</p>
+<p>If a joint or bracket on the shared run has already pulled loose, a quick <a href="/gutter-repairs/" style="${link}">gutter repair</a> after cleaning restores the fall so water drains cleanly down the pipe instead of backing up toward next door.</p>
 
 <figure style="${figure}">
   <img src="${IMG_WALSALL_AFTER}" alt="Clean cleared gutter channel in Walsall after WOW Gutters vacuum clean" style="${imgStyle}" />

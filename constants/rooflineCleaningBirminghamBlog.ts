@@ -53,7 +53,7 @@ export const rooflineCleaningBirminghamBlogPost: BlogPost = {
   shortSummary: 'Roofline Cleaning Birmingham',
   breadcrumbName: 'Roofline Cleaning Birmingham',
   content: `
-<p>Most people treat the parts of their roofline as separate jobs. The gutter gets cleared when it overflows. The fascia gets painted when it peels. The soffit gets ignored because nobody can see it. In practice they are one system, and they tend to fail in sequence. This guide explains how roofline cleaning works across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider <a href="/gutter-cleaning-service-areas/" style="${link}">West Midlands</a>, what it covers, what it finds, and how to choose who does it.</p>
+<p>Most people treat the parts of their roofline as separate jobs. The gutter gets cleared when it overflows. The fascia gets painted when it peels. The soffit gets ignored because nobody can see it. In practice they are one system, and they tend to fail in sequence. This guide explains how roofline cleaning works across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> and the wider <a href="/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, what it covers, what it finds, and how to choose who does it.</p>
 
 ${ctaTop}
 
@@ -80,7 +80,7 @@ ${ctaTop}
 
 <h2 id="what-roofline-is" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">What the Roofline Actually Is</h2>
 <p>The roofline is the edge of the roof where it meets the wall. It has three main parts. The gutter collects rainwater. The fascia is the board behind the gutter, which holds the gutter brackets. The soffit is the panel under the overhang, closing the gap between the wall and the roof and, on most properties, ventilating the loft.</p>
-<p>Our <a href="/gutter-cleaning/" style="${link}">gutter cleaning</a>, <a href="/fascia-soffit-cleaning/" style="${link}">fascia and soffit cleaning</a> and <a href="/roof-cleaning/" style="${link}">roof cleaning</a> services deal with these parts. This page explains why they belong in one conversation. The wider picture is in <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance for Birmingham &amp; West Midlands Homeowners</a>.</p>
+<p>Our <a href="/services/gutter-cleaning/" style="${link}">gutter cleaning</a>, <a href="/services/upvc-cleaning/" style="${link}">fascia and soffit cleaning</a> and <a href="/roof-cleaning/" style="${link}">roof cleaning</a> services deal with these parts. This page explains why they belong in one conversation. The wider picture is in <a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance for Birmingham &amp; West Midlands Homeowners</a>.</p>
 
 <figure style="margin: 32px 0;">
   <img src="${IMG_HERO}" alt="Complete roofline cleaning in Birmingham showing clean gutters, uPVC fascias and ventilated soffits" style="width: 100%; border-radius: 12px; border: 1px solid #e2e8f0;" />
@@ -89,11 +89,11 @@ ${ctaTop}
 
 <h2 id="why-parts-fail-together" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Why the Three Parts Fail Together</h2>
 <p>Water is the link. A gutter that cannot drain sends water behind itself, into the fascia. Wet fascia boards lose their grip on the brackets, and the gutter sags. Water that tracks past the fascia reaches the soffit. Eventually it can reach the brickwork and the inside of the house.</p>
-<p>That chain is laid out in <a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a>. Its end stage is described in <a href="/blog/can-blocked-gutters-cause-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> and the slow version in <a href="/blog/west-midlands-water-damage/" style="${link}">Is Your West Midlands Home Quietly Storing Water Damage Right Now?</a>. That is why cleaning only the gutter, and never checking what is behind and beneath it, leaves the cause in place.</p>
+<p>That chain is laid out in <a href="/blog/roofline-damage-prevention/" style="${link}">How Professional Gutter Cleaning Extends the Life of Your Roofline</a>. Its end stage is described in <a href="/blog/clean-gutters-prevent-damp/" style="${link}">Can Blocked Gutters Cause Damp?</a> and the slow version in <a href="/blog/west-midlands-water-damage/" style="${link}">Is Your West Midlands Home Quietly Storing Water Damage Right Now?</a>. That is why cleaning only the gutter, and never checking what is behind and beneath it, leaves the cause in place.</p>
 
 <h2 id="gutters-first-line" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Gutters: The First Line</h2>
-<p>A gutter loses capacity slowly. Debris compacts into a layer of silt at the channel base, and a partly blocked gutter still works in light rain. Overflow appears only when heavy rain exceeds the reduced capacity, which is why <a href="/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a> matters.</p>
-<p>The early signs are quieter than overflow. <a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>, <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> and the <a href="/blog/gutters-blocked-checklist/" style="${link}">blocked gutters checklist</a> cover them. If plants are already growing, see <a href="/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds? Birmingham Clearing Guide</a>. Heavier cases fall under our <a href="/gutter-clearing/" style="${link}">gutter clearing</a> service.</p>
+<p>A gutter loses capacity slowly. Debris compacts into a layer of silt at the channel base, and a partly blocked gutter still works in light rain. Overflow appears only when heavy rain exceeds the reduced capacity, which is why <a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a> matters.</p>
+<p>The early signs are quieter than overflow. <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a>, <a href="/blog/summer-gutter-warning/" style="${link}">What Your Gutters Are Trying to Tell You This Summer</a> and the <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a> cover them. If plants are already growing, see <a href="/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds? Birmingham Clearing Guide</a>. Heavier cases fall under our <a href="/services/gutter-cleaning/" style="${link}">gutter clearing</a> service.</p>
 
 <figure style="margin: 32px 0;">
   <img src="${IMG_BEFORE}" alt="Dirty, grime-stained uPVC fascia board and clogged gutter before professional roofline cleaning" style="width: 100%; border-radius: 12px; border: 1px solid #e2e8f0;" />
@@ -138,7 +138,7 @@ ${ctaTop}
   <li><strong>Taller buildings</strong> need reach and care. See <a href="/blog/high-level-gutter-cleaning/" style="${link}">High-Level Gutter Cleaning Birmingham | Fully Insured</a>.</li>
   <li><strong>Residential blocks</strong> need coordination and records. See <a href="/blog/block-gutter-maintenance/" style="${link}">Block Management Gutter Maintenance: A West Midlands Property Manager's Checklist</a>.</li>
   <li><strong>Rental properties</strong> have tenants who rarely look up. See <a href="/blog/landlord-gutter-cleaning/" style="${link}">Gutter Cleaning for Landlords &amp; Letting Agents Birmingham</a>.</li>
-  <li><strong>Commercial buildings</strong> have long runs and box gutters. See <a href="/blog/commercial-warehouse-gutter-clearing-birmingham/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a>, <a href="/blog/warehouse-gutter-case-study/" style="${link}">Warehouse Gutter Clearing: When Grass Is Growing in Your Box Gutter</a> and our <a href="/commercial-gutter-cleaning/" style="${link}">commercial gutter cleaning</a> service.</li>
+  <li><strong>Commercial buildings</strong> have long runs and box gutters. See <a href="/blog/warehouse-gutter-clearing/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a>, <a href="/blog/warehouse-gutter-case-study/" style="${link}">Warehouse Gutter Clearing: When Grass Is Growing in Your Box Gutter</a> and our <a href="/services/commercial-gutter-cleaning/" style="${link}">commercial gutter cleaning</a> service.</li>
 </ul>
 
 <h2 id="trees-wind-seasons" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Trees, Wind and Seasons</h2>
@@ -184,7 +184,7 @@ ${ctaBox}
 <p>You can also read our <a href="/reviews/" style="${link}">reviews</a>, learn <a href="/about/" style="${link}">about us</a> or check the <a href="/help/" style="${link}">FAQ</a>.</p>
 
 <h2 id="areas-we-cover" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">Areas We Cover</h2>
-<p>WOW Gutters Ltd provides roofline cleaning across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a>, <a href="/gutter-cleaning-west-bromwich/" style="${link}">West Bromwich</a> and <a href="/gutter-cleaning-service-areas/" style="${link}">all West Midlands areas</a>.</p>
+<p>WOW Gutters Ltd provides roofline cleaning across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a>, <a href="/gutter-cleaning-west-bromwich/" style="${link}">West Bromwich</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">all West Midlands areas</a>.</p>
 <p><a href="/contact/" style="${link}">Contact us</a> or <a href="/quote/" style="${link}">request a quote</a>.</p>
 
 <h2 id="faq" style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-top: 40px;">FAQ: Roofline Cleaning in Birmingham</h2>
@@ -237,7 +237,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">Work through the <a href="/blog/gutters-blocked-checklist/" style="${link}">blocked gutters checklist</a>.</p>
+      <p style="margin: 16px 0 0;">Work through the <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">blocked gutters checklist</a>.</p>
     </div>
   </details>
 
@@ -257,7 +257,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;">See <a href="/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds?</a> and our <a href="/gutter-clearing/" style="${link}">gutter clearing</a> service.</p>
+      <p style="margin: 16px 0 0;">See <a href="/blog/gutters-full-of-weeds/" style="${link}">Gutters Full of Weeds or Seeds?</a> and our <a href="/services/gutter-cleaning/" style="${link}">gutter clearing</a> service.</p>
     </div>
   </details>
 
@@ -267,7 +267,7 @@ ${ctaBox}
       <span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #047857; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; line-height: 1; font-weight: 400;">+</span>
     </summary>
     <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;">
-      <p style="margin: 16px 0 0;"><a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a> and <a href="/gutter-cleaning-service-areas/" style="${link}">all West Midlands areas</a>.</p>
+      <p style="margin: 16px 0 0;"><a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">all West Midlands areas</a>.</p>
     </div>
   </details>
 
@@ -279,8 +279,8 @@ ${ctaBox}
   <li><strong><a href="/blog/soffit-damage-signs/" style="${link}">Soffit Damage in West Midlands Homes: Early Signs You Shouldn't Ignore</a></strong></li>
   <li><strong><a href="/blog/gutter-vacuum-cleaning-birmingham/" style="${link}">Gutter Vacuum Cleaning Birmingham</a></strong></li>
   <li><strong><a href="/blog/high-level-gutter-cleaning/" style="${link}">High-Level Gutter Cleaning Birmingham | Fully Insured</a></strong></li>
-  <li><strong><a href="/blog/clogged-gutters-signs/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a></strong></li>
-  <li><strong><a href="/blog/hidden-gutter-damage-easier-spot-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></strong></li>
+  <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">Clogged Gutters Birmingham: Signs You're Missing</a></strong></li>
+  <li><strong><a href="/blog/hidden-gutter-damage-summer/" style="${link}">Hidden Gutter Damage Is Easier to Spot in Summer</a></strong></li>
   <li><strong><a href="/blog/leaking-gutter-repair/" style="${link}">Leaking Gutter Repair Birmingham: Fix or Replace?</a></strong></li>
   <li><strong><a href="/blog/birmingham-seasonal-gutter-guide/" style="${link}">The Complete Guide to Gutter Maintenance for Birmingham &amp; West Midlands Homeowners</a></strong></li>
 </ul>

@@ -164,7 +164,7 @@ ${ctaTop}
 
 <p>Moss coverage across the roof surface — its extent, thickness, and distribution across different sections — is observed and noted, along with any algae streaking, which indicates the specific paths water regularly takes across the roof and can highlight drainage patterns worth understanding. Any obviously slipped, cracked, or damaged roof tiles within the camera's field of view are also flagged, even though full roof inspection sits somewhat outside the core scope of a gutter clean.</p>
 
-<p>Where significant moss coverage is identified, this observation informs whether our dedicated <a href="/services/roof-cleaning/" style="${link}">roof cleaning and moss removal service</a> would be a worthwhile addition — treating moss at its source rather than simply continuing to clear the fragments it sheds into your gutters on every subsequent visit.</p>
+<p>Where significant moss coverage is identified, this observation informs whether our dedicated <a href="/roof-cleaning/" style="${link}">roof cleaning and moss removal service</a> would be a worthwhile addition — treating moss at its source rather than simply continuing to clear the fragments it sheds into your gutters on every subsequent visit.</p>
 
 <h2 id="stage-eight">Stage Eight: Photographic Documentation</h2>
 
@@ -287,7 +287,7 @@ ${ctaBox}
   <li><a href="/blog/blocked-gutters-birmingham/" style="${link}">Can Blocked Gutters Cause Damp?</a></li>
   <li><a href="/services/gutter-cleaning/" style="${link}">Downpipe Unblocking</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and Soffit Cleaning</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof Cleaning and Moss Removal</a></li>
   <li><a href="/services/commercial-gutter-cleaning/" style="${link}">Commercial Gutter Cleaning</a></li>
   <li><a href="/blog/warehouse-gutter-clearing/" style="${link}">Commercial Warehouse Gutter Clearing Birmingham</a></li>
   <li><a href="/blog/warehouse-gutter-case-study/" style="${link}">Warehouse Gutter Clearing Box Gutter Case Study</a></li>

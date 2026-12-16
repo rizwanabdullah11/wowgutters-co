@@ -45,7 +45,7 @@ export const birminghamHeavyRainfallDamageBlogPost: BlogPost = {
   content: `
 <p>Birmingham is not a city that apologises for its weather.</p>
 
-<p>The West Midlands sits squarely in the path of the Atlantic weather systems that roll across the UK from the south-west — absorbing the moisture they carry across the Irish Sea and depositing it, persistently and without ceremony, on one of England's largest and most densely built cities. Across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, and the wider <a href="/west-midlands/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, that rainfall tests every roofline on every property without exception.</p>
+<p>The West Midlands sits squarely in the path of the Atlantic weather systems that roll across the UK from the south-west — absorbing the moisture they carry across the Irish Sea and depositing it, persistently and without ceremony, on one of England's largest and most densely built cities. Across <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, and the wider <a href="/gutter-cleaning-birmingham/" style="${link}">West Midlands</a>, that rainfall tests every roofline on every property without exception.</p>
 
 <p>The result is a rainfall pattern that most Birmingham residents accept as background reality but rarely examine closely. Seven hundred to eight hundred millimetres annually. Rain in every month. Extended periods of overcast, damp, grey weather in autumn and winter that deliver not dramatic downpours but the sustained, moderate-to-heavy rainfall that is, in terms of property damage potential, considerably more serious than an occasional thunderstorm.</p>
 
@@ -152,7 +152,7 @@ export const birminghamHeavyRainfallDamageBlogPost: BlogPost = {
 
 <p>The frequency of Birmingham's rainfall events means the brickwork drying interval between saturation events is shorter than in drier UK cities. A solid Victorian wall in Birmingham that is being consistently wetted by a blocked gutter may never fully dry between October and March — maintaining a moisture content that drives progressive penetration with each successive event.</p>
 
-<p><a href="/blog/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a> and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> — both postcodes have significant Victorian and Edwardian solid-wall stock where this mechanism operates fastest and causes the most serious damage when gutter systems are not maintained. Similar risks apply across <a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a>, <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, and <a href="/blog/gutter-cleaning-nechells/" style="${link}">Nechells B7</a> terrace stock.</p>
+<p><a href="/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a> and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> — both postcodes have significant Victorian and Edwardian solid-wall stock where this mechanism operates fastest and causes the most serious damage when gutter systems are not maintained. Similar risks apply across <a href="/gutter-cleaning-selly-oak/" style="${link}">Selly Oak B29</a>, <a href="/blog/gutter-cleaning-ladywood/" style="${link}">Ladywood B16</a>, <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath B12</a>, and <a href="/gutter-cleaning-birmingham/" style="${link}">Nechells B7</a> terrace stock.</p>
 
 <h2 id="mechanism-2">Mechanism 2 — How Overflow Damages Fascia Boards and Timber</h2>
 
@@ -170,7 +170,7 @@ export const birminghamHeavyRainfallDamageBlogPost: BlogPost = {
 
 <p>The consequence of a structurally compromised fascia board is significant: the bracket fixing that holds the gutter is embedded in the fascia. A rotten fascia cannot hold a bracket securely. The bracket pulls away. The gutter sags. What was a cleaning job has become a cleaning job plus fascia replacement plus gutter re-fixing.</p>
 
-<p><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a> — maintaining the UPVC or timber fascia surface alongside the gutter clean preserves both components and extends the interval before replacement is required. Where brackets have already failed, our <a href="/help/repair/" style="${link}">gutter repair service</a> and <a href="/blog/gutter-repairs-guide/" style="${link}">gutter repairs guide</a> address sagging sections before the next rainfall event.</p>
+<p><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a> — maintaining the UPVC or timber fascia surface alongside the gutter clean preserves both components and extends the interval before replacement is required. Where brackets have already failed, our <a href="/gutter-repairs/" style="${link}">gutter repair service</a> and <a href="/blog/gutter-repairs-guide/" style="${link}">gutter repairs guide</a> address sagging sections before the next rainfall event.</p>
 
 <p>On UPVC fascia boards — common on later Birmingham properties and those that have had fascia replacement — the damage mechanism is different but also progressive. UPVC does not rot, but persistent moisture contact discolours and degrades its surface, and the fixings that penetrate it to hold the bracket can work loose when the UPVC has experienced repeated thermal cycling under wet conditions.</p>
 
@@ -218,7 +218,7 @@ export const birminghamHeavyRainfallDamageBlogPost: BlogPost = {
 
 <p>In winter, the standing water in a fully backed-up gutter freezes. The expansion of freezing water lifts tile edges, disturbs the pointing on mechanically-bedded tiles, and in older properties displaces the mortar bedding on ridge and hip tiles. A Birmingham winter that follows an unaddressed summer gutter blockage can produce roof tile damage that appears unconnected to the gutter system but traces directly back to it. <a href="/blog/blocked-gutters-sycamore-seeds/" style="${link}">Blocked gutters packed with sycamore seeds</a> accelerate how quickly channels reach this fully-backed-up state.</p>
 
-<p><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> — moss on roof tiles contributes directly to the debris volume in the gutter channel below, accelerating the rate at which channels fill and the frequency with which the roof edge mechanism can operate. See also <a href="/roof-cleaning-birmingham/" style="${link}">roof cleaning Birmingham</a>, <a href="/blog/roof-cleaning-dudley/" style="${link}">roof cleaning Dudley</a>, and <a href="/blog/roof-moss-kings-norton/" style="${link}">roof moss removal Kings Norton B30</a> for combined roofline maintenance.</p>
+<p><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a> — moss on roof tiles contributes directly to the debris volume in the gutter channel below, accelerating the rate at which channels fill and the frequency with which the roof edge mechanism can operate. See also <a href="/roof-cleaning-birmingham/" style="${link}">roof cleaning Birmingham</a>, <a href="/blog/roof-cleaning-dudley/" style="${link}">roof cleaning Dudley</a>, and <a href="/blog/roof-moss-kings-norton/" style="${link}">roof moss removal Kings Norton B30</a> for combined roofline maintenance.</p>
 
 <h2 id="mechanism-5">Mechanism 5 — How Overflow Creates Mould in Your Living Spaces</h2>
 
@@ -240,7 +240,7 @@ export const birminghamHeavyRainfallDamageBlogPost: BlogPost = {
 
 <p>A mould problem originating in a blocked gutter is not simply a cosmetic property issue. It is a health concern in the living space that requires both elimination of the external source — the gutter — and remediation of the affected internal surface. Read <a href="/blog/prevent-damp-winter/" style="${link}">can blocked gutters cause damp</a> for the full moisture-to-mould progression on Birmingham brickwork.</p>
 
-<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter results Birmingham</a> — the Balsall Heath B12 case study in our <a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath guide</a> shows a property where a landlord had commissioned two separate mould treatments, neither of which was effective because the external gutter source had never been addressed.</p>
+<p><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter results Birmingham</a> — the Balsall Heath B12 case study in our <a href="/gutter-cleaning-balsall-heath/" style="${link}">Balsall Heath guide</a> shows a property where a landlord had commissioned two separate mould treatments, neither of which was effective because the external gutter source had never been addressed.</p>
 
 ${ctaBox}
 
@@ -254,15 +254,15 @@ ${ctaBox}
 
 <h3>Victorian and Edwardian solid-wall stock amplifies Mechanism 1</h3>
 
-<p>The porous lime-mortared brickwork of Birmingham's Victorian and Edwardian properties absorbs and transmits moisture more readily than modern engineering brick in cavity-wall construction. Penetrating damp from gutter overflow reaches internal surfaces faster and penetrates deeper on these properties than on modern equivalents. <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath B14</a>, <a href="/blog/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> — all three postcodes have significant Victorian and Edwardian stock where this amplification is most pronounced. <a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a> and <a href="/blog/gutter-cleaning-yardley/" style="${link}">Yardley B25</a> show the same pattern on interwar semis.</p>
+<p>The porous lime-mortared brickwork of Birmingham's Victorian and Edwardian properties absorbs and transmits moisture more readily than modern engineering brick in cavity-wall construction. Penetrating damp from gutter overflow reaches internal surfaces faster and penetrates deeper on these properties than on modern equivalents. <a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath B14</a>, <a href="/gutter-cleaning-harborne/" style="${link}">gutter cleaning Harborne B17</a>, and <a href="/gutter-cleaning-edgbaston/" style="${link}">gutter cleaning Edgbaston B15</a> — all three postcodes have significant Victorian and Edwardian stock where this amplification is most pronounced. <a href="/gutter-cleaning-acocks-green/" style="${link}">Acocks Green B27</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">Yardley B25</a> show the same pattern on interwar semis.</p>
 
 <h3>West Midlands clay soils amplify Mechanism 3</h3>
 
-<p>The clay-rich soils underlying most of the Birmingham and West Midlands residential area are more reactive to moisture than gravel or sandy soils. Clay expands when wet and contracts when dry — creating more significant soil movement at the foundation zone of a property subject to persistent downpipe overflow than equivalent drainage failure on a property with more permeable underlying soil. This affects properties across <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/blog/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, and <a href="/blog/gutter-cleaning-walsall/" style="${link}">Walsall</a> as well as inner Birmingham.</p>
+<p>The clay-rich soils underlying most of the Birmingham and West Midlands residential area are more reactive to moisture than gravel or sandy soils. Clay expands when wet and contracts when dry — creating more significant soil movement at the foundation zone of a property subject to persistent downpipe overflow than equivalent drainage failure on a property with more permeable underlying soil. This affects properties across <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, and <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a> as well as inner Birmingham.</p>
 
 <h3>Aging UPVC systems amplify Mechanism 2</h3>
 
-<p>Birmingham's large stock of interwar semi-detached properties had their original guttering replaced predominantly in the 1980s and 1990s. This UPVC replacement stock is now 30 to 40 years old — at or beyond the age where joint sealants fail and bracket fixings fatigue. Under Birmingham's consistent rainfall load, these aging systems produce joint failures that expose fascia boards to persistent moisture contact before any visible overflow symptom appears. Where joints have already failed, see our <a href="/blog/gutter-repairs-guide/" style="${link}">gutter repairs guide</a> and <a href="/help/repair/" style="${link}">repair service page</a>.</p>
+<p>Birmingham's large stock of interwar semi-detached properties had their original guttering replaced predominantly in the 1980s and 1990s. This UPVC replacement stock is now 30 to 40 years old — at or beyond the age where joint sealants fail and bracket fixings fatigue. Under Birmingham's consistent rainfall load, these aging systems produce joint failures that expose fascia boards to persistent moisture contact before any visible overflow symptom appears. Where joints have already failed, see our <a href="/blog/gutter-repairs-guide/" style="${link}">gutter repairs guide</a> and <a href="/gutter-repairs/" style="${link}">repair service page</a>.</p>
 
 <h2 id="seasonal-calendar">The Seasonal Damage Calendar — When Each Mechanism Peaks in Birmingham</h2>
 
@@ -274,7 +274,7 @@ ${ctaBox}
 
 <h3>Summer (June to August)</h3>
 
-<p>Mechanism 2 (fascia damage) continues through summer — the thermal expansion of UPVC guttering stresses aging joints. Moss detaches from roof tiles in warm, dry conditions and deposits in gutters continuously. The debris profile from spring and summer accumulates in the channel base. Pair a summer clean with <a href="/services/roof-cleaning/" style="${link}">roof cleaning</a> where moss is contributing to repeat blockages.</p>
+<p>Mechanism 2 (fascia damage) continues through summer — the thermal expansion of UPVC guttering stresses aging joints. Moss detaches from roof tiles in warm, dry conditions and deposits in gutters continuously. The debris profile from spring and summer accumulates in the channel base. Pair a summer clean with <a href="/roof-cleaning/" style="${link}">roof cleaning</a> where moss is contributing to repeat blockages.</p>
 
 <h3>Autumn (September to November)</h3>
 
@@ -292,7 +292,7 @@ ${ctaBox}
 
 <p>This is why professional gutter cleaning is not simply a maintenance task. On a Birmingham property in the West Midlands' rainfall climate, it is the intervention that interrupts five simultaneous damage mechanisms — every one of which is active during every significant rainfall event on a property whose gutters are blocked.</p>
 
-<p><a href="/help/unblock/" style="${link}">Professional gutter cleaning service</a> from <a href="https://wowgutters.co.uk" style="${link}">WOW Gutters Ltd</a> addresses every component of the drainage system in a single visit:</p>
+<p><a href="/downpipe-unblocking/" style="${link}">Professional gutter cleaning service</a> from <a href="https://wowgutters.co.uk" style="${link}">WOW Gutters Ltd</a> addresses every component of the drainage system in a single visit:</p>
 
 <p>The full channel length is vacuumed using our industrial SkyVac system — extracting the compacted debris base that causes Mechanism 1 and Mechanism 4 to operate — as well as the surface debris above it. Every downpipe is tested and cleared, eliminating Mechanism 3. The flow test before we leave confirms the drainage path is fully restored, removing the standing water conditions that drive Mechanism 4. Learn more about our <a href="/blog/ladder-free-gutter-cleaning/" style="${link}">ladder-free gutter cleaning method</a> and why ground-level clearance matters on two-storey Birmingham properties.</p>
 
@@ -318,7 +318,7 @@ ${ctaBox}
 
 <p>✅ Price confirmed before arrival — no changes on the day</p>
 
-<p>We cover the full Birmingham city area and all West Midlands postcodes — including <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-kidderminster/" style="${link}">Kidderminster</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-malvern/" style="${link}">Malvern</a>, and all surrounding areas. Browse our <a href="/roof-cleaning-service-areas/" style="${link}">roof cleaning service areas</a> for combined exterior work, or find <a href="/gutter-cleaning-near-me/" style="${link}">gutter cleaning near you</a> by postcode.</p>
+<p>We cover the full Birmingham city area and all West Midlands postcodes — including <a href="/gutter-cleaning-sutton-coldfield/" style="${link}">Sutton Coldfield</a>, <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a>, <a href="/gutter-cleaning-wolverhampton/" style="${link}">Wolverhampton</a>, <a href="/gutter-cleaning-walsall/" style="${link}">Walsall</a>, <a href="/gutter-cleaning-dudley/" style="${link}">Dudley</a>, <a href="/gutter-cleaning-redditch/" style="${link}">Redditch</a>, <a href="/gutter-cleaning-bromsgrove/" style="${link}">Bromsgrove</a>, <a href="/gutter-cleaning-coventry/" style="${link}">Coventry</a>, <a href="/gutter-cleaning-kidderminster/" style="${link}">Kidderminster</a>, <a href="/gutter-cleaning-worcester/" style="${link}">Worcester</a>, <a href="/gutter-cleaning-malvern/" style="${link}">Malvern</a>, and all surrounding areas. Browse our <a href="/roof-cleaning/" style="${link}">roof cleaning service areas</a> for combined exterior work, or find <a href="/gutter-cleaning-near-me/" style="${link}">gutter cleaning near you</a> by postcode.</p>
 
 <p>📸 Want to know which mechanisms are already operating on your property?</p>
 
@@ -345,7 +345,7 @@ ${ctaBox}
 <div style="margin: 40px 0;">
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">My gutters overflow only in really heavy Birmingham rain. Are all five mechanisms still operating?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes — though at a reduced rate relative to a fully blocked gutter. A gutter that overflows only during heavy rainfall is demonstrating that its drainage capacity has been reduced below the full rainfall load it receives. Birmingham's heavy rainfall events occur multiple times per autumn and winter. Even if only heavy rainfall triggers overflow, each event runs all five mechanisms against your property for its full duration. Mechanism 1 (brickwork saturation) advances with every overflow event regardless of its intensity. Book <a href="/help/unblock/" style="${link}">professional gutter cleaning</a> before the next heavy event.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">Yes — though at a reduced rate relative to a fully blocked gutter. A gutter that overflows only during heavy rainfall is demonstrating that its drainage capacity has been reduced below the full rainfall load it receives. Birmingham's heavy rainfall events occur multiple times per autumn and winter. Even if only heavy rainfall triggers overflow, each event runs all five mechanisms against your property for its full duration. Mechanism 1 (brickwork saturation) advances with every overflow event regardless of its intensity. Book <a href="/downpipe-unblocking/" style="${link}">professional gutter cleaning</a> before the next heavy event.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">How do I know which of the five mechanisms has already started on my property?</summary>
@@ -365,7 +365,7 @@ ${ctaBox}
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">How does Birmingham's clay soil affect the foundation damage mechanism?</summary>
-    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">West Midlands clay soils expand when wet and contract when dry — a movement cycle known as shrink-swell behaviour. In normal conditions, this cycle is manageable. When the foundation zone adjacent to a blocked downpipe is consistently saturated by overflow, the clay in that zone expands significantly while surrounding soil remains drier and more stable. This differential creates uneven support conditions under the foundation — the starting point for differential settlement. Properties on clay across <a href="/blog/gutter-cleaning-solihull/" style="${link}">Solihull</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> postcodes are equally exposed when downpipes fail.</p></div>
+    <div style="padding: 0 22px 18px; color: #475569; line-height: 1.75; border-top: 1px solid #f1f5f9;"><p style="margin: 16px 0 0;">West Midlands clay soils expand when wet and contract when dry — a movement cycle known as shrink-swell behaviour. In normal conditions, this cycle is manageable. When the foundation zone adjacent to a blocked downpipe is consistently saturated by overflow, the clay in that zone expands significantly while surrounding soil remains drier and more stable. This differential creates uneven support conditions under the foundation — the starting point for differential settlement. Properties on clay across <a href="/gutter-cleaning-solihull/" style="${link}">Solihull</a> and <a href="/gutter-cleaning-birmingham/" style="${link}">Birmingham</a> postcodes are equally exposed when downpipes fail.</p></div>
   </details>
   <details style="border: 1px solid #e5e7eb; border-radius: 12px; margin-bottom: 12px; overflow: hidden; background: #ffffff;">
     <summary style="cursor: pointer; padding: 20px 24px; font-size: 1.05rem; font-weight: 700; color: #0f172a; list-style: none;">What is the most important time of year to have gutters cleaned to prevent these mechanisms?</summary>
@@ -407,28 +407,28 @@ Open 24 hours a day, 7 days a week</p>
   <li><a href="/blog/heavy-rain-birmingham-gutters-ready/" style="${link}">Heavy rain gutter readiness Birmingham</a></li>
   <li><a href="/blog/birmingham-gutter-before-after/" style="${link}">Before and after gutter results Birmingham</a></li>
   <li><a href="/blog/gutter-cleaning-birmingham-summer/" style="${link}">Summer gutter cleaning Birmingham</a></li>
-  <li><a href="/blog/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a></li>
+  <li><a href="/gutter-cleaning-harborne/" style="${link}">Gutter cleaning Harborne B17</a></li>
   <li><a href="/gutter-cleaning-edgbaston/" style="${link}">Gutter cleaning Edgbaston B15</a></li>
   <li><a href="/blog/gutter-cleaning-kings-heath/" style="${link}">Gutter cleaning Kings Heath B14</a></li>
-  <li><a href="/blog/gutter-cleaning-selly-oak/" style="${link}">Gutter cleaning Selly Oak B29</a></li>
+  <li><a href="/gutter-cleaning-selly-oak/" style="${link}">Gutter cleaning Selly Oak B29</a></li>
   <li><a href="/blog/gutter-cleaning-ladywood/" style="${link}">Gutter cleaning Ladywood B16</a></li>
-  <li><a href="/blog/gutter-cleaning-balsall-heath/" style="${link}">Gutter cleaning Balsall Heath B12</a></li>
-  <li><a href="/blog/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
-  <li><a href="/blog/gutter-cleaning-yardley/" style="${link}">Gutter cleaning Yardley B25</a></li>
-  <li><a href="/blog/gutter-cleaning-nechells/" style="${link}">Gutter cleaning Nechells B7</a></li>
-  <li><a href="/blog/gutter-cleaning-wolverhampton/" style="${link}">Gutter cleaning Wolverhampton</a></li>
-  <li><a href="/blog/gutter-cleaning-walsall/" style="${link}">Gutter cleaning Walsall</a></li>
+  <li><a href="/gutter-cleaning-balsall-heath/" style="${link}">Gutter cleaning Balsall Heath B12</a></li>
+  <li><a href="/gutter-cleaning-acocks-green/" style="${link}">Gutter cleaning Acocks Green B27</a></li>
+  <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Yardley B25</a></li>
+  <li><a href="/gutter-cleaning-birmingham/" style="${link}">Gutter cleaning Nechells B7</a></li>
+  <li><a href="/gutter-cleaning-wolverhampton/" style="${link}">Gutter cleaning Wolverhampton</a></li>
+  <li><a href="/gutter-cleaning-walsall/" style="${link}">Gutter cleaning Walsall</a></li>
   <li><a href="/blog/gutter-cleaning-coventry/" style="${link}">Gutter cleaning Coventry</a></li>
-  <li><a href="/blog/gutter-cleaning-solihull/" style="${link}">Gutter cleaning Solihull</a></li>
+  <li><a href="/gutter-cleaning-solihull/" style="${link}">Gutter cleaning Solihull</a></li>
   <li><a href="/blog/blocked-gutters-sycamore-seeds/" style="${link}">Blocked gutters and sycamore seeds</a></li>
   <li><a href="/blog/downpipe-shoe/" style="${link}">Downpipe shoe blockages</a></li>
   <li><a href="/blog/fascias-soffits-west-midlands/" style="${link}">Fascias and soffits West Midlands</a></li>
   <li><a href="/blog/ladder-free-gutter-cleaning/" style="${link}">Ladder-free gutter cleaning</a></li>
   <li><a href="/blog/gutter-repairs-guide/" style="${link}">Gutter repairs guide</a></li>
   <li><a href="/blog/winter-gutter-cleaning-maintenance/" style="${link}">Winter gutter cleaning maintenance</a></li>
-  <li><a href="/help/unblock/" style="${link}">Professional gutter cleaning service</a></li>
-  <li><a href="/help/repair/" style="${link}">Gutter repair service</a></li>
-  <li><a href="/services/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
+  <li><a href="/downpipe-unblocking/" style="${link}">Professional gutter cleaning service</a></li>
+  <li><a href="/gutter-repairs/" style="${link}">Gutter repair service</a></li>
+  <li><a href="/roof-cleaning/" style="${link}">Roof cleaning and moss removal</a></li>
   <li><a href="/services/upvc-cleaning/" style="${link}">Fascia and soffit cleaning</a></li>
   <li><a href="/services/gutter-inspection/" style="${link}">Gutter inspection Birmingham</a></li>
   <li><a href="/gutter-cleaning-prices/" style="${link}">Gutter cleaning prices guide</a></li>

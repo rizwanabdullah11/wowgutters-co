@@ -171,7 +171,7 @@ export function transformSuburbGutterToInstallation(data: SuburbPageData, slug: 
           .replace(/gutter cleaning/g, 'gutter installation'),
       })),
       { href: '/services/gutter-installation/', label: 'Gutter installation' },
-      { href: '/help/repair/', label: 'Gutter repairs' },
+      { href: '/gutter-repairs/', label: 'Gutter repairs' },
     ],
     faqs: installationFaqsForArea(data.city, data.faqs),
     postcodesTitle: transformTextToInstallation(data.postcodesTitle),
@@ -241,7 +241,7 @@ function installationGeneratedInternalLinks(slug: string, name: string, nearbyAr
   }
   links.push({ label: `Gutter cleaning ${name}`, href: areaPath(slug) });
   links.push({ label: 'Gutter installation service', href: '/services/gutter-installation/' });
-  links.push({ label: 'Gutter repairs guide', href: '/help/repair/' });
+  links.push({ label: 'Gutter repairs guide', href: '/gutter-repairs/' });
   return links.slice(0, 6);
 }
 

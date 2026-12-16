@@ -15,16 +15,15 @@ export default function Navbar() {
 
   const services = [
     { name: 'Gutter Cleaning', icon: Droplets, href: '/services/gutter-cleaning' },
-    { name: 'Gutter Repairs', icon: Wrench, href: '/services/gutter-repairs' },
+    { name: 'Gutter Repairs', icon: Wrench, href: '/gutter-repairs' },
     { name: 'Exterior UPVC Cleaning', icon: Circle, href: '/services/upvc-cleaning' },
-    { name: 'Roof Cleaning', icon: Home, href: '/services/roof-cleaning' },
+    { name: 'Roof Cleaning', icon: Home, href: '/roof-cleaning' },
     { name: 'Gutter Inspection', icon: Search, href: '/services/gutter-inspection' },
     { name: 'Roof Inspection', icon: Search, href: '/services/roof-inspection' },
     { name: 'Conservatory Cleaning', icon: Hammer, href: '/services/conservatory' },
     { name: 'Commercial Gutter Cleaning', icon: Building, href: '/services/commercial-gutter-cleaning' },
     { name: 'Commercial Roof Cleaning', icon: Building, href: '/services/commercial-roof-cleaning' },
     { name: 'Commercial Downpipe Cleaning', icon: Building, href: '/services/commercial-downpipe-cleaning' },
-    { name: 'Commercial Gutter Maintenance', icon: Building, href: '/services/commercial-property-gutter-maintenance' },
     { name: 'Gutter Cleaning Contracts', icon: Building, href: '/services/gutter-cleaning-contracts' },
     { name: 'Gutter Cleaning for Landlords', icon: Building, href: '/services/gutter-cleaning-for-landlords' },
     { name: 'Block Management Gutter Cleaning', icon: Building, href: '/services/block-management-gutter-cleaning' },

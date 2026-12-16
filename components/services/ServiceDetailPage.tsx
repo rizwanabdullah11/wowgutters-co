@@ -134,12 +134,12 @@ function buildFaqSchema(faqs: { question: string; answer: string }[]) {
 
 const GUTTER_CLEANING_RELATED_LINKS = [
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'UPVC & fascia cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Commercial gutter cleaning', href: '/services/commercial-gutter-cleaning/' },
   { label: 'Hot wash cleaning', href: '/services/hot-wash-cleaning/' },
-  { label: 'Downpipe unblocking', href: '/help/unblock/' },
+  { label: 'Downpipe unblocking', href: '/downpipe-unblocking/' },
   { label: 'Gutter cleaning prices', href: '/gutter-cleaning-prices/' },
   { label: 'Free quote', href: '/quote/' },
   { label: 'Gutter cleaning in Birmingham', href: '/gutter-cleaning-birmingham/' },
@@ -153,7 +153,7 @@ const GUTTER_REPAIRS_RELATED_LINKS = [
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
   { label: 'Gutter installation', href: '/services/gutter-installation/' },
   { label: 'UPVC & fascia cleaning', href: '/services/upvc-cleaning/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'Repairs guide', href: '/blog/gutter-repairs-guide/' },
   { label: 'DIY repair risks', href: '/blog/diy-gutter-repair-dangers/' },
   { label: 'Gutter repairs Birmingham', href: '/gutter-repair-birmingham/' },
@@ -164,8 +164,8 @@ const GUTTER_REPAIRS_RELATED_LINKS = [
 
 const UPVC_CLEANING_RELATED_LINKS = [
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'Hot wash cleaning', href: '/services/hot-wash-cleaning/' },
   { label: 'Conservatory cleaning', href: '/services/conservatory/' },
   { label: 'Fascias & soffits guide', href: '/blog/fascias-soffits-west-midlands/' },
@@ -177,7 +177,7 @@ const UPVC_CLEANING_RELATED_LINKS = [
 const ROOF_CLEANING_RELATED_LINKS = [
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Roof inspection', href: '/services/roof-inspection/' },
   { label: 'Commercial roof cleaning', href: '/services/commercial-roof-cleaning/' },
@@ -189,9 +189,9 @@ const ROOF_CLEANING_RELATED_LINKS = [
 
 const GUTTER_INSPECTION_RELATED_LINKS = [
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
   { label: 'Roof inspection', href: '/services/roof-inspection/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Inspection guide', href: '/blog/birmingham-gutter-inspection/' },
   { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
@@ -200,10 +200,10 @@ const GUTTER_INSPECTION_RELATED_LINKS = [
 ] as const;
 
 const ROOF_INSPECTION_RELATED_LINKS = [
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Roof cleaning Birmingham', href: '/roof-cleaning-birmingham/' },
   { label: 'Moss removal guide', href: '/blog/roof-moss-kings-norton/' },
@@ -215,8 +215,8 @@ const CONSERVATORY_RELATED_LINKS = [
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Hot wash cleaning', href: '/services/hot-wash-cleaning/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
   { label: 'Gutter cleaning Birmingham', href: '/gutter-cleaning-birmingham/' },
   { label: 'Free quote', href: '/quote/' },
@@ -227,9 +227,9 @@ const COMMERCIAL_GUTTER_RELATED_LINKS = [
   { label: 'Commercial roof cleaning', href: '/services/commercial-roof-cleaning/' },
   { label: 'Residential gutter cleaning', href: '/services/gutter-cleaning/' },
   { label: 'Gutter inspection', href: '/services/gutter-inspection/' },
-  { label: 'Gutter repairs', href: '/services/gutter-repairs/' },
+  { label: 'Gutter repairs', href: '/gutter-repairs/' },
   { label: 'Warehouse case study', href: '/blog/warehouse-gutter-clearing/' },
-  { label: 'Roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Roof cleaning', href: '/roof-cleaning/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'Free quote', href: '/quote/' },
   { label: 'All services', href: '/services/' },
@@ -238,7 +238,7 @@ const COMMERCIAL_GUTTER_RELATED_LINKS = [
 const COMMERCIAL_ROOF_RELATED_LINKS = [
   { label: 'Commercial gutter cleaning', href: '/services/commercial-gutter-cleaning/' },
   { label: 'Gutter cleaning contracts', href: '/services/gutter-cleaning-contracts/' },
-  { label: 'Residential roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'Residential roof cleaning', href: '/roof-cleaning/' },
   { label: 'Roof inspection', href: '/services/roof-inspection/' },
   { label: 'Gutter cleaning', href: '/services/gutter-cleaning/' },
   { label: 'Warehouse gutter clearing', href: '/blog/warehouse-gutter-clearing/' },
@@ -722,7 +722,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
                   free gutter inspection
                 </Link>
                 , or find{' '}
-                <Link href="/gutter-repair-service-areas/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
+                <Link href="/gutter-repairs/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                   gutter repairs in your area
                 </Link>
                 . In Birmingham? See{' '}
@@ -845,7 +845,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
                   commercial gutter cleaning
                 </Link>
                 , see{' '}
-                <Link href="/services/roof-cleaning/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
+                <Link href="/roof-cleaning/" className="font-semibold underline underline-offset-2" style={{ color: colors.primaryText }}>
                   residential roof cleaning
                 </Link>
                 , or browse our{' '}

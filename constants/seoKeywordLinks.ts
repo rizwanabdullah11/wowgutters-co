@@ -11,12 +11,12 @@ export type SeoKeywordLink = {
  */
 export const SEO_KEYWORD_LINKS: SeoKeywordLink[] = [
   { label: 'gutter cleaning', href: '/services/gutter-cleaning/' },
-  { label: 'gutter repairs', href: '/services/gutter-repairs/' },
+  { label: 'gutter repairs', href: '/gutter-repairs/' },
   { label: 'gutter maintenance', href: '/services/gutter-cleaning/' },
-  { label: 'roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'roof cleaning', href: '/roof-cleaning/' },
   { label: 'moss removal', href: '/roof-cleaning-birmingham/' },
   { label: 'roof moss removal', href: '/roof-cleaning-birmingham/' },
-  { label: 'soft wash roof cleaning', href: '/services/roof-cleaning/' },
+  { label: 'soft wash roof cleaning', href: '/roof-cleaning/' },
   { label: 'UPVC cleaning', href: '/services/upvc-cleaning/' },
   { label: 'fascia cleaning', href: '/services/upvc-cleaning/' },
   { label: 'soffit cleaning', href: '/services/upvc-cleaning/' },
@@ -31,8 +31,8 @@ export const SEO_KEYWORD_LINKS: SeoKeywordLink[] = [
   { label: 'conservatory cleaning', href: '/services/conservatory/' },
   { label: 'window cleaning', href: '/windows-cleaning/' },
   { label: 'downpipe cleaning', href: '/services/gutter-cleaning/' },
-  { label: 'downpipe unblocking', href: '/help/unblock/' },
-  { label: 'blocked downpipe', href: '/help/unblock/' },
+  { label: 'downpipe unblocking', href: '/downpipe-unblocking/' },
+  { label: 'blocked downpipe', href: '/downpipe-unblocking/' },
   { label: 'blocked gutters', href: '/services/gutter-cleaning/' },
   { label: 'gutter clearance', href: '/services/gutter-cleaning/' },
   { label: 'vacuum gutter cleaning', href: '/services/gutter-cleaning/' },
@@ -50,6 +50,6 @@ export const SEO_KEYWORD_LINKS: SeoKeywordLink[] = [
   { label: 'get a free quote', href: '/quote/' },
   { label: 'commercial properties', href: '/services/commercial-gutter-cleaning/' },
   { label: 'gutter cleaning near me', href: '/gutter-cleaning-near-me/' },
-  { label: 'roof moss treatment', href: '/services/roof-cleaning/' },
+  { label: 'roof moss treatment', href: '/roof-cleaning/' },
 ];
 

@@ -250,7 +250,7 @@ export default function NeighbourhoodDiscount() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 hover:shadow-md transition-shadow">
               <h3 className="text-xl font-bold text-slate-900 mb-3">Add-On Exterior Treatments</h3>
               <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                Combine group gutter vacuuming with <Link href="/services/upvc-cleaning/" className="text-emerald-700 font-semibold hover:underline">fascia &amp; soffit washing</Link>, <Link href="/services/conservatory/" className="text-emerald-700 font-semibold hover:underline">conservatory roof cleaning</Link>, or low-pressure <Link href="/services/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal</Link> for additional street-wide discounts.
+                Combine group gutter vacuuming with <Link href="/services/upvc-cleaning/" className="text-emerald-700 font-semibold hover:underline">fascia &amp; soffit washing</Link>, <Link href="/services/conservatory/" className="text-emerald-700 font-semibold hover:underline">conservatory roof cleaning</Link>, or low-pressure <Link href="/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal</Link> for additional street-wide discounts.
               </p>
               <Link href="/gutter-cleaning-prices/" className="text-emerald-700 font-bold text-sm hover:underline">
                 View fixed pricing packages →
@@ -260,7 +260,7 @@ export default function NeighbourhoodDiscount() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 hover:shadow-md transition-shadow">
               <h3 className="text-xl font-bold text-slate-900 mb-3">Before &amp; After Photo Reports</h3>
               <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                Each participating homeowner receives individual photographic proof of cleared channels and flow-tested downpipes. If leaks or cracks are spotted, our technicians provide on-site <Link href="/services/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">minor gutter repairs</Link>.
+                Each participating homeowner receives individual photographic proof of cleared channels and flow-tested downpipes. If leaks or cracks are spotted, our technicians provide on-site <Link href="/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">minor gutter repairs</Link>.
               </p>
               <Link href="/the-gutter-gallery/" className="text-emerald-700 font-bold text-sm hover:underline">
                 See real project gallery photos →

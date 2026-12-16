@@ -91,7 +91,7 @@ ${ctaTop}
   <li><strong>Tile-cutting dust &amp; slate chips:</strong> Angle-grinding concrete or clay tiles during a loft conversion or valley repair sends fine mineral grit into every gutter along that elevation.</li>
   <li><strong>Brickwork &amp; render debris:</strong> External wall insulation, pebble-dashing or K-rend work sheds granules onto lower porch, bay and extension gutters.</li>
   <li><strong>Screws, nails &amp; plastic off-cuts:</strong> Small fixings and membrane scraps roll into downpipe outlets where they snag leaves later on.</li>
-  <li><strong>Dislodged roof moss:</strong> Walking on roofs or adjusting tiles shakes loose old <a href="/services/roof-cleaning/" style="${link}">roof moss</a>, which washes down in clumps during the first heavy rain.</li>
+  <li><strong>Dislodged roof moss:</strong> Walking on roofs or adjusting tiles shakes loose old <a href="/roof-cleaning/" style="${link}">roof moss</a>, which washes down in clumps during the first heavy rain.</li>
 </ul>
 
 <figure style="${figure}">
@@ -111,7 +111,7 @@ ${ctaTop}
   <li>Partially unseated union joints dripping onto fresh pointing or new <a href="/services/upvc-cleaning/" style="${link}">fascia boards</a></li>
   <li>Downpipe swan-necks knocked slightly off the shoe or hopper</li>
 </ul>
-<p>Spotting these early means a quick <a href="/services/gutter-repairs/" style="${link}">gutter repair</a> (such as re-clipping a bracket or resealing a union) solves the problem before winter rain causes <a href="/blog/prevent-damp-winter/" style="${link}">penetrating damp</a>.</p>
+<p>Spotting these early means a quick <a href="/gutter-repairs/" style="${link}">gutter repair</a> (such as re-clipping a bracket or resealing a union) solves the problem before winter rain causes <a href="/blog/prevent-damp-winter/" style="${link}">penetrating damp</a>.</p>
 
 <figure style="${figure}">
   <img src="${IMG_AFTER}" alt="Clean empty uPVC gutter channel after WOW Gutters vacuum clearance" style="${imgStyle}" />
@@ -128,7 +128,7 @@ ${ctaTop}
   <li><strong>High-reach camera check:</strong> We inspect every eaves run, valley outlet and extension gutter for mortar lumps, tile chips and slipped brackets.</li>
   <li><strong>Industrial vacuum extraction:</strong> All heavy grit, sludge and off-cuts are vacuumed directly from ground level into our sealed drum.</li>
   <li><strong>Downpipe &amp; flow check:</strong> Every outlet and downpipe is checked so fine dust hasn&apos;t formed a plug at the bottom bend.</li>
-  <li><strong>Before &amp; after photo proof:</strong> You receive clear photos of the cleared runs and a straight note if any bracket or joint needs <a href="/services/gutter-repairs/" style="${link}">repair</a>.</li>
+  <li><strong>Before &amp; after photo proof:</strong> You receive clear photos of the cleared runs and a straight note if any bracket or joint needs <a href="/gutter-repairs/" style="${link}">repair</a>.</li>
 </ol>
 <p>You can also read our guide on <a href="/blog/stop-gutters-blocking/" style="${link}">how to stop gutters blocking again</a> once your build is complete.</p>
 
@@ -150,7 +150,7 @@ ${ctaBox}
   )}
   ${faq(
     'Do you check for scaffolding damage to joints and brackets at the same time?',
-    'Yes. Our pole camera inspects brackets, unions and stop-ends along every run, and if anything was knocked loose we can fix it via our <a href="/services/gutter-repairs/" style="' + link + '">gutter repairs service</a>.'
+    'Yes. Our pole camera inspects brackets, unions and stop-ends along every run, and if anything was knocked loose we can fix it via our <a href="/gutter-repairs/" style="' + link + '">gutter repairs service</a>.'
   )}
 </div>
 

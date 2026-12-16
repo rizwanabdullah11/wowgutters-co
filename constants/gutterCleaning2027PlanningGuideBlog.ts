@@ -91,7 +91,7 @@ export const gutterCleaning2027PlanningGuideBlogPost: BlogPost = {
 </table>
 </div>
 
-<p style="${p}">Not sure which row you fit? Stand in the garden after heavy rain. If you see water spilling over the front of the gutter, staining the brickwork or splashing off the path, your gutters need clearing now — whatever the calendar says. Our guide to the <a href="/blog/clogged-gutters-signs/" style="${link}">signs of clogged gutters</a> lists the others.</p>
+<p style="${p}">Not sure which row you fit? Stand in the garden after heavy rain. If you see water spilling over the front of the gutter, staining the brickwork or splashing off the path, your gutters need clearing now — whatever the calendar says. Our guide to the <a href="/blog/signs-of-blocked-gutters-birmingham/" style="${link}">signs of clogged gutters</a> lists the others.</p>
 
 <h2 id="when-to-book" style="${h2}">Step 2: Book the Right Weeks (and Book Early)</h2>
 

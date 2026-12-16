@@ -135,7 +135,7 @@ ${sectionCta}
 
 <p>On a block with multiple units, downpipe failures affect specific flats disproportionately depending on their position relative to the affected drainage run — a partial blockage that might seem relatively minor when assessed purely at building level can produce a genuinely significant, disruptive leak affecting one specific leaseholder's ceiling or wall, entirely independent of how the rest of the building's drainage is performing. This uneven distribution of consequence makes comprehensive flow testing across every single outlet on the property a genuine necessity for block management purposes, rather than a nice-to-have refinement that might reasonably be skipped to save time or cost.</p>
 
-<p>Property managers should specifically confirm that any gutter maintenance contract includes <a href="/help/unblock/" style="${link}">flow testing on every downpipe outlet across the full property</a>, not simply a general visual assessment of the overall gutter condition, given how significantly the consequence of a missed partial blockage can affect an individual leaseholder even when the building's drainage performs adequately in aggregate.</p>
+<p>Property managers should specifically confirm that any gutter maintenance contract includes <a href="/downpipe-unblocking/" style="${link}">flow testing on every downpipe outlet across the full property</a>, not simply a general visual assessment of the overall gutter condition, given how significantly the consequence of a missed partial blockage can affect an individual leaseholder even when the building's drainage performs adequately in aggregate.</p>
 
 <h3>5. Safe Access Arrangements That Don't Create Their Own Liability</h3>
 
@@ -344,7 +344,7 @@ ${ctaBox}
   <li><a href="/blog/tree-gutter-cleaning/" style="${link}">How Tree Cover Changes Your Gutter Cleaning Schedule</a></li>
   <li><a href="/blog/roof-moss-damage/" style="${link}">Moss on Your Roof? What It's Doing to Your Birmingham Gutters</a></li>
   <li><a href="/services/commercial-gutter-cleaning/" style="${link}">Commercial Gutter Cleaning</a></li>
-  <li><a href="/help/unblock/" style="${link}">Downpipe Unblocking</a></li>
+  <li><a href="/downpipe-unblocking/" style="${link}">Downpipe Unblocking</a></li>
 </ul>
 `,
 };

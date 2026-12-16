@@ -111,7 +111,7 @@ ${faq('How often should gutters be vacuum-cleaned to stop silt build-up?', 'Most
 <ul>
   <li><a href="/blog/bay-window-porch-lean-to-gutters/" style="${link}">Bay Window, Porch &amp; Lean-To Gutters: Blockage &amp; Clearing Guide</a></li>
   <li><a href="/blog/downpipe-blocked-signs-birmingham-homes/" style="${link}">7 Clear Signs Your Downpipe Is Blocked on a Birmingham Home</a></li>
-  <li><a href="/blog/overflowing-gutters-birmingham-damage/" style="${link}">Overflowing Gutters in Birmingham: Water Damage Risks &amp; Prevention</a></li>
+  <li><a href="/blog/overflowing-gutters-fix/" style="${link}">Overflowing Gutters in Birmingham? Causes &amp; Quick Fixes</a></li>
   <li><a href="/blog/gutter-sagging-standing-water/" style="${link}">Gutter Sagging &amp; Standing Water: Causes, Risks &amp; How to Fix It</a></li>
   <li><a href="/blog/gutter-cleaning-cost-guide/" style="${link}">UK Gutter Cleaning Cost Guide</a> · <a href="/contact/" style="${link}">Contact WOW Gutters Ltd</a></li>
 </ul>
@@ -130,7 +130,7 @@ export const hiddenGutterSiltOutletBlogPost: BlogPost = {
   category: 'Gutter Cleaning Guides',
   author: 'Abid Nazir',
   authorRole: 'Founder & Lead Gutter Technician, WOW Gutters Ltd',
-  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland Street, B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning and inspections across the West Midlands.',
+  authorBio: 'Abid Nazir founded WOW Gutters Ltd in Birmingham (Apt 11, 38 Ryland St, Birmingham B16 8DD), providing Rated 4.9★ on Google ground-level vacuum gutter cleaning and inspections across the West Midlands.',
   breadcrumbName: 'Hidden Silt & Outlet Blockages',
   featured: true,
   content,

@@ -221,7 +221,7 @@ export default function GutterGallery() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-3">Downpipe Unblocking &amp; Flow Test</h3>
               <p className="text-slate-600 leading-relaxed text-sm">
-                Clearing horizontal gutter runs is only half the job. We dislodge underground downpipe swan-necks and execute high-volume water flow tests to ensure water runs freely. If damaged unions are found, our team provides instant <Link href="/services/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs</Link> and seal replacements.
+                Clearing horizontal gutter runs is only half the job. We dislodge underground downpipe swan-necks and execute high-volume water flow tests to ensure water runs freely. If damaged unions are found, our team provides instant <Link href="/gutter-repairs/" className="text-emerald-700 font-semibold hover:underline">gutter repairs</Link> and seal replacements.
               </p>
             </div>
 
@@ -231,7 +231,7 @@ export default function GutterGallery() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-3">Purified Hot-Wash Finish</h3>
               <p className="text-slate-600 leading-relaxed text-sm">
-                For complete curb appeal transformations, we combine gutter vacuuming with purified <Link href="/services/upvc-cleaning/" className="text-emerald-700 font-semibold hover:underline">exterior UPVC cleaning</Link> and low-pressure <Link href="/services/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal</Link> to prevent immediate re-soiling.
+                For complete curb appeal transformations, we combine gutter vacuuming with purified <Link href="/services/upvc-cleaning/" className="text-emerald-700 font-semibold hover:underline">exterior UPVC cleaning</Link> and low-pressure <Link href="/roof-cleaning/" className="text-emerald-700 font-semibold hover:underline">roof moss removal</Link> to prevent immediate re-soiling.
               </p>
             </div>
           </div>
