@@ -1,4 +1,5 @@
 import { solarPanelSkylightGutterBlogPost } from './solarPanelSkylightGutterBlog';
+import { edgbastonGutterCleaningBlogPost } from './edgbastonGutterCleaningBlog';
 import { loftExtensionDormerGutterBlogPost } from './loftExtensionDormerGutterBlog';
 import { threeStoreyTownhouseGutterBlogPost } from './threeStoreyTownhouseGutterBlog';
 import { hiddenGutterSiltOutletBlogPost } from './hiddenGutterSiltOutletBlog';
@@ -109,6 +110,7 @@ import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  edgbastonGutterCleaningBlogPost,
   solarPanelSkylightGutterBlogPost,
   loftExtensionDormerGutterBlogPost,
   threeStoreyTownhouseGutterBlogPost,
