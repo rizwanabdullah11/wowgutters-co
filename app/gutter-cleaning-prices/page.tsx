@@ -42,7 +42,7 @@ export default function GutterCleaningPrices() {
           serviceType: 'Gutter cleaning',
           description: 'Gutter cleaning prices across the West Midlands.',
           provider: {
-            '@type': 'LocalBusiness',
+            '@type': 'HomeAndConstructionBusiness',
             name: 'WOW Gutters Ltd',
             telephone: '+447421433910',
           },

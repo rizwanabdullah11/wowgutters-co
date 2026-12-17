@@ -31,6 +31,17 @@ function setRobotsMeta(html, name) {
   return html.replace(/<head([^>]*)>/i, `<head$1>${tag}`);
 }
 
+/**
+ * The same tags also live in Next's page data (inline in the HTML, and in the .txt files beside it).
+ * If that still says "index, follow", React adds a second, conflicting tag when the page hydrates.
+ */
+function setRobotsInPageData(text) {
+  return text.replace(
+    /(\\?"name\\?":\\?"(?:robots|googlebot)\\?",\\?"content\\?":\\?")[^"\\]*/g,
+    `$1${NOINDEX}`
+  );
+}
+
 let thin = 0;
 let outOfArea = 0;
 for (const file of indexFiles(OUT)) {
@@ -41,7 +52,15 @@ for (const file of indexFiles(OUT)) {
   let html = readFileSync(file, 'utf8');
   html = setRobotsMeta(html, 'robots');
   html = setRobotsMeta(html, 'googlebot');
-  writeFileSync(file, html);
+  writeFileSync(file, setRobotsInPageData(html));
+  const dir = join(file, '..');
+  for (const name of readdirSync(dir)) {
+    if (!name.endsWith('.txt')) continue;
+    const txt = join(dir, name);
+    const before = readFileSync(txt, 'utf8');
+    const after = setRobotsInPageData(before);
+    if (after !== before) writeFileSync(txt, after);
+  }
 
   if (isThinTemplatePath(urlPath)) thin++;
   else outOfArea++;

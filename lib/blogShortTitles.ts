@@ -5,6 +5,11 @@
  * Keep every value at 60 characters or fewer (the brand is appended when it fits).
  */
 export const BLOG_SHORT_TITLES: Record<string, string> = {
+  'gutter-cleaning-bournville-b30': 'Gutter Cleaning in Bournville (B30): Local Guide',
+  'tree-roots-downpipe-handsworth': 'Tree Roots Blocking a Downpipe in Handsworth B21',
+  'cast-iron-vs-upvc-gutter-cleaning': 'Cast Iron vs uPVC Gutter Cleaning: Key Differences',
+  'fascia-soffit-cleaning-guide': 'Fascia & Soffit Cleaning Birmingham: What It Does',
+  'gutter-cleaning-myths': 'Eight Gutter Cleaning Myths Birmingham Owners Believe',
   'gutter-cleaning-edgbaston-b15': 'Gutter Cleaning in Edgbaston (B15): Period Homes Guide',
   'solar-panel-skylight-gutter-cleaning': 'Gutter Cleaning With Solar Panels & Skylights: Guide',
   'loft-extension-dormer-gutter-cleaning': 'Loft, Dormer & Rear Extension Gutter Cleaning Guide',

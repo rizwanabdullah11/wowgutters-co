@@ -49,9 +49,9 @@ export default function AreaContactMap({ variant = 'default', geo }: AreaContact
           </svg>
         </div>
 
-        <h2 className="text-4xl sm:text-5xl md:text-6xl font-black text-[#0f172a] mb-2 uppercase tracking-tight drop-shadow-sm">
+        <p className="text-4xl sm:text-5xl md:text-6xl font-black text-[#0f172a] mb-2 uppercase tracking-tight drop-shadow-sm">
           CALL US TODAY!
-        </h2>
+        </p>
         <p className="text-white sm:text-lg mb-6 font-medium tracking-wide">
           Please give us a call on 07421 433910.
         </p>

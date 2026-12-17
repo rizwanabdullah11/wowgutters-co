@@ -540,7 +540,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
           '@context': 'https://schema.org',
           '@graph': [
             {
-              '@type': 'LocalBusiness',
+              '@type': 'HomeAndConstructionBusiness',
               '@id': 'https://wowgutters.co.uk/#business',
               name: 'WOW Gutters Ltd',
             },
@@ -548,7 +548,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
               '@type': 'Service',
               name: service.name,
               provider: {
-                '@type': 'LocalBusiness',
+                '@type': 'HomeAndConstructionBusiness',
                 name: 'WOW Gutters Ltd',
                 '@id': 'https://wowgutters.co.uk/#business',
               },

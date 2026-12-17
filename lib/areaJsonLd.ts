@@ -39,7 +39,7 @@ export function getAreaPageJsonLd(areaSlug: string, areaName: string) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'LocalBusiness',
+        '@type': 'HomeAndConstructionBusiness',
         '@id': businessId,
         name: 'WOW Gutters Ltd',
         description: `Professional gutter cleaning in ${areaName}. Ground-level vacuum, before & after photos, fully insured (£10m). Call 07421 433910.`,

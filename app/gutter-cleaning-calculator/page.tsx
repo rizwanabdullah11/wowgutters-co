@@ -73,7 +73,7 @@ export default function GutterCleaningCalculator() {
             <span className="text-sm font-bold text-white">Instant estimate</span>
           </div>
           <h1 className="text-4xl font-black text-white md:text-5xl">
-            Gutter Cleaning <span style={{ color: colors.primary }}>Calculator</span>
+            Gutter Cleaning Cost <span style={{ color: colors.primary }}>Calculator</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-200">
             Pick your property type and size to get a ballpark gutter cleaning price in seconds.
