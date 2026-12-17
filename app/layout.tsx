@@ -161,7 +161,9 @@ for(var k in (attrs||{}))s.setAttribute(k,attrs[k]);document.head.appendChild(s)
 ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,run,{passive:true});});
 function later(){setTimeout(run,3500);}
 if(document.readyState==='complete')later();else addEventListener('load',later);
-window.__wowLoadScript('https://consent.cookiebot.com/uc.js',{id:'Cookiebot','data-cbid':'90235ab0-b3ea-4224-a9f3-a1c438800254','data-blockingmode':'auto'});})();`,
+// COOKIEBOT DISABLED - Commented out on user request
+// window.__wowLoadScript('https://consent.cookiebot.com/uc.js',{id:'Cookiebot','data-cbid':'90235ab0-b3ea-4224-a9f3-a1c438800254','data-blockingmode':'auto'});
+})();`,
           }}
         />
         
