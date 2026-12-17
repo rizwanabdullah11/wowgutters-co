@@ -279,7 +279,8 @@ fbq('track', 'PageView');`,
         <script src="/wow-cta-dialog-init.js?v=20260706" defer />
         <script src="/wow-quote-form-init.js?v=20260706" defer />
         {/* Dec 10 2026: Elfsight removed; reviews come from Firebase (SiteReviewsSection). */}
-        {/* Tawk.to Live Chat Widget */}
+        {/* Tawk.to Live Chat Widget - DISABLED per user request */}
+        {/* 
         <script
           id="tawk-to"
           dangerouslySetInnerHTML={{
@@ -295,6 +296,7 @@ s0.parentNode.insertBefore(s1,s0);
 })();`,
           }}
         />
+        */}
       </body>
     </html>
   );
