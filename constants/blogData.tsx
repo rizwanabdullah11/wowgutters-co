@@ -3670,7 +3670,9 @@ export const blogPosts: BlogPost[] = [
   <li><strong><a href="/gutter-cleaning-northfield/" style="color: #047857; text-decoration: none;">Gutter Cleaning Northfield B31 | WOW Gutters Ltd</a></strong></li>
   <li><strong><a href="/blog/signs-of-blocked-gutters-birmingham/" style="color: #047857; text-decoration: none;">10 Warning Signs Your Gutters Are Blocked</a></strong></li>
 </ul>
-    `,
+    
+<p>This post is about roof moss. If it is the gutters that need clearing, see our page for <a href="/gutter-cleaning-kings-norton/">gutter cleaning in Kings Norton</a>.</p>
+`,
   },
 ];
 

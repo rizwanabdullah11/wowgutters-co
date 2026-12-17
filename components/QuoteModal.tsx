@@ -120,7 +120,7 @@ export default function QuoteModal({
                 </div>
               </div>
             </div>
-            <h2 className="text-3xl font-bold text-gray-900 mb-3">Thank You!</h2>
+            <p className="text-3xl font-bold text-gray-900 mb-3">Thank You!</p>
             <p className="text-lg text-gray-600 mb-8">Your quote request has been submitted successfully.</p>
             <div className="space-y-3 mb-8">
               <a href="https://wa.me/447421433910?text=Hi%2C%20I%20just%20submitted%20a%20quote%20request%20on%20your%20website"
@@ -161,9 +161,9 @@ export default function QuoteModal({
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10.5L12 3l9 7.5V21a1 1 0 01-1 1h-5v-7h-6v7H4a1 1 0 01-1-1v-10.5z" />
               </svg>
             </div>
-            <h3 className="min-w-0 flex-1 font-bold text-gray-900 text-2xl sm:text-[1.65rem] leading-[1.2] tracking-tight">
+            <p className="min-w-0 flex-1 font-bold text-gray-900 text-2xl sm:text-[1.65rem] leading-[1.2] tracking-tight">
               What is the type of property?
-            </h3>
+            </p>
           </div>
           <div className="w-full min-w-0 border border-gray-200 rounded-lg overflow-hidden bg-white">
             {propertyTypes.map(opt => (
@@ -189,9 +189,9 @@ export default function QuoteModal({
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 21V5a1 1 0 011-1h6v17H5a1 1 0 01-1-1zM13 3h6a1 1 0 011 1v17h-7V3z" />
               </svg>
             </div>
-            <h3 className="min-w-0 flex-1 font-bold text-gray-900 text-2xl sm:text-[1.65rem] leading-[1.2] tracking-tight">
+            <p className="min-w-0 flex-1 font-bold text-gray-900 text-2xl sm:text-[1.65rem] leading-[1.2] tracking-tight">
               How many storeys does your property have?
-            </h3>
+            </p>
           </div>
           <div className="w-full min-w-0 border border-gray-200 rounded-lg overflow-hidden bg-white">
             {storeyOptions.map(opt => (

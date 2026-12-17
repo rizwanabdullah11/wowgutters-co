@@ -122,7 +122,7 @@ export function generateServiceSchema(serviceName: string, description: string) 
     name: serviceName,
     description: description,
     provider: {
-      '@type': 'LocalBusiness',
+      '@type': 'HomeAndConstructionBusiness',
       name: 'WOW Gutters Ltd',
       telephone: '+447421433910',
       url: 'https://wowgutters.co.uk',

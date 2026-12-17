@@ -6,7 +6,7 @@ import PageSchema from '@/components/seo/PageSchema';
 export const metadata: Metadata = buildMetadata({
   title: 'Contact Us: Free Gutter Cleaning Quote',
   description:
-    'Contact WOW Gutters Ltd for gutter cleaning in Birmingham and the West Midlands. Call 07421 433910, email support@wowgutters.co.uk or request a free quote online.',
+    'Contact WOW Gutters Ltd for a free quote anywhere in our service area. Call 07421 433910, email support@wowgutters.co.uk or request a free quote online.',
   canonicalPath: '/contact/',
 });
 
