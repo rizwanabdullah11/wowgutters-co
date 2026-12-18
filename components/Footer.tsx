@@ -235,6 +235,21 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* ShowMeLocal Badge */}
+          <div className="flex justify-center mt-8 mb-4">
+            <a 
+              href="https://uk.showmelocal.com/37904603-wow-gutters-ltd-birmingham" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
+              <img 
+                src="https://www.showmelocal.com/showmelocal-member-37904603" 
+                style={{ width: '200px' }} 
+                alt="Wow Gutters Ltd.,Gutter Cleaning Service,Birmingham," 
+              />
+            </a>
+          </div>
+
         </div>
       </div>
 
