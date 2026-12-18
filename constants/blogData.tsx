@@ -107,10 +107,12 @@ import { gutterWaterDamageGuideBlogPost } from './gutterWaterDamageGuideBlog';
 import { gutterCleaningBeforeWinterBlogPost } from './gutterCleaningBeforeWinterBlog';
 import { leavesInGuttersBlogPost } from './leavesInGuttersBlog';
 import { bungalowGutterCleaningBlogPost } from './bungalowGutterCleaningBlog';
+import { winterGutterDamageBlogPost } from './winterGutterDamageBlog';
 import type { BlogPost } from './blogTypes';
 export type { BlogPost };
 
 export const blogPosts: BlogPost[] = [
+  winterGutterDamageBlogPost,
   bournvilleGutterCleaningBlogPost,
   edgbastonGutterCleaningBlogPost,
   solarPanelSkylightGutterBlogPost,
