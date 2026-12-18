@@ -161,7 +161,9 @@ for(var k in (attrs||{}))s.setAttribute(k,attrs[k]);document.head.appendChild(s)
 ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,run,{passive:true});});
 function later(){setTimeout(run,3500);}
 if(document.readyState==='complete')later();else addEventListener('load',later);
-window.__wowLoadScript('https://consent.cookiebot.com/uc.js',{id:'Cookiebot','data-cbid':'90235ab0-b3ea-4224-a9f3-a1c438800254','data-blockingmode':'auto'});})();`,
+// COOKIEBOT DISABLED - Commented out on user request
+// window.__wowLoadScript('https://consent.cookiebot.com/uc.js',{id:'Cookiebot','data-cbid':'90235ab0-b3ea-4224-a9f3-a1c438800254','data-blockingmode':'auto'});
+})();`,
           }}
         />
         
@@ -277,7 +279,8 @@ fbq('track', 'PageView');`,
         <script src="/wow-cta-dialog-init.js?v=20260706" defer />
         <script src="/wow-quote-form-init.js?v=20260706" defer />
         {/* Dec 10 2026: Elfsight removed; reviews come from Firebase (SiteReviewsSection). */}
-        {/* Tawk.to Live Chat Widget */}
+        {/* Tawk.to Live Chat Widget - DISABLED per user request */}
+        {/* 
         <script
           id="tawk-to"
           dangerouslySetInnerHTML={{
@@ -293,6 +296,7 @@ s0.parentNode.insertBefore(s1,s0);
 })();`,
           }}
         />
+        */}
       </body>
     </html>
   );

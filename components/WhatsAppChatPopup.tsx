@@ -91,12 +91,12 @@ export default function WhatsAppChatPopup() {
 
   return (
     <>
-      {/* Floating WhatsApp Button */}
+      {/* Floating WhatsApp Button - positioned above mobile sticky bar */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`fixed bottom-6 right-6 z-50 h-14 w-14 rounded-2xl shadow-xl transition-all duration-300 flex items-center justify-center group border border-white/25 ${
+        className={`fixed right-6 z-50 h-14 w-14 rounded-2xl shadow-xl transition-all duration-300 flex items-center justify-center group border border-white/25 ${
           isOpen ? 'scale-95' : 'hover:scale-105'
-        }`}
+        } max-[767px]:bottom-[90px] md:bottom-6`}
         style={{ background: 'linear-gradient(135deg, #25D366 0%, #19C58B 100%)' }}
         aria-label="Open WhatsApp Chat"
       >
@@ -106,9 +106,9 @@ export default function WhatsAppChatPopup() {
         {!isOpen && <span className="absolute -top-1.5 -right-1.5 h-3.5 w-3.5 rounded-full bg-white/95 ring-2 ring-[#22C55E]" />}
       </button>
 
-      {/* Chat Popup */}
+      {/* Chat Popup - positioned above mobile sticky bar on mobile */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 z-50 w-[420px] max-w-[calc(100vw-3rem)] bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col" style={{ maxHeight: '600px' }}>
+        <div className="fixed right-6 z-50 w-[420px] max-w-[calc(100vw-3rem)] bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col max-[767px]:bottom-[170px] md:bottom-24" style={{ maxHeight: '600px' }}>
           {/* Header - Brand Navy */}
           <div className="px-6 py-4 flex items-center gap-3" style={{ background: colors.navy }}>
             <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-md">
